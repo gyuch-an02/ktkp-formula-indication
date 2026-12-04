@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Main results figure for report_1202.tex: Label-AUC ladder (CV & test) and Q2 paired contrasts over B3
+"""Main results figure for report_1204.tex: Label-AUC ladder (CV & test) and Q2 paired contrasts over B3
 with herb-vector permutation p-values across all three settings (2026-12-02 IPW binary run).
 
-Writes manuscript/figures/fig_main_1202.{pdf,png} (183 mm wide, matching feedback_plots.py style).
+Writes manuscript/figures/fig_main_1204.{pdf,png} (183 mm wide, matching feedback_plots.py style).
 """
 import csv
 from pathlib import Path
@@ -208,10 +208,10 @@ def main():
                    ncol=2, frameon=False, fontsize=6.3, handletextpad=0.5, columnspacing=1.8)
         fig.subplots_adjust(left=0.095, right=0.985, top=0.885, bottom=0.105)
 
-        fig.savefig(OUT / 'fig_main_1202.pdf')
-        fig.savefig(OUT / 'fig_main_1202.png')
+        fig.savefig(OUT / 'fig_main_1204.pdf')
+        fig.savefig(OUT / 'fig_main_1204.png')
         plt.close(fig)
-        print('Wrote', OUT / 'fig_main_1202.pdf')
+        print('Wrote', OUT / 'fig_main_1204.pdf')
 
 
 if __name__ == '__main__':

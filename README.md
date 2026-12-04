@@ -2,10 +2,10 @@
 
 **A Multi-Label Decomposition of Listed Indications, Composition, Herbal Properties, Co-Occurrence, and Compounds in the Korean Traditional Knowledge Portal (KTKP)**
 
-Minseo Kang & Gyuchan An (December 2026)
+Minseo Kang & Gyuchan An (December 4, 2026)
 
-📄 **Final Report (PDF):** [`manuscript/report_1202.pdf`](manuscript/report_1202.pdf)  
-📝 **LaTeX Source:** [`manuscript/report_1202.tex`](manuscript/report_1202.tex)
+📄 **Final Report (PDF):** [`manuscript/report_1204.pdf`](manuscript/report_1204.pdf)  
+📝 **LaTeX Source:** [`manuscript/report_1204.tex`](manuscript/report_1204.tex)
 
 ---
 
@@ -19,7 +19,7 @@ To prevent variant leakage, eliminate popularity inflation, and align optimizati
 - **Label-AUC** (macro candidate-level ROC AUC; popularity baseline $\text{B1} = 0.5000$ identically) as the primary metric and B1-referenced **Deviance $R^2$** as secondary;
 - **Dual disease granularity** (atomic KTKP disease codes vs. WIPO IPC A61P therapeutic subclasses), **exhaustive $2^5 = 32$-subset Shapley order decomposition**, **99-replicate herb-vector permutation controls**, **base-versus-within log-loss decomposition**, **TreeSHAP attributions**, and **descriptive error/case studies**.
 
-![Primary Label-AUC ladder and paired Q2 contrasts across all three prediction settings](manuscript/figures/fig_main_1202.png)
+![Primary Label-AUC ladder and paired Q2 contrasts across all three prediction settings](manuscript/figures/fig_main_1204.png)
 
 ---
 
@@ -58,14 +58,14 @@ Key structural findings from the 32-subset Shapley decomposition and diagnostics
 ├── data/ktkp_api/tables/
 │   └── coverage_summary.json      # Summary metadata for corpus counts
 └── manuscript/
-    ├── report_1202.tex            # Final report LaTeX source (zero hand-typed numbers)
-    ├── report_1202.pdf            # Compiled 16-page final report
-    ├── make_numbers_1202.py       # Auto-generates all 8,579 LaTeX macros from result TSVs
-    ├── numbers_1202.tex           # Generated numerical macros
+    ├── report_1204.tex            # Final report LaTeX source (zero hand-typed numbers)
+    ├── report_1204.pdf            # Compiled 16-page final report
+    ├── make_numbers_1204.py       # Auto-generates all 8,579 LaTeX macros from result TSVs
+    ├── numbers_1204.tex           # Generated numerical macros
     ├── references.bib             # Bibliography
     └── figures/
-        ├── fig_main_1202.py       # Generates Figure 2 (main results ladder & Q2 contrasts)
-        └── fig_main_1202.{pdf,png}
+        ├── fig_main_1204.py       # Generates Figure 2 (main results ladder & Q2 contrasts)
+        └── fig_main_1204.{pdf,png}
 ```
 
 ---
@@ -76,14 +76,14 @@ All tables, numbers, and figures in the report can be regenerated directly from 
 
 ```bash
 # 1. Regenerate all 8,579 numerical macros from experiments/ktkp_rules/results/
-python3 manuscript/make_numbers_1202.py
+python3 manuscript/make_numbers_1204.py
 
 # 2. Regenerate the main results figure (requires matplotlib)
-python3 manuscript/figures/fig_main_1202.py
+python3 manuscript/figures/fig_main_1204.py
 
 # 3. Compile the final report PDF (requires XeLaTeX + BibTeX)
 cd manuscript
-xelatex report_1202.tex && bibtex report_1202 && xelatex report_1202.tex && xelatex report_1202.tex
+xelatex report_1204.tex && bibtex report_1204 && xelatex report_1204.tex && xelatex report_1204.tex
 ```
 
 To re-run the full training, permutation, and diagnostic pipeline from raw KTKP OpenAPI snapshots, place the downloaded KTKP tables under `data/ktkp_api/tables/` and run `bash experiments/ktkp_rules/run_all.sh`. Large intermediate prediction arrays and trained LightGBM boosters are excluded from this repository to keep the checkout lightweight.
