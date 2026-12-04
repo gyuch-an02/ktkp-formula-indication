@@ -1,0 +1,466 @@
+token	status	matched	via	matchType	rank	canonicalName	taxonomic_status	confidence	kingdom	phylum	class	order	family
+Acanthaceae	200	1	main	EXACT	FAMILY	Acanthaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Acanthaceae
+Acanthochitonidae	200	1	main	EXACT	FAMILY	Acanthochitonidae	ACCEPTED	96	Animalia	Mollusca	Polyplacophora	Chitonida	Acanthochitonidae
+Accipitridae	200	1	main	EXACT	FAMILY	Accipitridae	ACCEPTED	96	Animalia	Chordata	Aves	Accipitriformes	Accipitridae
+Aceraceae	200	1	main	EXACT	FAMILY	Aceraceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Aceraceae
+Acipenseridae	200	1	main	EXACT	FAMILY	Acipenseridae	ACCEPTED	96	Animalia	Chordata		Acipenseriformes	Acipenseridae
+Acoraceae	200	1	main	EXACT	FAMILY	Acoraceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Acorales	Acoraceae
+Acridoidea	200	0		NONE									
+Actinidiaceae	200	1	main	EXACT	FAMILY	Actinidiaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ericales	Actinidiaceae
+Actiniidae	200	1	main	EXACT	FAMILY	Actiniidae	ACCEPTED	96	Animalia	Cnidaria	Anthozoa	Actiniaria	Actiniidae
+Aeshnidae	200	1	main	EXACT	FAMILY	Aeshnidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Odonata	Aeshnidae
+Agamidae	200	1	main	EXACT	FAMILY	Agamidae	ACCEPTED	96	Animalia	Chordata	Squamata		Agamidae
+Agaricaceae	200	1	main	EXACT	FAMILY	Agaricaceae	ACCEPTED	96	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae
+Agavaceae	200	1	main	EXACT	FAMILY	Agavaceae	SYNONYM	96	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae
+Agelenidae	200	1	main	EXACT	FAMILY	Agelenidae	ACCEPTED	96	Animalia	Arthropoda	Arachnida	Araneae	Agelenidae
+Aizoaceae	200	1	main	EXACT	FAMILY	Aizoaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Aizoaceae
+Alangiaceae	200	1	main	EXACT	FAMILY	Alangiaceae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Cornales	Cornaceae
+Alaudidae	200	1	main	EXACT	FAMILY	Alaudidae	ACCEPTED	96	Animalia	Chordata	Aves	Passeriformes	Alaudidae
+Alcedinidae	200	1	main	EXACT	FAMILY	Alcedinidae	ACCEPTED	96	Animalia	Chordata	Aves	Coraciiformes	Alcedinidae
+Alismataceae	200	1	main	EXACT	FAMILY	Alismataceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Alismatales	Alismataceae
+Alligatoridae	200	1	main	EXACT	FAMILY	Alligatoridae	ACCEPTED	96	Animalia	Chordata	Crocodylia		Alligatoridae
+Amaranthaceae	200	1	main	EXACT	FAMILY	Amaranthaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae
+Amaryllidaceae	200	1	main	EXACT	FAMILY	Amaryllidaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae
+Anacardiaceae	200	1	main	EXACT	FAMILY	Anacardiaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Anacardiaceae
+Anatidae	200	1	main	EXACT	FAMILY	Anatidae	ACCEPTED	96	Animalia	Chordata	Aves	Anseriformes	Anatidae
+Anguidae	200	1	main	EXACT	FAMILY	Anguidae	ACCEPTED	96	Animalia	Chordata	Squamata		Anguidae
+Anguillidae	200	1	main	EXACT	FAMILY	Anguillidae	ACCEPTED	96	Animalia	Chordata		Anguilliformes	Anguillidae
+Apiaceae	200	1	main	EXACT	FAMILY	Apiaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae
+Apidae	200	1	main	EXACT	FAMILY	Apidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae
+Aplysiidae	200	1	main	EXACT	FAMILY	Aplysiidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda	Aplysiida	Aplysiidae
+Apocynaceae	200	1	main	EXACT	FAMILY	Apocynaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae
+Apodidae	200	1	main	EXACT	FAMILY	Apodidae	ACCEPTED	96	Animalia	Chordata	Aves	Apodiformes	Apodidae
+Aquifoliaceae	200	1	main	EXACT	FAMILY	Aquifoliaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Aquifoliales	Aquifoliaceae
+Araceae	200	1	main	EXACT	FAMILY	Araceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae
+Araliaceae	200	1	main	EXACT	FAMILY	Araliaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Apiales	Araliaceae
+Araneidae	200	1	main	EXACT	FAMILY	Araneidae	ACCEPTED	96	Animalia	Arthropoda	Arachnida	Araneae	Araneidae
+Arcidae	200	1	main	EXACT	FAMILY	Arcidae	ACCEPTED	96	Animalia	Mollusca	Bivalvia	Arcida	Arcidae
+Arctiidae	200	1	main	EXACT	FAMILY	Arctiidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Lepidoptera	Arctiidae
+Ardeidae	200	1	main	EXACT	FAMILY	Ardeidae	ACCEPTED	96	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae
+Arecaceae	200	1	main	EXACT	FAMILY	Arecaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Arecales	Arecaceae
+Arenicolidae	200	1	main	EXACT	FAMILY	Arenicolidae	ACCEPTED	96	Animalia	Annelida	Polychaeta		Arenicolidae
+Aristolochiaceae	200	1	main	EXACT	FAMILY	Aristolochiaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Piperales	Aristolochiaceae
+Armadillidae	200	1	main	EXACT	FAMILY	Armadillidae	ACCEPTED	96	Animalia	Arthropoda	Malacostraca	Isopoda	Armadillidae
+Ascaridae	200	1	main	EXACT	FAMILY	Ascaridae	SYNONYM	96	Animalia	Nematoda	Chromadorea	Rhabditida	Ascarididae
+Asclepiadaceae	200	1	main	EXACT	FAMILY	Asclepiadaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Asclepiadaceae
+Aspidiaceae	200	1	main	EXACT	FAMILY	Aspidiaceae	DOUBTFUL	94	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspidiaceae
+Aspleniaceae	200	1	main	EXACT	FAMILY	Aspleniaceae	ACCEPTED	96	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae
+Asteraceae	200	1	main	EXACT	FAMILY	Asteraceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae
+Asteriidae	200	1	main	EXACT	FAMILY	Asteriidae	ACCEPTED	96	Animalia	Echinodermata	Asteroidea	Forcipulatida	Asteriidae
+Asterinidae	200	1	main	EXACT	FAMILY	Asterinidae	ACCEPTED	96	Animalia	Echinodermata	Asteroidea	Valvatida	Asterinidae
+Atyidae	200	1	main	EXACT	FAMILY	Atyidae	ACCEPTED	96	Animalia	Arthropoda	Malacostraca	Decapoda	Atyidae
+Auriculariaceae	200	1	main	EXACT	FAMILY	Auriculariaceae	ACCEPTED	96	Fungi	Basidiomycota	Agaricomycetes	Auriculariales	Auriculariaceae
+Bagridae	200	1	main	EXACT	FAMILY	Bagridae	ACCEPTED	96	Animalia	Chordata		Siluriformes	Bagridae
+Balsaminaceae	200	1	main	EXACT	FAMILY	Balsaminaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ericales	Balsaminaceae
+Bambusaceae	200	1	main	EXACT	FAMILY	Bambusaceae	SYNONYM	96	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae
+Bangiaceae	200	1	main	EXACT	FAMILY	Bangiaceae	ACCEPTED	96	Plantae	Rhodophyta	Bangiophyceae	Bangiales	Bangiaceae
+Bardybaenidae	200	1	main	FUZZY	FAMILY	Bradybaenidae	SYNONYM	84	Animalia	Mollusca	Gastropoda	Stylommatophora	Camaenidae
+Begoniaceae	200	1	main	EXACT	FAMILY	Begoniaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Cucurbitales	Begoniaceae
+Berberidaceae	200	1	main	EXACT	FAMILY	Berberidaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Berberidaceae
+Betulaceae	200	1	main	EXACT	FAMILY	Betulaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae
+Bignoniaceae	200	1	main	EXACT	FAMILY	Bignoniaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Bignoniaceae
+Blattellidae	200	1	main	EXACT	FAMILY	Blattellidae	SYNONYM	96	Animalia	Arthropoda	Insecta	Blattodea	Ectobiidae
+Blattidae	200	1	main	EXACT	FAMILY	Blattidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Blattodea	Blattidae
+Bombycidae	200	1	main	EXACT	FAMILY	Bombycidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Lepidoptera	Bombycidae
+Borraginaceae	200	1	main	FUZZY	FAMILY	Boraginaceae	ACCEPTED	85	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae
+Bovidae	200	1	main	EXACT	FAMILY	Bovidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Artiodactyla	Bovidae
+Bradybaenidae	200	1	main	EXACT	FAMILY	Bradybaenidae	SYNONYM	96	Animalia	Mollusca	Gastropoda	Stylommatophora	Camaenidae
+Brassicaceae	200	1	main	EXACT	FAMILY	Brassicaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae
+Bryopsida	200	1	main	EXACT	CLASS	Bryopsida	ACCEPTED	83	Plantae	Bryophyta	Bryopsida		
+Buccinidae	200	1	main	EXACT	FAMILY	Buccinidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda	Neogastropoda	Buccinidae
+Bufonidae	200	1	main	EXACT	FAMILY	Bufonidae	ACCEPTED	96	Animalia	Chordata	Amphibia	Anura	Bufonidae
+Burseraceae	200	1	main	EXACT	FAMILY	Burseraceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Burseraceae
+Busyconidae	200	1	main	EXACT	FAMILY	Busyconidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda	Neogastropoda	Busyconidae
+Buthidae	200	1	main	EXACT	FAMILY	Buthidae	ACCEPTED	96	Animalia	Arthropoda	Arachnida	Scorpiones	Buthidae
+Buxaceae	200	1	main	EXACT	FAMILY	Buxaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Buxales	Buxaceae
+Cactaceae	200	1	main	EXACT	FAMILY	Cactaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Cactaceae
+Caeciliidae	200	1	main	EXACT	FAMILY	Caeciliidae	ACCEPTED	96	Animalia	Chordata	Amphibia	Gymnophiona	Caeciliidae
+Calappidae	200	1	main	EXACT	FAMILY	Calappidae	ACCEPTED	96	Animalia	Arthropoda	Malacostraca	Decapoda	Calappidae
+Calliphoridae	200	1	main	EXACT	FAMILY	Calliphoridae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Diptera	Calliphoridae
+Cambaridae	200	1	main	EXACT	FAMILY	Cambaridae	ACCEPTED	96	Animalia	Arthropoda	Malacostraca	Decapoda	Cambaridae
+Camelidae	200	1	main	EXACT	FAMILY	Camelidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Artiodactyla	Camelidae
+Campanulaceae	200	1	main	EXACT	FAMILY	Campanulaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae
+Canidae	200	1	main	EXACT	FAMILY	Canidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Carnivora	Canidae
+Cannabinaceae	200	1	main	EXACT	FAMILY	Cannabinaceae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Rosales	Cannabaceae
+Capparaceae	200	1	main	EXACT	FAMILY	Capparaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Capparaceae
+Caprifoliaceae	200	1	main	EXACT	FAMILY	Caprifoliaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae
+Carabidae	200	1	main	EXACT	FAMILY	Carabidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae
+Caryophyllaceae	200	1	main	EXACT	FAMILY	Caryophyllaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae
+Celastraceae	200	1	main	EXACT	FAMILY	Celastraceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Celastrales	Celastraceae
+Celleporidae	200	1	main	EXACT	FAMILY	Celleporidae	ACCEPTED	96	Animalia	Bryozoa	Gymnolaemata	Cheilostomatida	Celleporidae
+Cephalotaxaceae	200	1	main	EXACT	FAMILY	Cephalotaxaceae	ACCEPTED	96	Plantae	Tracheophyta	Pinopsida	Pinales	Cephalotaxaceae
+Cerambycidae	200	1	main	EXACT	FAMILY	Cerambycidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae
+Cercidiphyllaceae	200	1	main	EXACT	FAMILY	Cercidiphyllaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Cercidiphyllaceae
+Cercopithecidae	200	1	main	EXACT	FAMILY	Cercopithecidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Primates	Cercopithecidae
+Cervidae	200	1	main	EXACT	FAMILY	Cervidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Artiodactyla	Cervidae
+Channidae	200	1	main	EXACT	FAMILY	Channidae	ACCEPTED	96	Animalia	Chordata		Perciformes	Channidae
+Cheloniidae	200	1	main	EXACT	FAMILY	Cheloniidae	ACCEPTED	96	Animalia	Chordata	Testudines		Cheloniidae
+Chenopodiaceae	200	1	main	EXACT	FAMILY	Chenopodiaceae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae
+Chloranthaceae	200	1	main	EXACT	FAMILY	Chloranthaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Chloranthales	Chloranthaceae
+Cicadidae	200	1	main	EXACT	FAMILY	Cicadidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Hemiptera	Cicadidae
+Ciconidae	200	1	main	FUZZY	FAMILY	Ciconiidae	ACCEPTED	85	Animalia	Chordata	Aves	Ciconiiformes	Ciconiidae
+Clariidae	200	1	main	EXACT	FAMILY	Clariidae	ACCEPTED	96	Animalia	Chordata		Siluriformes	Clariidae
+Clavicipitaceae	200	1	main	EXACT	FAMILY	Clavicipitaceae	ACCEPTED	96	Fungi	Ascomycota	Sordariomycetes	Hypocreales	Clavicipitaceae
+Clupeidae	200	1	main	EXACT	FAMILY	Clupeidae	ACCEPTED	96	Animalia	Chordata		Clupeiformes	Clupeidae
+Clusiaceae	200	1	main	EXACT	FAMILY	Clusiaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Clusiaceae
+Cobitidae	200	1	main	EXACT	FAMILY	Cobitidae	ACCEPTED	96	Animalia	Chordata		Cypriniformes	Cobitidae
+Coccidae	200	1	main	EXACT	FAMILY	Coccidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Hemiptera	Coccidae
+Colubridae	200	1	main	EXACT	FAMILY	Colubridae	ACCEPTED	96	Animalia	Chordata	Squamata		Colubridae
+Columbidae	200	1	main	EXACT	FAMILY	Columbidae	ACCEPTED	96	Animalia	Chordata	Aves	Columbiformes	Columbidae
+Combretaceae	200	1	main	EXACT	FAMILY	Combretaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Combretaceae
+Commelinaceae	200	1	main	EXACT	FAMILY	Commelinaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Commelinales	Commelinaceae
+Compositae	200	1	main	EXACT	FAMILY	Compositae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae
+Convolvulaceae	200	1	main	EXACT	FAMILY	Convolvulaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Solanales	Convolvulaceae
+Coprinaceae	200	1	main	EXACT	FAMILY	Coprinaceae	SYNONYM	96	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae
+Coralliidae	200	1	main	EXACT	FAMILY	Coralliidae	ACCEPTED	96	Animalia	Cnidaria	Anthozoa	Scleralcyonacea	Coralliidae
+Corbiculidae	200	1	main	EXACT	FAMILY	Corbiculidae	SYNONYM	96	Animalia	Mollusca	Bivalvia	Venerida	Cyrenidae
+Cornaceae	200	1	main	EXACT	FAMILY	Cornaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Cornales	Cornaceae
+Corvidae	200	1	main	EXACT	FAMILY	Corvidae	ACCEPTED	96	Animalia	Chordata	Aves	Passeriformes	Corvidae
+Corydiidae	200	1	main	EXACT	FAMILY	Corydiidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Blattodea	Corydiidae
+Crassulaceae	200	1	main	EXACT	FAMILY	Crassulaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae
+Cruciferae	200	1	main	EXACT	FAMILY	Cruciferae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae
+Cuculidae	200	1	main	EXACT	FAMILY	Cuculidae	ACCEPTED	96	Animalia	Chordata	Aves	Cuculiformes	Cuculidae
+Cucurbitaceae	200	1	main	EXACT	FAMILY	Cucurbitaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Cucurbitales	Cucurbitaceae
+Cupressaceae	200	1	main	EXACT	FAMILY	Cupressaceae	ACCEPTED	96	Plantae	Tracheophyta	Pinopsida	Pinales	Cupressaceae
+Cycadaceae	200	1	main	EXACT	FAMILY	Cycadaceae	ACCEPTED	96	Plantae	Tracheophyta	Cycadopsida	Cycadales	Cycadaceae
+Cymothoidae	200	1	main	EXACT	FAMILY	Cymothoidae	ACCEPTED	96	Animalia	Arthropoda	Malacostraca	Isopoda	Cymothoidae
+Cynipidae	200	1	main	EXACT	FAMILY	Cynipidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Hymenoptera	Cynipidae
+Cynomoriaceae	200	1	main	EXACT	FAMILY	Cynomoriaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Cynomoriaceae
+Cyperaceae	200	1	main	EXACT	FAMILY	Cyperaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae
+Cypraeidae	200	1	main	EXACT	FAMILY	Cypraeidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda	Littorinimorpha	Cypraeidae
+Cyprinidae	200	1	alternative	EXACT	FAMILY	Cyprinidae	ACCEPTED	95	Animalia	Chordata		Cypriniformes	Cyprinidae
+Daphniphyllaceae	200	1	main	EXACT	FAMILY	Daphniphyllaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Daphniphyllaceae
+Davalliaceae	200	1	main	EXACT	FAMILY	Davalliaceae	ACCEPTED	96	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Davalliaceae
+Delphinidae	200	1	main	EXACT	FAMILY	Delphinidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Cetacea	Delphinidae
+Dicksoniaceae	200	1	main	EXACT	FAMILY	Dicksoniaceae	ACCEPTED	96	Plantae	Tracheophyta	Polypodiopsida	Cyatheales	Dicksoniaceae
+Diodontidae	200	1	main	EXACT	FAMILY	Diodontidae	ACCEPTED	96	Animalia	Chordata		Tetraodontiformes	Diodontidae
+Dioscoreaceae	200	1	main	EXACT	FAMILY	Dioscoreaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Dioscoreales	Dioscoreaceae
+Dipsacaceae	200	1	main	EXACT	FAMILY	Dipsacaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Dipsacaceae
+Dipterocarpaceae	200	1	main	EXACT	FAMILY	Dipterocarpaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Malvales	Dipterocarpaceae
+Discoglossidae	200	1	main	EXACT	FAMILY	Discoglossidae	SYNONYM	96	Animalia	Chordata	Amphibia	Anura	Alytidae
+Droseraceae	200	1	main	EXACT	FAMILY	Droseraceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae
+Dugongidae	200	1	main	EXACT	FAMILY	Dugongidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Sirenia	Dugongidae
+Dytiscidae	200	1	main	EXACT	FAMILY	Dytiscidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae
+Ebenaceae	200	1	main	EXACT	FAMILY	Ebenaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ebenaceae
+Echeneidae	200	1	main	EXACT	FAMILY	Echeneidae	ACCEPTED	96	Animalia	Chordata		Perciformes	Echeneidae
+Elaeagnaceae	200	1	main	EXACT	FAMILY	Elaeagnaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Rosales	Elaeagnaceae
+Elaeocarpaceae	200	1	main	EXACT	FAMILY	Elaeocarpaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Oxalidales	Elaeocarpaceae
+Elapidae	200	1	main	EXACT	FAMILY	Elapidae	ACCEPTED	96	Animalia	Chordata	Squamata		Elapidae
+Elephantidae	200	1	main	EXACT	FAMILY	Elephantidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Proboscidea	Elephantidae
+Emberizidae	200	1	main	EXACT	FAMILY	Emberizidae	ACCEPTED	96	Animalia	Chordata	Aves	Passeriformes	Emberizidae
+Empetraceae	200	1	main	EXACT	FAMILY	Empetraceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ericales	Empetraceae
+Emydidae	200	1	main	EXACT	FAMILY	Emydidae	ACCEPTED	96	Animalia	Chordata	Testudines		Emydidae
+Endocladiaceae	200	1	main	EXACT	FAMILY	Endocladiaceae	ACCEPTED	96	Plantae	Rhodophyta	Florideophyceae	Gigartinales	Endocladiaceae
+Engrauidae	200	1	main	FUZZY	FAMILY	Engraulidae	ACCEPTED	85	Animalia	Chordata		Clupeiformes	Engraulidae
+Ephedraceae	200	1	main	EXACT	FAMILY	Ephedraceae	ACCEPTED	96	Plantae	Tracheophyta	Gnetopsida	Ephedrales	Ephedraceae
+Equidae	200	1	main	EXACT	FAMILY	Equidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Perissodactyla	Equidae
+Equisetaceae	200	1	main	EXACT	FAMILY	Equisetaceae	ACCEPTED	96	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae
+Ericaceae	200	1	main	EXACT	FAMILY	Ericaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae
+Erinaceidae	200	1	main	EXACT	FAMILY	Erinaceidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Erinaceomorpha	Erinaceidae
+Eriocaulaceae	200	1	main	EXACT	FAMILY	Eriocaulaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Poales	Eriocaulaceae
+Eriosomatidae	200	1	main	EXACT	FAMILY	Eriosomatidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Hemiptera	Eriosomatidae
+Etateridae	200	1	main	FUZZY	FAMILY	Elateridae	ACCEPTED	80	Animalia	Arthropoda	Insecta	Coleoptera	Elateridae
+Eucommiaceae	200	1	main	EXACT	FAMILY	Eucommiaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Garryales	Eucommiaceae
+Eumenidae	200	1	main	EXACT	FAMILY	Eumenidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Hymenoptera	Eumenidae
+Euphorbiaceae	200	1	main	EXACT	FAMILY	Euphorbiaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae
+Exocoetidae	200	1	main	EXACT	FAMILY	Exocoetidae	ACCEPTED	96	Animalia	Chordata		Beloniformes	Exocoetidae
+Fabaceae	200	1	main	EXACT	FAMILY	Fabaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae
+Fagaceae	200	1	main	EXACT	FAMILY	Fagaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Fagales	Fagaceae
+Felidae	200	1	main	EXACT	FAMILY	Felidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Carnivora	Felidae
+Fistulariidae	200	1	main	EXACT	FAMILY	Fistulariidae	ACCEPTED	96	Animalia	Chordata		Syngnathiformes	Fistulariidae
+Flacourtiaceae	200	1	main	EXACT	FAMILY	Flacourtiaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Flacourtiaceae
+Formicidae	200	1	main	EXACT	FAMILY	Formicidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Hymenoptera	Formicidae
+Fringillidae	200	1	main	EXACT	FAMILY	Fringillidae	ACCEPTED	96	Animalia	Chordata	Aves	Passeriformes	Fringillidae
+Gadidae	200	1	main	EXACT	FAMILY	Gadidae	ACCEPTED	96	Animalia	Chordata		Gadiformes	Gadidae
+Gekkonidae	200	1	main	EXACT	FAMILY	Gekkonidae	ACCEPTED	96	Animalia	Chordata	Squamata		Gekkonidae
+Gelidiaceae	200	1	main	EXACT	FAMILY	Gelidiaceae	ACCEPTED	96	Plantae	Rhodophyta	Florideophyceae	Gelidiales	Gelidiaceae
+Gentianaceae	200	1	main	EXACT	FAMILY	Gentianaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae
+Geraniaceae	200	1	main	EXACT	FAMILY	Geraniaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Geraniales	Geraniaceae
+Gerridae	200	1	main	EXACT	FAMILY	Gerridae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Hemiptera	Gerridae
+Ginkgoaceae	200	1	main	EXACT	FAMILY	Ginkgoaceae	ACCEPTED	96	Plantae	Tracheophyta	Ginkgoopsida	Ginkgoales	Ginkgoaceae
+Gobiidae	200	1	main	EXACT	FAMILY	Gobiidae	ACCEPTED	96	Animalia	Chordata		Perciformes	Gobiidae
+Gracilariaceae	200	1	main	EXACT	FAMILY	Gracilariaceae	ACCEPTED	96	Plantae	Rhodophyta	Florideophyceae	Gracilariales	Gracilariaceae
+Gramineae	200	1	main	EXACT	FAMILY	Gramineae	SYNONYM	96	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae
+Grapsidae	200	1	main	EXACT	FAMILY	Grapsidae	ACCEPTED	96	Animalia	Arthropoda	Malacostraca	Decapoda	Grapsidae
+Gruidae	200	1	main	EXACT	FAMILY	Gruidae	ACCEPTED	96	Animalia	Chordata	Aves	Gruiformes	Gruidae
+Gryllidae	200	1	main	EXACT	FAMILY	Gryllidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Orthoptera	Gryllidae
+Grylloidea	200	0		FUZZY	FAMILY	Grylloides	ACCEPTED	85	incertae sedis				Grylloides
+Gryllotalpidae	200	1	main	EXACT	FAMILY	Gryllotalpidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Orthoptera	Gryllotalpidae
+Haemodoraceae	200	1	main	EXACT	FAMILY	Haemodoraceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Commelinales	Haemodoraceae
+Haliotidae	200	1	main	EXACT	FAMILY	Haliotidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda	Lepetellida	Haliotidae
+Hamamelidaceae	200	1	main	EXACT	FAMILY	Hamamelidaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Hamamelidaceae
+Hemiramphidae	200	1	main	EXACT	FAMILY	Hemiramphidae	ACCEPTED	96	Animalia	Chordata		Beloniformes	Hemiramphidae
+Hemiscylliidae	200	1	main	EXACT	FAMILY	Hemiscylliidae	ACCEPTED	96	Animalia	Chordata	Elasmobranchii	Orectolobiformes	Hemiscylliidae
+Hepialidae	200	1	main	EXACT	FAMILY	Hepialidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Lepidoptera	Hepialidae
+Hexanchidae	200	1	main	EXACT	FAMILY	Hexanchidae	ACCEPTED	96	Animalia	Chordata	Elasmobranchii	Hexanchiformes	Hexanchidae
+Hirudinidae	200	1	main	EXACT	FAMILY	Hirudinidae	ACCEPTED	96	Animalia	Annelida	Clitellata	Arhynchobdellida	Hirudinidae
+Hirundinidae	200	1	main	EXACT	FAMILY	Hirundinidae	ACCEPTED	96	Animalia	Chordata	Aves	Passeriformes	Hirundinidae
+Holothuridae	200	1	main	EXACT	FAMILY	Holothuridae	SYNONYM	96	Animalia	Echinodermata	Holothuroidea	Holothuriida	Holothuriidae
+Hominidae	200	1	main	EXACT	FAMILY	Hominidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Primates	Hominidae
+Hydrocharitaceae	200	1	main	EXACT	FAMILY	Hydrocharitaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Alismatales	Hydrocharitaceae
+Hydrophiidae	200	1	main	EXACT	FAMILY	Hydrophiidae	SYNONYM	96	Animalia	Chordata	Squamata		Elapidae
+Hylidae	200	1	main	EXACT	FAMILY	Hylidae	ACCEPTED	96	Animalia	Chordata	Amphibia	Anura	Hylidae
+Hymenochaetaceae	200	1	main	EXACT	FAMILY	Hymenochaetaceae	ACCEPTED	96	Fungi	Basidiomycota	Agaricomycetes	Hymenochaetales	Hymenochaetaceae
+Hynobiidae	200	1	main	EXACT	FAMILY	Hynobiidae	ACCEPTED	96	Animalia	Chordata	Amphibia	Caudata	Hynobiidae
+Hystricidae	200	1	main	EXACT	FAMILY	Hystricidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Rodentia	Hystricidae
+Illiciaceae	200	1	main	EXACT	FAMILY	Illiciaceae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Austrobaileyales	Schisandraceae
+Iridaceae	200	1	main	EXACT	FAMILY	Iridaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae
+Juglandaceae	200	1	main	EXACT	FAMILY	Juglandaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Fagales	Juglandaceae
+Juncaceae	200	1	main	EXACT	FAMILY	Juncaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae
+Labiatae	200	1	main	EXACT	FAMILY	Labiatae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae
+Lacertidae	200	1	main	EXACT	FAMILY	Lacertidae	ACCEPTED	96	Animalia	Chordata	Squamata		Lacertidae
+Lamiaceae	200	1	main	EXACT	FAMILY	Lamiaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae
+Laminariaceae	200	1	main	EXACT	FAMILY	Laminariaceae	ACCEPTED	96	Chromista	Ochrophyta	Phaeophyceae	Laminariales	Laminariaceae
+Lampyridae	200	1	main	EXACT	FAMILY	Lampyridae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Coleoptera	Lampyridae
+Laniidae	200	1	main	EXACT	FAMILY	Laniidae	ACCEPTED	96	Animalia	Chordata	Aves	Passeriformes	Laniidae
+Lardizabalaceae	200	1	main	EXACT	FAMILY	Lardizabalaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Lardizabalaceae
+Laridae	200	1	main	EXACT	FAMILY	Laridae	ACCEPTED	96	Animalia	Chordata	Aves	Charadriiformes	Laridae
+Lauraceae	200	1	main	EXACT	FAMILY	Lauraceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Laurales	Lauraceae
+Leguminosae	200	1	main	EXACT	FAMILY	Leguminosae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae
+Leiognathidae	200	1	main	EXACT	FAMILY	Leiognathidae	ACCEPTED	96	Animalia	Chordata		Perciformes	Leiognathidae
+Lemnaceae	200	1	main	EXACT	FAMILY	Lemnaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Alismatales	Lemnaceae
+Lepismatidae	200	1	main	EXACT	FAMILY	Lepismatidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Zygentoma	Lepismatidae
+Leporidae	200	1	main	EXACT	FAMILY	Leporidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Lagomorpha	Leporidae
+Libellulidae	200	1	main	EXACT	FAMILY	Libellulidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Odonata	Libellulidae
+Liliaceae	200	1	main	EXACT	FAMILY	Liliaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae
+Limacidae	200	1	main	EXACT	FAMILY	Limacidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda	Stylommatophora	Limacidae
+Limacodidae	200	1	main	EXACT	FAMILY	Limacodidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Lepidoptera	Limacodidae
+Limulidae	200	1	main	EXACT	FAMILY	Limulidae	ACCEPTED	96	Animalia	Arthropoda	Merostomata	Xiphosurida	Limulidae
+Linaceae	200	1	main	EXACT	FAMILY	Linaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae
+Loganiaceae	200	1	main	EXACT	FAMILY	Loganiaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Loganiaceae
+Lophiidae	200	1	main	EXACT	FAMILY	Lophiidae	ACCEPTED	96	Animalia	Chordata		Lophiiformes	Lophiidae
+Loranthaceae	200	1	main	EXACT	FAMILY	Loranthaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Santalales	Loranthaceae
+Lumbricidae	200	1	main	EXACT	FAMILY	Lumbricidae	ACCEPTED	96	Animalia	Annelida	Clitellata	Crassiclitellata	Lumbricidae
+Lycoperdaceae	200	1	main	EXACT	FAMILY	Lycoperdaceae	ACCEPTED	96	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Lycoperdaceae
+Lycopodiaceae	200	1	main	EXACT	FAMILY	Lycopodiaceae	ACCEPTED	96	Plantae	Tracheophyta	Lycopodiopsida	Lycopodiales	Lycopodiaceae
+Lythraceae	200	1	main	EXACT	FAMILY	Lythraceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae
+Macrura	200	0		NONE									
+Mactridae	200	1	main	EXACT	FAMILY	Mactridae	ACCEPTED	96	Animalia	Mollusca	Bivalvia	Venerida	Mactridae
+Magnoliaceae	200	1	main	EXACT	FAMILY	Magnoliaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Magnoliales	Magnoliaceae
+Malvaceae	200	1	main	EXACT	FAMILY	Malvaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Malvales	Malvaceae
+Manidae	200	1	main	EXACT	FAMILY	Manidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Pholidota	Manidae
+Mantidae	200	1	main	EXACT	FAMILY	Mantidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Mantodea	Mantidae
+Marsileaceae	200	1	main	EXACT	FAMILY	Marsileaceae	ACCEPTED	96	Plantae	Tracheophyta	Polypodiopsida	Salviniales	Marsileaceae
+Meliaceae	200	1	main	EXACT	FAMILY	Meliaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Meliaceae
+Meloidae	200	1	main	EXACT	FAMILY	Meloidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Coleoptera	Meloidae
+Menispermaceae	200	1	main	EXACT	FAMILY	Menispermaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Menispermaceae
+Menyanthaceae	200	1	main	EXACT	FAMILY	Menyanthaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae
+Microhylidae	200	1	main	EXACT	FAMILY	Microhylidae	ACCEPTED	96	Animalia	Chordata	Amphibia	Anura	Microhylidae
+Mobulidae	200	1	main	EXACT	FAMILY	Mobulidae	ACCEPTED	96	Animalia	Chordata	Elasmobranchii	Myliobatiformes	Mobulidae
+Molidae	200	1	main	EXACT	FAMILY	Molidae	ACCEPTED	96	Animalia	Chordata		Tetraodontiformes	Molidae
+Monascaceae	200	1	main	EXACT	FAMILY	Monascaceae	ACCEPTED	96	Fungi	Ascomycota	Eurotiomycetes	Eurotiales	Monascaceae
+Moraceae	200	1	main	EXACT	FAMILY	Moraceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Rosales	Moraceae
+Motacillidae	200	1	main	EXACT	FAMILY	Motacillidae	ACCEPTED	96	Animalia	Chordata	Aves	Passeriformes	Motacillidae
+Mugilidae	200	1	main	EXACT	FAMILY	Mugilidae	ACCEPTED	96	Animalia	Chordata		Mugiliformes	Mugilidae
+Muraenesocidae	200	1	main	EXACT	FAMILY	Muraenesocidae	ACCEPTED	96	Animalia	Chordata		Anguilliformes	Muraenesocidae
+Muraenidae	200	1	main	EXACT	FAMILY	Muraenidae	ACCEPTED	96	Animalia	Chordata		Anguilliformes	Muraenidae
+Muricidae	200	1	main	EXACT	FAMILY	Muricidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda	Neogastropoda	Muricidae
+Muridae	200	1	main	EXACT	FAMILY	Muridae	ACCEPTED	96	Animalia	Chordata	Mammalia	Rodentia	Muridae
+Musaceae	200	1	main	EXACT	FAMILY	Musaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Zingiberales	Musaceae
+Muscidae	200	1	main	EXACT	FAMILY	Muscidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Diptera	Muscidae
+Mustelidae	200	1	main	EXACT	FAMILY	Mustelidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Carnivora	Mustelidae
+Myricaceae	200	1	main	EXACT	FAMILY	Myricaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Fagales	Myricaceae
+Myristicaceae	200	1	main	EXACT	FAMILY	Myristicaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Magnoliales	Myristicaceae
+Myrmeleontidae	200	1	main	EXACT	FAMILY	Myrmeleontidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Neuroptera	Myrmeleontidae
+Myrsinaceae	200	1	main	EXACT	FAMILY	Myrsinaceae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae
+Myrtaceac	200	1	main	FUZZY	FAMILY	Myrtaceae	ACCEPTED	85	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Myrtaceae
+Myrtaceae	200	1	main	EXACT	FAMILY	Myrtaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Myrtaceae
+Mytilidae	200	1	main	EXACT	FAMILY	Mytilidae	ACCEPTED	96	Animalia	Mollusca	Bivalvia	Mytilida	Mytilidae
+Novaculinidae	200	0		NONE									
+Nyctaginaceae	200	1	main	EXACT	FAMILY	Nyctaginaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Nyctaginaceae
+Nymphaeaceae	200	1	main	EXACT	FAMILY	Nymphaeaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae
+Ochotonidae	200	1	main	EXACT	FAMILY	Ochotonidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Lagomorpha	Ochotonidae
+Octopodidae	200	1	main	EXACT	FAMILY	Octopodidae	ACCEPTED	96	Animalia	Mollusca	Cephalopoda	Octopoda	Octopodidae
+Ogcocephalidae	200	1	main	EXACT	FAMILY	Ogcocephalidae	ACCEPTED	96	Animalia	Chordata		Lophiiformes	Ogcocephalidae
+Oleaceae	200	1	main	EXACT	FAMILY	Oleaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Oleaceae
+Onagraceae	200	1	main	EXACT	FAMILY	Onagraceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae
+Ophioglossaceae	200	1	main	EXACT	FAMILY	Ophioglossaceae	ACCEPTED	96	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae
+Orchidaceae	200	1	main	EXACT	FAMILY	Orchidaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae
+Oriolidae	200	1	main	EXACT	FAMILY	Oriolidae	ACCEPTED	96	Animalia	Chordata	Aves	Passeriformes	Oriolidae
+Orobanchaceae	200	1	main	EXACT	FAMILY	Orobanchaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae
+Osmundaceae	200	1	main	EXACT	FAMILY	Osmundaceae	ACCEPTED	96	Plantae	Tracheophyta	Polypodiopsida	Osmundales	Osmundaceae
+Ostreidae	200	1	main	EXACT	FAMILY	Ostreidae	ACCEPTED	96	Animalia	Mollusca	Bivalvia	Ostreida	Ostreidae
+Otariidae	200	1	main	EXACT	FAMILY	Otariidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Carnivora	Otariidae
+Otididae	200	1	main	EXACT	FAMILY	Otididae	ACCEPTED	96	Animalia	Chordata	Aves	Otidiformes	Otididae
+Oxalidaceae	200	1	main	EXACT	FAMILY	Oxalidaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Oxalidales	Oxalidaceae
+Paeoniaceae	200	1	main	EXACT	FAMILY	Paeoniaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Paeoniaceae
+Paguridae	200	1	main	EXACT	FAMILY	Paguridae	ACCEPTED	96	Animalia	Arthropoda	Malacostraca	Decapoda	Paguridae
+Palaemonidae	200	1	main	EXACT	FAMILY	Palaemonidae	ACCEPTED	96	Animalia	Arthropoda	Malacostraca	Decapoda	Palaemonidae
+Palinuridae	200	1	main	EXACT	FAMILY	Palinuridae	ACCEPTED	96	Animalia	Arthropoda	Malacostraca	Decapoda	Palinuridae
+Palmae	200	1	main	EXACT	FAMILY	Palmae	SYNONYM	96	Plantae	Tracheophyta	Liliopsida	Arecales	Arecaceae
+Papaveraceae	200	1	main	EXACT	FAMILY	Papaveraceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae
+Papilionidae	200	1	main	EXACT	FAMILY	Papilionidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Lepidoptera	Papilionidae
+Paradoxosomatidae	200	1	main	EXACT	FAMILY	Paradoxosomatidae	ACCEPTED	96	Animalia	Arthropoda	Diplopoda	Polydesmida	Paradoxosomatidae
+Paralichthyidae	200	1	main	EXACT	FAMILY	Paralichthyidae	ACCEPTED	96	Animalia	Chordata		Pleuronectiformes	Paralichthyidae
+Paridae	200	1	main	EXACT	FAMILY	Paridae	ACCEPTED	96	Animalia	Chordata	Aves	Passeriformes	Paridae
+Parmeliaceae	200	1	main	EXACT	FAMILY	Parmeliaceae	ACCEPTED	96	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae
+Passifloraceae	200	1	main	EXACT	FAMILY	Passifloraceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Passifloraceae
+Pedaliaceae	200	1	main	EXACT	FAMILY	Pedaliaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Pedaliaceae
+Pegasidae	200	1	main	EXACT	FAMILY	Pegasidae	ACCEPTED	96	Animalia	Chordata		Gasterosteiformes	Pegasidae
+Pelecanidae	200	1	main	EXACT	FAMILY	Pelecanidae	ACCEPTED	96	Animalia	Chordata	Aves	Pelecaniformes	Pelecanidae
+Penaeinae	200	1	main	FUZZY	FAMILY	Penaeidae	ACCEPTED	85	Animalia	Arthropoda	Malacostraca	Decapoda	Penaeidae
+Pentatomidae	200	1	main	EXACT	FAMILY	Pentatomidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Hemiptera	Pentatomidae
+Petauristidae	200	1	main	EXACT	FAMILY	Petauristidae	SYNONYM	96	Animalia	Arthropoda	Insecta	Diptera	Trichoceridae
+Petromyzonidae	200	1	main	EXACT	FAMILY	Petromyzonidae	SYNONYM	96	Animalia	Chordata	Petromyzonti	Petromyzontiformes	Petromyzontidae
+Phalacrocoracidae	200	1	main	EXACT	FAMILY	Phalacrocoracidae	ACCEPTED	96	Animalia	Chordata	Aves	Suliformes	Phalacrocoracidae
+Phasianidae	200	1	main	EXACT	FAMILY	Phasianidae	ACCEPTED	96	Animalia	Chordata	Aves	Galliformes	Phasianidae
+Philomycidae	200	1	main	EXACT	FAMILY	Philomycidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda	Stylommatophora	Philomycidae
+Phocidae	200	1	main	EXACT	FAMILY	Phocidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Carnivora	Phocidae
+Phrymaceae	200	1	main	EXACT	FAMILY	Phrymaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Phrymaceae
+Physeteridae	200	1	main	EXACT	FAMILY	Physeteridae	ACCEPTED	96	Animalia	Chordata	Mammalia	Cetacea	Physeteridae
+Phytolaccaceae	200	1	main	EXACT	FAMILY	Phytolaccaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Phytolaccaceae
+Picidae	200	1	main	EXACT	FAMILY	Picidae	ACCEPTED	96	Animalia	Chordata	Aves	Piciformes	Picidae
+Pinaceae	200	1	main	EXACT	FAMILY	Pinaceae	ACCEPTED	96	Plantae	Tracheophyta	Pinopsida	Pinales	Pinaceae
+Piperaceae	200	1	main	EXACT	FAMILY	Piperaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Piperales	Piperaceae
+Pittosporaceae	200	1	main	EXACT	FAMILY	Pittosporaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Apiales	Pittosporaceae
+Placunidae	200	1	main	EXACT	FAMILY	Placunidae	ACCEPTED	96	Animalia	Mollusca	Bivalvia	Pectinida	Placunidae
+Plantaginaceae	200	1	main	EXACT	FAMILY	Plantaginaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae
+Platanaceae	200	1	main	EXACT	FAMILY	Platanaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Proteales	Platanaceae
+Platanistidae	200	1	main	EXACT	FAMILY	Platanistidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Cetacea	Platanistidae
+Platysternidae	200	1	main	EXACT	FAMILY	Platysternidae	ACCEPTED	96	Animalia	Chordata	Testudines		Platysternidae
+Plecoglossidae	200	1	main	EXACT	FAMILY	Plecoglossidae	ACCEPTED	96	Animalia	Chordata		Osmeriformes	Plecoglossidae
+Pleuronectidae	200	1	main	EXACT	FAMILY	Pleuronectidae	ACCEPTED	96	Animalia	Chordata		Pleuronectiformes	Pleuronectidae
+Ploceidae	200	1	main	EXACT	FAMILY	Ploceidae	ACCEPTED	96	Animalia	Chordata	Aves	Passeriformes	Ploceidae
+Podicipedidae	200	1	main	EXACT	FAMILY	Podicipedidae	ACCEPTED	96	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae
+Polygalaceae	200	1	main	EXACT	FAMILY	Polygalaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae
+Polygonaceae	200	1	main	EXACT	FAMILY	Polygonaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae
+Polypodiaceae	200	1	main	EXACT	FAMILY	Polypodiaceae	ACCEPTED	96	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae
+Polyporaceae	200	1	main	EXACT	FAMILY	Polyporaceae	ACCEPTED	96	Fungi	Basidiomycota	Agaricomycetes	Polyporales	Polyporaceae
+Pomadasyidae	200	1	main	EXACT	FAMILY	Pomadasyidae	SYNONYM	96	Animalia	Chordata		Perciformes	Haemulidae
+Pontederiaceae	200	1	main	EXACT	FAMILY	Pontederiaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Commelinales	Pontederiaceae
+Portulacaceae	200	1	main	EXACT	FAMILY	Portulacaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Portulacaceae
+Portunidae	200	1	main	EXACT	FAMILY	Portunidae	ACCEPTED	96	Animalia	Arthropoda	Malacostraca	Decapoda	Portunidae
+Potamogetonaceae	200	1	main	EXACT	FAMILY	Potamogetonaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae
+Primulacae	200	1	main	FUZZY	FAMILY	Primulaceae	ACCEPTED	85	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae
+Pristidae	200	1	main	EXACT	FAMILY	Pristidae	ACCEPTED	96	Animalia	Chordata	Elasmobranchii	Rhinopristiformes	Pristidae
+Pristigasteridae	200	1	main	EXACT	FAMILY	Pristigasteridae	ACCEPTED	96	Animalia	Chordata		Clupeiformes	Pristigasteridae
+Proboscidae	200	1	main	FUZZY	FAMILY	Proboscidea	ACCEPTED	85	Animalia	Chordata	Mammalia		Proboscidea
+Psittacidae	200	1	main	EXACT	FAMILY	Psittacidae	ACCEPTED	96	Animalia	Chordata	Aves	Psittaciformes	Psittacidae
+Psychidae	200	1	main	EXACT	FAMILY	Psychidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Lepidoptera	Psychidae
+Pteridaceae	200	1	main	EXACT	FAMILY	Pteridaceae	ACCEPTED	96	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Pteridaceae
+Pteriidae	200	1	main	EXACT	FAMILY	Pteriidae	ACCEPTED	96	Animalia	Mollusca	Bivalvia	Ostreida	Pteriidae
+Pteroclidae	200	1	main	EXACT	FAMILY	Pteroclidae	ACCEPTED	96	Animalia	Chordata	Aves	Ciconiiformes	Pteroclidae
+Pteropodidae	200	1	main	EXACT	FAMILY	Pteropodidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Chiroptera	Pteropodidae
+Pthiridae	200	1	main	EXACT	FAMILY	Pthiridae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Psocodea	Pthiridae
+Punicacea	200	1	main	FUZZY	FAMILY	Punicaceae	SYNONYM	84	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae
+Pyralidae	200	1	main	EXACT	FAMILY	Pyralidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Lepidoptera	Pyralidae
+Pyrolaceae	200	1	main	EXACT	FAMILY	Pyrolaceae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae
+Rajidae	200	1	main	EXACT	FAMILY	Rajidae	ACCEPTED	96	Animalia	Chordata	Elasmobranchii	Rajiformes	Rajidae
+Rallidae	200	1	main	EXACT	FAMILY	Rallidae	ACCEPTED	96	Animalia	Chordata	Aves	Gruiformes	Rallidae
+Ranidae	200	1	main	EXACT	FAMILY	Ranidae	ACCEPTED	95	Animalia	Chordata	Amphibia	Anura	Ranidae
+Ranunculaceae	200	1	main	EXACT	FAMILY	Ranunculaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae
+Rhacophoridae	200	1	main	EXACT	FAMILY	Rhacophoridae	ACCEPTED	96	Animalia	Chordata	Amphibia	Anura	Rhacophoridae
+Rhamnaceae	200	1	main	EXACT	FAMILY	Rhamnaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rhamnaceae
+Rhinocerofidae	200	1	main	FUZZY	FAMILY	Rhinocerotidae	ACCEPTED	85	Animalia	Chordata	Mammalia	Perissodactyla	Rhinocerotidae
+Rhinocerotidae	200	1	main	EXACT	FAMILY	Rhinocerotidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Perissodactyla	Rhinocerotidae
+Rhinolophidae	200	1	main	EXACT	FAMILY	Rhinolophidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Chiroptera	Rhinolophidae
+Rhinotermitidae	200	1	main	EXACT	FAMILY	Rhinotermitidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Blattodea	Rhinotermitidae
+Rhizostomatidae	200	1	main	EXACT	FAMILY	Rhizostomatidae	ACCEPTED	96	Animalia	Cnidaria	Scyphozoa	Rhizostomeae	Rhizostomatidae
+Rosaceae	200	1	main	EXACT	FAMILY	Rosaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae
+Rosacean	200	1	main	FUZZY	FAMILY	Rosaceae	ACCEPTED	85	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae
+Rubiaceae	200	1	main	EXACT	FAMILY	Rubiaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae
+Rutaceae	200	1	main	EXACT	FAMILY	Rutaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Rutaceae
+Salangidae	200	1	main	EXACT	FAMILY	Salangidae	ACCEPTED	96	Animalia	Chordata		Osmeriformes	Salangidae
+Salicaceae	200	1	main	EXACT	FAMILY	Salicaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae
+Salmonidae	200	1	main	EXACT	FAMILY	Salmonidae	ACCEPTED	96	Animalia	Chordata		Salmoniformes	Salmonidae
+Santalaceae	200	1	main	EXACT	FAMILY	Santalaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Santalales	Santalaceae
+Sapindaceae	200	1	main	EXACT	FAMILY	Sapindaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Sapindaceae
+Sargassaceae	200	1	main	EXACT	FAMILY	Sargassaceae	ACCEPTED	96	Chromista	Ochrophyta	Phaeophyceae	Fucales	Sargassaceae
+Sargentodoxaceae	200	1	main	EXACT	FAMILY	Sargentodoxaceae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Lardizabalaceae
+Saturniidae	200	1	alternative	EXACT	FAMILY	Saturniidae	ACCEPTED	95	Animalia	Arthropoda	Insecta	Lepidoptera	Saturniidae
+Saururaceae	200	1	main	EXACT	FAMILY	Saururaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Piperales	Saururaceae
+Saxifragaceae	200	1	main	EXACT	FAMILY	Saxifragaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae
+Scalpellidae	200	1	main	EXACT	FAMILY	Scalpellidae	ACCEPTED	96	Animalia	Arthropoda	Maxillopoda	Pedunculata	Scalpellidae
+Scarabacidae	200	1	main	FUZZY	FAMILY	Scarabaeidae	ACCEPTED	85	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae
+Scarabaeoidea	200	0		NONE									
+Scatophagidae	200	1	main	EXACT	FAMILY	Scatophagidae	ACCEPTED	96	Animalia	Chordata		Perciformes	Scatophagidae
+Schizaeaceae	200	1	main	EXACT	FAMILY	Schizaeaceae	ACCEPTED	96	Plantae	Tracheophyta	Polypodiopsida	Schizaeales	Schizaeaceae
+Sciaenidae	200	1	main	EXACT	FAMILY	Sciaenidae	ACCEPTED	96	Animalia	Chordata		Perciformes	Sciaenidae
+Scincidae	200	1	main	EXACT	FAMILY	Scincidae	ACCEPTED	96	Animalia	Chordata	Squamata		Scincidae
+Sciuridae	200	1	main	EXACT	FAMILY	Sciuridae	ACCEPTED	96	Animalia	Chordata	Mammalia	Rodentia	Sciuridae
+Scolopacidae	200	1	main	EXACT	FAMILY	Scolopacidae	ACCEPTED	96	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae
+Scolopendridae	200	1	main	EXACT	FAMILY	Scolopendridae	ACCEPTED	96	Animalia	Arthropoda	Chilopoda	Scolopendromorpha	Scolopendridae
+Scombridae	200	1	main	EXACT	FAMILY	Scombridae	ACCEPTED	96	Animalia	Chordata		Perciformes	Scombridae
+Scrophulariaceae	200	1	main	EXACT	FAMILY	Scrophulariaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae
+Selaginellaceae	200	1	main	EXACT	FAMILY	Selaginellaceae	ACCEPTED	96	Plantae	Tracheophyta	Lycopodiopsida	Selaginellales	Selaginellaceae
+Sepiolidae	200	1	main	EXACT	FAMILY	Sepiolidae	ACCEPTED	96	Animalia	Mollusca	Cephalopoda	Sepiida	Sepiolidae
+Serranidae	200	1	main	EXACT	FAMILY	Serranidae	ACCEPTED	96	Animalia	Chordata		Perciformes	Serranidae
+Siluridae	200	1	main	EXACT	FAMILY	Siluridae	ACCEPTED	96	Animalia	Chordata		Siluriformes	Siluridae
+Simaroubaceae	200	1	main	EXACT	FAMILY	Simaroubaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Simaroubaceae
+Sinopotamidae	200	1	main	EXACT	FAMILY	Sinopotamidae	SYNONYM	96	Animalia	Arthropoda	Malacostraca	Decapoda	Potamidae
+Sipunculidae	200	1	main	EXACT	FAMILY	Sipunculidae	ACCEPTED	96	Animalia	Sipuncula	Sipunculidea	Sipunculiformes	Sipunculidae
+Sisoridae	200	1	main	EXACT	FAMILY	Sisoridae	ACCEPTED	96	Animalia	Chordata		Siluriformes	Sisoridae
+Solanaceae	200	1	main	EXACT	FAMILY	Solanaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Solanales	Solanaceae
+Solenidae	200	1	main	EXACT	FAMILY	Solenidae	ACCEPTED	96	Animalia	Mollusca	Bivalvia	Adapedonta	Solenidae
+Solieriaceae	200	1	main	EXACT	FAMILY	Solieriaceae	ACCEPTED	96	Plantae	Rhodophyta	Florideophyceae	Gigartinales	Solieriaceae
+Sparganiaceae	200	1	main	EXACT	FAMILY	Sparganiaceae	ACCEPTED	96	Plantae				Sparganiaceae
+Sphingidae	200	1	main	EXACT	FAMILY	Sphingidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae
+Spongillidae	200	1	main	EXACT	FAMILY	Spongillidae	ACCEPTED	96	Animalia	Porifera	Demospongiae	Spongillida	Spongillidae
+Staphyleaceae	200	1	main	EXACT	FAMILY	Staphyleaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Crossosomatales	Staphyleaceae
+Staphylinidae	200	1	main	EXACT	FAMILY	Staphylinidae	ACCEPTED	95	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae
+Stemonaceae	200	1	main	EXACT	FAMILY	Stemonaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Pandanales	Stemonaceae
+Sterculiaceae	200	1	main	EXACT	FAMILY	Sterculiaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Malvales	Sterculiaceae
+Sticaceae	200	0		NONE									
+Strigidae	200	1	main	EXACT	FAMILY	Strigidae	ACCEPTED	96	Animalia	Chordata	Aves	Strigiformes	Strigidae
+Stromateidae	200	1	main	EXACT	FAMILY	Stromateidae	ACCEPTED	96	Animalia	Chordata		Perciformes	Stromateidae
+Strongylocentrotidae	200	1	main	EXACT	FAMILY	Strongylocentrotidae	ACCEPTED	96	Animalia	Echinodermata	Echinoidea	Camarodonta	Strongylocentrotidae
+Sturnidae	200	1	main	EXACT	FAMILY	Sturnidae	ACCEPTED	96	Animalia	Chordata	Aves	Passeriformes	Sturnidae
+Styracaceae	200	1	main	EXACT	FAMILY	Styracaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ericales	Styracaceae
+Suidae	200	1	main	EXACT	FAMILY	Suidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Artiodactyla	Suidae
+Symplocaceae	200	1	main	EXACT	FAMILY	Symplocaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ericales	Symplocaceae
+Synanceiidae	200	1	main	EXACT	FAMILY	Synanceiidae	ACCEPTED	96	Animalia	Chordata		Scorpaeniformes	Synanceiidae
+Synbranchidae	200	1	main	EXACT	FAMILY	Synbranchidae	ACCEPTED	96	Animalia	Chordata		Synbranchiformes	Synbranchidae
+Syngnathidae	200	1	main	EXACT	FAMILY	Syngnathidae	ACCEPTED	96	Animalia	Chordata		Syngnathiformes	Syngnathidae
+Synodontidae	200	1	main	EXACT	FAMILY	Synodontidae	ACCEPTED	96	Animalia	Chordata		Aulopiformes	Synodontidae
+Tabanidae	200	1	main	EXACT	FAMILY	Tabanidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Diptera	Tabanidae
+Talpidae	200	1	main	EXACT	FAMILY	Talpidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Soricomorpha	Talpidae
+Tamaricaceae	200	1	main	EXACT	FAMILY	Tamaricaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Tamaricaceae
+Taxaceae	200	1	main	EXACT	FAMILY	Taxaceae	ACCEPTED	96	Plantae	Tracheophyta	Pinopsida	Pinales	Taxaceae
+Taxodiaceae	200	1	main	EXACT	FAMILY	Taxodiaceae	ACCEPTED	96	Plantae	Tracheophyta	Pinopsida	Pinales	Taxodiaceae
+Temnopleuridae	200	1	main	EXACT	FAMILY	Temnopleuridae	ACCEPTED	96	Animalia	Echinodermata	Echinoidea	Camarodonta	Temnopleuridae
+Tenebrionidae	200	1	main	EXACT	FAMILY	Tenebrionidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Coleoptera	Tenebrionidae
+Testudinidae	200	1	main	EXACT	FAMILY	Testudinidae	ACCEPTED	96	Animalia	Chordata	Testudines		Testudinidae
+Tetranoidae	200	1	main	FUZZY	FAMILY	Tetraonidae	SYNONYM	84	Animalia	Chordata	Aves	Galliformes	Phasianidae
+Tetraodontidae	200	1	main	EXACT	FAMILY	Tetraodontidae	ACCEPTED	96	Animalia	Chordata		Tetraodontiformes	Tetraodontidae
+Tettigoniidae	200	1	main	EXACT	FAMILY	Tettigoniidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Orthoptera	Tettigoniidae
+Theaceae	200	1	main	EXACT	FAMILY	Theaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Ericales	Theaceae
+Thymelaceae	200	1	main	EXACT	FAMILY	Thymelaceae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Malvales	Thymelaeaceae
+Tiliaceae	200	1	main	EXACT	FAMILY	Tiliaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Malvales	Tiliaceae
+Trapaceae	200	1	main	EXACT	FAMILY	Trapaceae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae
+Triakidae	200	1	main	EXACT	FAMILY	Triakidae	ACCEPTED	96	Animalia	Chordata	Elasmobranchii	Carcharhiniformes	Triakidae
+Trichiuridae	200	1	main	EXACT	FAMILY	Trichiuridae	ACCEPTED	96	Animalia	Chordata		Perciformes	Trichiuridae
+Tricholomataceae	200	1	main	EXACT	FAMILY	Tricholomataceae	ACCEPTED	96	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae
+Tridacnidae	200	1	main	EXACT	FAMILY	Tridacnidae	ACCEPTED	96	Animalia	Mollusca	Bivalvia	Venerida	Tridacnidae
+Trionychidae	200	1	main	EXACT	FAMILY	Trionychidae	ACCEPTED	96	Animalia	Chordata	Testudines		Trionychidae
+Trochidae	200	1	main	EXACT	FAMILY	Trochidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda	Trochida	Trochidae
+Tropaeolaceae	200	1	main	EXACT	FAMILY	Tropaeolaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Tropaeolaceae
+Turbinidae	200	1	main	EXACT	FAMILY	Turbinidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda	Trochida	Turbinidae
+Turdidae	200	1	main	EXACT	FAMILY	Turdidae	ACCEPTED	96	Animalia	Chordata	Aves	Passeriformes	Turdidae
+Turnicidae	200	1	main	EXACT	FAMILY	Turnicidae	ACCEPTED	96	Animalia	Chordata	Aves	Charadriiformes	Turnicidae
+Turritellidae	200	1	main	EXACT	FAMILY	Turritellidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda		Turritellidae
+Typhaceae	200	1	main	EXACT	FAMILY	Typhaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae
+Ulmaceae	200	1	main	EXACT	FAMILY	Ulmaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Rosales	Ulmaceae
+Umbelliferae	200	1	main	EXACT	FAMILY	Umbelliferae	SYNONYM	96	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae
+Umbilicariaceae	200	1	main	EXACT	FAMILY	Umbilicariaceae	ACCEPTED	96	Fungi	Ascomycota	Lecanoromycetes	Umbilicariales	Umbilicariaceae
+Unionidae	200	1	main	EXACT	FAMILY	Unionidae	ACCEPTED	96	Animalia	Mollusca	Bivalvia	Unionida	Unionidae
+Upuppidae	200	1	main	FUZZY	FAMILY	Upupidae	ACCEPTED	85	Animalia	Chordata	Aves	Bucerotiformes	Upupidae
+Urocteidae	200	1	main	EXACT	FAMILY	Urocteidae	SYNONYM	96	Animalia	Arthropoda	Arachnida	Araneae	Oecobiidae
+Ursidae	200	1	main	EXACT	FAMILY	Ursidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Carnivora	Ursidae
+Urticaceae	200	1	main	EXACT	FAMILY	Urticaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Rosales	Urticaceae
+Usneaceae	200	1	main	EXACT	FAMILY	Usneaceae	SYNONYM	96	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae
+Ustilaginaceae	200	1	main	EXACT	FAMILY	Ustilaginaceae	ACCEPTED	96	Fungi	Basidiomycota	Ustilaginomycetes	Ustilaginales	Ustilaginaceae
+Valerianaceae	200	1	main	EXACT	FAMILY	Valerianaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Valerianaceae
+Varunidae	200	1	main	EXACT	FAMILY	Varunidae	ACCEPTED	96	Animalia	Arthropoda	Malacostraca	Decapoda	Varunidae
+Veneridae	200	1	main	EXACT	FAMILY	Veneridae	ACCEPTED	96	Animalia	Mollusca	Bivalvia	Venerida	Veneridae
+Verbenaceae	200	1	main	EXACT	FAMILY	Verbenaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Verbenaceae
+Vespertilionidae	200	1	main	EXACT	FAMILY	Vespertilionidae	ACCEPTED	96	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae
+Vespidae	200	1	main	EXACT	FAMILY	Vespidae	ACCEPTED	96	Animalia	Arthropoda	Insecta	Hymenoptera	Vespidae
+Violaceae	200	1	main	EXACT	FAMILY	Violaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae
+Viperidae	200	1	main	EXACT	FAMILY	Viperidae	ACCEPTED	96	Animalia	Chordata	Squamata		Viperidae
+Vitaceae	200	1	main	EXACT	FAMILY	Vitaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Vitales	Vitaceae
+Viverridae	200	1	main	EXACT	FAMILY	Viverridae	ACCEPTED	96	Animalia	Chordata	Mammalia	Carnivora	Viverridae
+Viviparidae	200	1	main	EXACT	FAMILY	Viviparidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda	Architaenioglossa	Viviparidae
+Volutidae	200	1	main	EXACT	FAMILY	Volutidae	ACCEPTED	96	Animalia	Mollusca	Gastropoda	Neogastropoda	Volutidae
+Zingiberaceae	200	1	main	EXACT	FAMILY	Zingiberaceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Zingiberales	Zingiberaceae
+Zosteraceae	200	1	main	EXACT	FAMILY	Zosteraceae	ACCEPTED	96	Plantae	Tracheophyta	Liliopsida	Alismatales	Zosteraceae
+Zygophyllaceae	200	1	main	EXACT	FAMILY	Zygophyllaceae	ACCEPTED	96	Plantae	Tracheophyta	Magnoliopsida	Zygophyllales	Zygophyllaceae

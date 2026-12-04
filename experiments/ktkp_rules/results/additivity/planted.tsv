@@ -1,0 +1,4 @@
+K	mult	rep	delta	target_Delta	oracle_Delta	Delta	Delta_lo	Delta_hi	contrast	contrast_lo	Delta_lowest_tertile	a_CI_above0	b_above_null	c_above_shuf	d_lowest_tertile_positive	detected	median_pct_rank	top1pct	top100
+10	1	0	3.2548	0.00146663	0.00146663	-0.000291279	-0.00066794	7.54734e-05	-0.000399362	-0.000845445	-0.00025305	False	False	False	False	False	0.171928	4	0
+100	1	0	1.77744	0.00146663	0.00146663	-9.53411e-05	-0.000566207	0.000381167	-0.000148131	-0.000668277	-0.00050537	False	False	False	False	False	0.126511	17	0
+1000	1	0	0.360214	0.00146663	0.00146663	-0.000418857	-0.000888719	6.43147e-05	-0.000555592	-0.00109797	-0.000399291	False	False	False	False	False	0.165912	44	0

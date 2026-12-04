@@ -1,0 +1,9 @@
+min_pos_lineages	indications	share_test_positives	test_positives	share_test_formulas_with_a_covered_positive
+1	6565	1.0	7940	0.9607
+2	4154	0.9062	7195	0.905
+3	2769	0.8332	6616	0.8603
+5	1568	0.7117	5651	0.7818
+10	663	0.5236	4157	0.6499
+20	239	0.3385	2688	0.4931
+50	32	0.1026	815	0.199
+100	8	0.0456	362	0.0956

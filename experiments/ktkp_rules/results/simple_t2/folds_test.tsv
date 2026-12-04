@@ -1,0 +1,94 @@
+task	check	passed	note
+2	B1: identical scores for every held-out formula and every group-0 formula (candidate only)	True	2780 held-out, 673 candidates
+2	calibration check (B1): slope = joint fit on the calibrated logit, intercept = offset fit, rows and deciles consistent	True	slope 0.9792 (Nelder-Mead 0.9792), intercept 0.0604 (0.0604), joint fit's intercept -0.0101
+2	top-10 lists: shape, distinct candidates, descending scores, and a positive is listed exactly when rank <= 10	True	2780 formulas, 4978 of 20113 positives in a list
+2	perturbation changed held-out herbs	True	
+2	fold-locality: fitting rows and labels unchanged	True	
+2	fold-locality: every part of every row unchanged	True	
+2	fold-locality: fitting dose rows and targets unchanged	True	
+2	calibration group: no part of fitting or held-out rows changes (dose part included)	True	
+2	own record: R and U vectors of the G1 reference unchanged	True	
+2	cross-fitting: R, U and median dose share of G1 rows unchanged	True	
+2	matching (cross-fitting): the centroids of G1's queries (other fitting groups) and the herb vectors they are matched with do not change when G1's herbs are exchanged; those of G2, the early-stopping, calibration and held-out queries (G1 included) change in H1 and R	True	
+2	cross-fitting: G2, early-stopping and held-out R, U and median dose share change	True	
+2	cross-fitting (doses only): G1 median dose share unchanged, G2 and held-out change	True	
+2	usage: U equals a direct count (200 herbs; log share over all reference formulas); the herbs without a fully dosed reference formula have the log share and NaN dose columns	True	1421 herbs with U; 359 without a fully dosed reference formula
+2	row order: the rows of every fitting query are in the fixed tie order	True	mean relative position of positives per fitting group [0.485, 0.489, 0.473]
+2	references: every formula of the fitting groups with herbs (indications and doses not required)	True	6676 of 6676 fitting-group formulas
+2	references: the indications of every formula replaced: references, herb blocks (H, R, C) of every reference and the herb vocabulary unchanged; the candidate frequency too	True	
+2	matching (unchanged data): the columns of the fitting rows of G1 (references: the other fitting groups, fully dosed) and of the held-out rows (all fitting groups) equal a loop computation of the centroids and cosines (blocks H1, H4, R, C1; Task 1 also the composition K)	True	320 rows compared
+2	calibration group: its formulas selected like the held-out ones (group 0 with the held-out rule)	True	2973 formulas, 62 without a candidate positive
+2	fitting and early-stopping queries (2026-12-02): every evaluable formula of the group (selected like the held-out ones), with or without a candidate positive, every query with rows	True	queries per group [2431, 2097, 2148, 2372], without a candidate positive [42, 56, 28, 30]
+2	fitting rows (2026-12-02): binary objective, no query groups, the rows weighted by ipw_weights: positives 1, the sampled negatives of a formula (candidates - positives) / sampled negatives, so every formula's weights add up to the candidates	True	6676 formulas, weights of the negatives 6.28-6.73
+2	query: held-out formulas = every held-out formula with herbs	True	2780 formulas, 912 without an indication in the vocabulary
+2	query: listed share = documented indications listed by the herb entry / all documented indications (out-of-vocabulary ones in the denominator and the numerator)	True	1001 held-out formulas with out-of-vocabulary indications
+2	query: K is the multi-hot over the vocabulary indications only	True	
+2	dose: B1 herb count = every herb of the formula; median dose share = all-herb shares of the reference (100 herbs); targets sum to 1 over the formula's candidate herbs	True	656 of 2780 held-out formulas have a herb outside the candidates
+2	split first: perturbation changed labels and herbs of group 0 and the held-out formulas	True	5753 formulas
+2	split first: candidate vocabularies unchanged	True	884 indications, 673 herbs
+2	split first: frequency, fitting rows and labels unchanged	True	
+2	split first: every part of every fitting and early-stopping row unchanged	True	
+2	split first: herb blocks of every reference unchanged	True	
+2	split first: fitted full model B3+H+R+C identical (100 fixed rounds)	True	
+2	split first: fitting and early-stopping dose rows and targets unchanged	True	
+2	split first: dose model B3 (training rule) identical	True	
+2	split first: every candidate has >= 5 formulas in the fitting groups	True	min indication 5, min herb 5.0; candidates with a missing frequency 0
+2	early stopping: the validation rows are every candidate of every early-stopping query, each query in the fixed tie order, built from the same parts as every other row (batches of the Sequence)	True	2372 queries x 673 candidates = 1596356 rows
+2	early stopping: the rows carry the herb blocks of the held-out rows (fitting-group reference)	True	
+2	training rule (B3): chosen round = first minimum of the recorded stopping measure; the training stopped patience rounds after it (or at the cap); the booster predicts and saves the best rounds	True	best 200, run 200
+2	early stopping (B3): the recorded stopping measure at the chosen round = the unweighted binary log loss (nats per row) over all candidates of the early-stopping queries, those without a candidate positive included, recomputed from the model's raw scores (float32: to 1e-6)	True	recorded 0.04757274, recomputed 0.04757274; 30 of 2372 queries without a candidate positive
+2	early stopping: perturbation changed labels and herbs of the early-stopping group and its candidate labels	True	2372 formulas
+2	early stopping: vocabularies, frequency, fitting rows and labels unchanged	True	
+2	early stopping: every part of the fitting, calibration and held-out rows and their herb blocks unchanged	True	
+2	early stopping: B3 refitted has identical trees up to the smaller chosen round count (only the rounds change)	True	rounds 200 -> 1
+2	early stopping: fitting dose rows and targets unchanged	True	
+2	training rule (dose B3): stopped patience rounds after the chosen round (or at the cap), chosen round = first minimum of the validation L2; identical trees up to the smaller chosen round count after the perturbation	True	rounds 29 -> 16
+2	layout: query columns identical across the candidate rows of a query	True	47 queries
+2	layout: herb-vector and has-block columns identical across the rows of a candidate	True	
+2	permutation I: multiset of vectors and masks among formula herbs preserved	True	1317 herbs permuted
+2	permutation I: herbs outside the pool keep their own vectors	True	
+2	permutation I: non-zeros of the fitting rows (recorded)	True	observed 7,441, permuted 6,844, ratio 0.920
+2	permutation I: the matching columns see the permuted vectors (profiles and centroids are computed after the permutation): exactly the blocks of the permuted group change (none for I) (Task 1: the composition matching column K is not permuted) and the permuted split's columns equal a loop computation from its permuted blocks	True	changed: []
+2	permutation H: multiset of vectors and masks among formula herbs preserved	True	1421 herbs permuted
+2	permutation H: herbs outside the pool keep their own vectors	True	
+2	permutation H: non-zeros of the fitting rows (recorded)	True	observed 41,783,921, permuted 68,127,374, ratio 1.630
+2	permutation H: the matching columns see the permuted vectors (profiles and centroids are computed after the permutation): exactly the blocks of the permuted group change (Task 1: the composition matching column K is not permuted) and the permuted split's columns equal a loop computation from its permuted blocks	True	changed: ['H1', 'H2', 'H3', 'H4']
+2	permutation R: multiset of vectors and masks among formula herbs preserved	True	1421 herbs permuted
+2	permutation R: herbs outside the pool keep their own vectors	True	
+2	permutation R: non-zeros of the fitting rows (recorded)	True	observed 73,245,493, permuted 96,414,310, ratio 1.316
+2	permutation R: the matching columns see the permuted vectors (profiles and centroids are computed after the permutation): exactly the blocks of the permuted group change (Task 1: the composition matching column K is not permuted) and the permuted split's columns equal a loop computation from its permuted blocks	True	changed: ['R']
+2	permutation C: multiset of vectors and masks among formula herbs preserved	True	846 herbs permuted
+2	permutation C: herbs outside the pool keep their own vectors	True	
+2	permutation C: non-zeros of the fitting rows (recorded)	True	observed 582,054,623, permuted 584,194,202, ratio 1.004
+2	permutation C: the matching columns see the permuted vectors (profiles and centroids are computed after the permutation): exactly the blocks of the permuted group change (Task 1: the composition matching column K is not permuted) and the permuted split's columns equal a loop computation from its permuted blocks	True	changed: ['C1', 'C2']
+2	saving: the models kept for SHAP are the CV seed 0 ones and, for Task 1, B3+H+R+C and B3+H+R+C-raw of the test split	True	
+2	tune stage: run_tune trains B1 on every configuration of the smoke grid (the default and the one that changes all three) with the training rule and records the stopping history up to the stop (float64, Task 2 also the dose L2); it scores no calibration or held-out row; a current history is not fitted again; the choice reads them and stops on a history of another stamp	True	4 rows
+2	tune stage: tuning.tsv equals the choice recomputed from the histories (the best stopping value at the best round, the earlier configuration on a tie, one chosen row per model and part), carries the stamp, and the fit with the chosen configuration of a job is that job's model (same history, same round)	True	chosen {'B1/ranking': 7, 'B1/dose': 0}
+2	stamp: the fit records the sha256 of every repository file the process loaded (also those imported after the stamp was made); a recorded file that changed since makes it stale and it is refitted	True	
+2	stamp: a fit with the current stamp is reused, a fit with another stamp is refitted	True	
+2	stamp: done.json and every fit carry the stamp	True	
+2	stamp: a done.json with the current stamp is not rewritten	True	
+2	tuned fits: every fit runs with the configuration tuning.tsv chose for its model and records it (B1 and B2 differ from each other and from the default; Task 2 also the dose regression's own configuration); the parameters of the saved booster are those values	True	
+2	V06: done.json lists its tables, scores and top-10 lists and the fit json its npz and the saved booster with their sha256; a fit file replaced after its json is detected and the fit is redone	True	
+2	saving: a seed 1 fit lists only its own npz, not the seed-0 booster of its fold (it did when that file existed when its job finished: the fit json depended on job order; reproduction check part 2)	True	['B1.npz']
+2	saving: the test split of seed 0 keeps the fitted booster and its column file (as the CV splits do); it is the model at the best round	True	60 trees, 2 columns
+2	outputs: formulas, positives, candidates, top10, scores have the files and columns of INTERFACE.md	True	2780 formulas, 20113 positives, 673 candidates
+2	per positive: a formula has one positives row per documented candidate (relevant)	True	
+2	per positive: nDCG and Recall at 5, 10, 20 (over every documented item) and AUC recomputed from the ranks, hit = rank <= 10	True	max |diff| 4.4e-16
+2	documented counts every documented item, the non-candidates included (every herb of the formula): documented = candidates + others, others exist	True	656 of 2780 formulas have non-candidate items; 877 of 20990 documented items are not candidates
+2	outputs: log loss, top-10 lists, nDCG@10 and the calibration check are recomputable from scores.npz and the Platt parameters	True	B2 slope 0.9784, intercept 0.0645, rounds 60
+2	outputs: stopping.tsv.gz holds the stopping measure of every round the rule trained (the chosen round + patience, or the cap; float64, read back exactly); its first minimum (binary log loss; dose: L2) is the chosen round	True	220 rows
+2	patience-50 sensitivity: rounds_patience50 = the patience rule on the recorded history (<= the chosen round); formulas_patience50.tsv.gz has the columns of formulas.tsv.gz; its measures, Platt fit, calibration check, ranks and top-10 lists equal a booster trained for that many rounds	True	B2: patience round 60, chosen round 60
+2	outputs: dose.tsv.gz has the herb count of the formula and the dosed candidate herbs of its scored rows	True	1646 formulas
+2	permutation output: formula + four measures, nnz, permuted herbs and the split's Label-AUC (macro and weighted, 2026-12-02) in the sidecar, stamp rule, no patience-50 sensitivity	True	1317 herbs permuted
+2	permutation refit: the statistic I refits B2 and uses the configuration tuning.tsv chose for B2 (not B1's, not the default); a refit with another choice is stale	True	
+2	rounds output: B2 with 100 fixed rounds (rounds = rounds_run = 100), measures, calibration check, stamp, the configuration tuning.tsv chose for B2	True	
+2	rounds: 100, 300 and 1000 are accepted, other round counts are refused	True	
+2	learning curve: the CV seed 0 fold 0 fit of the main match rule records, inside the fit, the fitting-row, stopping and held-out values by round, up to the cap (curves/B1.tsv, in the fit json's file list; Task 2 also the dose regression); the stopping column starts with the stopping history (which ends at the stop round), the held-out values are those of a booster trained for that many rounds, the model and its rounds are those of the fit made without the curve; no other fit has a curve file (not seed 1, not the test split, not the match-rule run)	True	patience-100 round 60, patience-50 round 60, 60 rounds recorded, 7 held-out rounds
+2	match-rule run: B1 and B2 fitted with the training rule, no patience-50 table, round or array, no dose model	True	
+2	match-rule run: B1 and B2 use the configuration tuning.tsv of the main rule chose for them (no tuning of their own, no dose configuration)	True	
+2	stamp: another stamp refits the split (done.json and the fits take it)	True	
+2	a changed tuning.tsv makes the fits stale: the split and the fit of the model whose choice moved are refitted with the new configuration (Task 2 also its dose configuration), a model whose choice did not move is reused	True	
+2	training rule: a fit records patience and cap, and is stale when the code's rule is another (patience, cap) or the fit was made with another (patience 50, no patience): the split and the fit are refitted	True	
+2	test stage: fitting formulas = every train formula, held-out lineages = test lineages only, no shared lineage	True	14801 train, 3337 evaluated test formulas
+2	test stage: five disjoint lineage groups cover the train lineages	True	formulas per group [2824, 3095, 2633, 3383, 2866]

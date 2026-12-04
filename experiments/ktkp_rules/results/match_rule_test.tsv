@@ -1,0 +1,4 @@
+check	passed	note
+L2 of analysis_static.py equals the rule for every formula indication	True	7010 formula indications x 2368 monograph indications; 0 rows differ
+L3 of analysis_static.py equals the rule for every formula indication	True	7010 formula indications x 2368 monograph indications; 0 rows differ
+L1 is inside L2 and L2 inside L3	True	

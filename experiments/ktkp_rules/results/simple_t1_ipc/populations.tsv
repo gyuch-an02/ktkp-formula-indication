@@ -1,0 +1,15 @@
+measure	n_rows	n_formulas	n_lineages	run
+label_auc	26331	8777	3756	cv
+label_auc_w	26331	8777	3756	cv
+dev_r2	26331	8777	3756	cv
+ndcg	26331	8777	3756	cv
+recall	26331	8777	3756	cv
+auc	26285	8772	3753	cv
+logloss	26331	8777	3756	cv
+label_auc	5985	1995	924	test
+label_auc_w	5985	1995	924	test
+dev_r2	5985	1995	924	test
+ndcg	5985	1995	924	test
+recall	5985	1995	924	test
+auc	5967	1989	923	test
+logloss	5985	1995	924	test

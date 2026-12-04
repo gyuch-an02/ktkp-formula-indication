@@ -1,0 +1,7 @@
+# SHAP here decomposes the raw score of the binary model (its log-odds, before Platt calibration), not a calibrated probability. A large SHAP value does not mean that the herb property is a biological cause of the indication; it is a decomposition of the model score. Formula-profile columns are constant within a formula and act on the score of a candidate only through interaction with the candidate identity; TreeSHAP splits that interaction credit between the features.
+task	fold	rows	rows_sample	rows_top10	rows_positive	sum_check_max_abs_diff	saved_score_max_abs_diff	seconds	maxrss_gb
+1	0	182563	168102	16570	2402	1.9539925233402755e-14	4.768345380767869e-07	267.8	6.4
+1	1	189053	174160	17190	2260	1.865174681370263e-14	4.7683310278046065e-07	167.3	5.8
+1	2	187031	172082	16970	2382	2.1316282072803006e-14	4.7682841497476147e-07	232.7	6.3
+1	3	245517	226252	22310	3152	1.2434497875801753e-14	4.7671796110648756e-07	197.9	5.8
+1	4	162160	149378	14730	2078	1.4210854715202004e-14	4.768298644819424e-07	182.1	6.2

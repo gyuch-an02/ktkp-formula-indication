@@ -1,0 +1,26 @@
+check	passed	note
+fold 0: training-fold terms unchanged by the held-out labels	True	3459 terms; labels changed in 6288 of 6293 held-out formulas
+fold 0: all-train terms change (old counting)	True	6578 -> 4842 terms
+fold 0: saved run used the training-fold terms in CV	True	
+fold 1: training-fold terms unchanged by the held-out labels	True	4069 terms; labels changed in 6287 of 6294 held-out formulas
+fold 1: all-train terms change (old counting)	True	6578 -> 5393 terms
+fold 1: saved run used the training-fold terms in CV	True	
+fold 2: training-fold terms unchanged by the held-out labels	True	4078 terms; labels changed in 6290 of 6292 held-out formulas
+fold 2: all-train terms change (old counting)	True	6578 -> 5331 terms
+fold 2: saved run used the training-fold terms in CV	True	
+fold 3: training-fold terms unchanged by the held-out labels	True	4245 terms; labels changed in 6285 of 6292 held-out formulas
+fold 3: all-train terms change (old counting)	True	6578 -> 5324 terms
+fold 3: saved run used the training-fold terms in CV	True	
+fold 4: training-fold terms unchanged by the held-out labels	True	4067 terms; labels changed in 6296 of 6299 held-out formulas
+fold 4: all-train terms change (old counting)	True	6578 -> 5292 terms
+fold 4: saved run used the training-fold terms in CV	True	
+scale 0: model B design equals model A design	True	4 indications
+scale 0: CV log-loss of B equals A, per indication	True	
+scale 0.25: CV log-loss of B differs from A	True	B - A: -0.11, +0.11, +0.02, -0.39
+scale 0: test predictions of B equal A	True	
+scale 0: every pair coefficient is exactly +0	True	
+saved core_m3_l5_s0.pkl: scale 0 and B test predictions equal A	True	
+saved core_m5_l10_s0.pkl: scale 0 and B test predictions equal A	True	
+saved core_m5_l3_s0.pkl: scale 0 and B test predictions equal A	True	
+saved core_m5_l5_s0.pkl: scale 0 and B test predictions equal A	True	
+saved core_m5_l5_s1.pkl: scale 0 and B test predictions equal A	True	

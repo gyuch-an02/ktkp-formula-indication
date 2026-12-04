@@ -1,0 +1,7 @@
+seed	M	L	metric	scope	A	B	diff	lo	hi	units	C_A	pair_scale	nonconverged	cv_gain_train
+0	10	5	AUC per formula	all test formulas	0.84679	0.84678	-0.00001	-0.00004	0.00001	2608	0.30000	0.12500	0	1.58178
+0	10	5	AP per formula	all test formulas	0.12426	0.12418	-0.00008	-0.00050	0.00045	2608	0.30000	0.12500	0	1.58178
+0	10	5	log-likelihood per formula	all test formulas	-11.18570	-11.18595	-0.00026	-0.00099	0.00053	3336	0.30000	0.12500	0	1.58178
+0	10	5	AUC per formula	test formulas with an applicable pair term	0.85553	0.85552	-0.00001	-0.00005	0.00003	1675	0.30000	0.12500	0	1.58178
+0	10	5	AP per formula	test formulas with an applicable pair term	0.13500	0.13486	-0.00014	-0.00078	0.00066	1675	0.30000	0.12500	0	1.58178
+0	10	5	AUC per indication	indications with pair terms	0.80895	0.80874	-0.00021	-0.00049	0.00003	83	0.30000	0.12500	0	1.58178

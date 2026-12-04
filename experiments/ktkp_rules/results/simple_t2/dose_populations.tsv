@@ -1,0 +1,5 @@
+measure	n_rows	n_formulas	n_lineages	run
+spearman	20598	6905	3113	cv
+overlap	26178	8736	3737	cv
+spearman	4892	1636	761	test
+overlap	5947	1984	916	test

@@ -1,0 +1,6 @@
+band	n_indications	train_positives	test_positives
+1-4	238	477	101
+5-9	47	303	63
+10-19	29	402	101
+20-49	14	368	81
+50+	1	50	18

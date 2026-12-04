@@ -1,0 +1,7 @@
+split	coefficient	fits	max_abs_diff	above_tolerance	tolerance	unconverged_r	worst_term	python_beta	r_beta	reference
+train	gA	6578	2.21865246e-08	0	1e-05	0	3687	-0.213217918	-0.21321794	R version 4.3.2 (2023-10-31) logistf 1.26.1
+train	gB	6578	6.39274025e-08	0	1e-05	0	357	-2.40959404	-2.40959411	R version 4.3.2 (2023-10-31) logistf 1.26.1
+train	beta	6578	6.39318025e-08	0	1e-05	0	357	2.87069382	2.87069388	R version 4.3.2 (2023-10-31) logistf 1.26.1
+test	gA	224	3.70015996e-09	0	1e-05	0	2916	-1.75556513	-1.75556512	R version 4.3.2 (2023-10-31) logistf 1.26.1
+test	gB	224	7.43399853e-09	0	1e-05	0	6356	-1.72743375	-1.72743374	R version 4.3.2 (2023-10-31) logistf 1.26.1
+test	beta	224	1.68405898e-08	0	1e-05	0	5617	-2.2395611	-2.23956108	R version 4.3.2 (2023-10-31) logistf 1.26.1

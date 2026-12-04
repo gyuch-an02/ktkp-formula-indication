@@ -1,0 +1,4 @@
+min_lineages_each_cell	pair_indication_terms	distinct_pairs	indications_with_a_term	share_test_positives_with_an_applicable_term	test_positives_with_an_applicable_term	share_test_formulas_with_an_applicable_term	applicable_test_cells
+3	30094	4035	1209	0.3356	2665	0.8183	744535
+5	6578	1353	400	0.203	1612	0.7578	254080
+10	731	222	84	0.0811	644	0.6265	49408

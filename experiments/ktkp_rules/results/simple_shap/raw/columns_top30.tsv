@@ -1,0 +1,32 @@
+# SHAP here decomposes the raw score of the binary model (its log-odds, before Platt calibration), not a calibrated probability. A large SHAP value does not mean that the herb property is a biological cause of the indication; it is a decomposition of the model score. Formula-profile columns are constant within a formula and act on the score of a candidate only through interaction with the candidate identity; TreeSHAP splits that interaction credit between the features.
+task	rank	key	group	block	name	label	mean_abs	min	max	folds_present	folds_split_on
+1	1	identity	B1	identity	Candidate identity	Candidate identity	0.34779042863094467	0.20158516214105776	0.4049410461977128	5	5.0
+1	2	match:H2	H	H matching	matching: H2	H matching: H2	0.20409699314709537	0.13502474111277943	0.25177601375809905	5	5.0
+1	3	match:H1	H	H matching	matching: H1	H matching: H1	0.19262298301793274	0.1666662248843963	0.2185004795610314	5	5.0
+1	4	frequency	B1	frequency	candidate frequency (log share)	Candidate frequency	0.18883313697405574	0.10795680123870052	0.2348398791327872	5	5.0
+1	5	match:R	R	R matching	matching: R	R matching: R	0.1533171100479392	0.10218513448215541	0.19907359002168426	5	5.0
+1	6	match:C1	C	C matching	matching: C1	C matching: C1	0.04811009102956153	0.02141511170343159	0.07016865172045936	5	5.0
+1	7	listed	Listed	listed	listed-indication share	Listed-indication share	0.04388279017487595	0.04115627272395894	0.05039372506824314	5	5.0
+1	8	match:H3	H	H matching	matching: H3	H matching: H3	0.04132586968065334	0.01779226539003266	0.07962893793165074	5	5.0
+1	9	match:C2	C	C matching	matching: C2	C matching: C2	0.03602591073528995	0.018345669463579104	0.06009612568865765	5	5.0
+1	10	match:H4	H	H matching	matching: H4	H matching: H4	0.02940399732873362	0.024913325512677487	0.037618351292154406	5	5.0
+1	11	nature:온(溫)	H	nature	온(溫)	H nature: warm	0.014030676598805733	0.0030846900588341	0.02271083374629384	5	5.0
+1	12	co-occurrence:M0008031	R	co-occurrence	강잠(僵蠶)	R co-occurrence: gangjam	0.007564155677748747	0.0	0.025594689391172668	5	3.0
+1	13	nature:열(熱)	H	nature	열(熱)	H nature: hot	0.0060819623603999865	0.0014901547462485816	0.015713554790759122	5	5.0
+1	14	co-occurrence:M0001574	R	co-occurrence	봉밀(蜂蜜)A	R co-occurrence: bongmilA	0.0058915470532068265	0.0	0.02841783890550373	4	2.0
+1	15	taste:고(苦)	H	taste	고(苦)	H taste: bitter	0.005753938330780378	0.0003443090166309639	0.010336734205224005	5	5.0
+1	16	usage:log_share	R	usage	log_share	R usage: log_share	0.0056392819070757595	0.002317717687959072	0.008966139122576692	5	5.0
+1	17	efficacy:淸熱	H	efficacy	청열(淸熱)	H efficacy: cheongyeol	0.005634203129746556	0.0	0.020631639640403578	5	3.0
+1	18	co-occurrence:M0004328	R	co-occurrence	홍화(紅花)	R co-occurrence: honghwa	0.005580603552139308	0.0009278858884880703	0.019143935424679518	5	5.0
+1	19	used part:뿌리	H	used part	뿌리	H used part: ppuri	0.0054387857000568725	0.0014283575875932311	0.013334520500609924	5	5.0
+1	20	co-occurrence:M0009119	R	co-occurrence	백작(白芍)	R co-occurrence: baekjak	0.0052710530449889175	0.003230368281420068	0.007765526072214153	5	5.0
+1	21	class:cls_Monoterpenoid	C	compound class	cls_Monoterpenoid	C class: Monoterpenoid	0.005173206653196743	0.0	0.01728091683091347	5	3.0
+1	22	co-occurrence:M0002546	R	co-occurrence	연육(蓮肉)	R co-occurrence: yeonyuk	0.004996500428916842	0.0	0.011242081518669735	5	4.0
+1	23	co-occurrence:M0003818	R	co-occurrence	초용담(草龍膽)	R co-occurrence: choyongdam	0.0048441898535982785	0.0	0.018252880971288223	5	4.0
+1	24	nature:한(寒)	H	nature	한(寒)	H nature: cold	0.004814857307784177	0.0	0.011706989250839624	5	4.0
+1	25	co-occurrence:M0002261	R	co-occurrence	시호(柴胡)A	R co-occurrence: sihoA	0.004808426816245019	0.0020085607303528866	0.011711791201225518	5	5.0
+1	26	co-occurrence:M0009026	R	co-occurrence	회생지황(懷生地黃)	R co-occurrence: hoesaengjihwang	0.004674265608042493	0.0	0.020821746058505758	5	3.0
+1	27	co-occurrence:M0004072	R	co-occurrence	하고초(夏枯草)A	R co-occurrence: hagochoA	0.0046694939408147736	0.0	0.020185879692169967	5	4.0
+1	28	co-occurrence:M0004183	R	co-occurrence	향백지(香白芷)A	R co-occurrence: hyangbaekjiA	0.004493457994254227	0.0011883108553911506	0.012547829100293	5	5.0
+1	29	co-occurrence:M0004030	R	co-occurrence	포공영(蒲公英)A	R co-occurrence: pogongyeongA	0.004429563788364715	0.0	0.011197571944532705	4	4.0
+1	30	co-occurrence:M0003656	R	co-occurrence	천마(天麻)A	R co-occurrence: cheonmaA	0.0043900341415472974	0.0008974074485159085	0.007678251963768485	5	5.0

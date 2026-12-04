@@ -1,0 +1,29 @@
+{
+ "n_E": 329,
+ "test_pos_share_in_E": 1.0,
+ "n_test": 3336,
+ "n_train": 14790,
+ "n_test_lineages": 1428,
+ "null_mean": -0.0001852960849646479,
+ "null_sd": 0.0004939508507959545,
+ "null_threshold": 0.0006272530881687999,
+ "null_p95": 0.00012905227777082473,
+ "null_n": 2,
+ "dref": 0.029332607690899168,
+ "margin_Delta": 0.0014666303845449584,
+ "decision": "interim (criteria b, g pending): not all of a, c, d, e hold; f does not hold",
+ "below": false,
+ "detmin": null,
+ "herb": {
+  "pairs_all": 5437,
+  "pairs_in_E": 4802,
+  "formulas": 1971,
+  "formulas_with_positive_in_E": 276,
+  "test_pos_share_in_E": 1.0
+ },
+ "n_lowest_tertile": 1123,
+ "n_dissimilar05": 1271,
+ "n_dissimilar03": 201,
+ "n_books_folds": 5,
+ "failed": false
+}

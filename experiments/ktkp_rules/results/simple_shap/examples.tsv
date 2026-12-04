@@ -1,0 +1,355 @@
+# SHAP here decomposes the raw score of the binary model (its log-odds, before Platt calibration), not a calibrated probability. A large SHAP value does not mean that the herb property is a biological cause of the indication; it is a decomposition of the model score. Formula-profile columns are constant within a formula and act on the score of a candidate only through interaction with the candidate identity; TreeSHAP splits that interaction credit between the features.
+task	example	fold	formula	formula_name	candidate	candidate_name	candidate_label	rank	score	direction	order	group	block	name	label	value	shap
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	up	1	R	R matching	matching: R	R matching: R	0.95638507604599	0.049280151800322324
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	up	2	C	C matching	matching: C1	C matching: C1	0.7983850240707397	0.043795808358046126
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	up	3	H	H matching	matching: H1	H matching: H1	0.8091210126876831	0.021673566179331503
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	up	4	C	C coverage	coverage: C2	C coverage: C2	1.0	0.020109615704117983
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	up	5	R	usage	largest_dose_share	R usage: largest_dose_share	0.31710925698280334	0.018157557567460167
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	up	6	H	H matching	matching: H4	H matching: H4	0.7069625854492188	0.00527534661566718
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	up	7	R	R coverage	coverage: R	R coverage: R	1.0	0.004981196281153203
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	up	8	H	H coverage	coverage: H3	H coverage: H3	1.0	0.002766129822211559
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	down	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-7.196472644805908	-0.22165350484009397
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	down	2	K	K matching	matching: K	K matching: K	0.07023613154888153	-0.10435621241678918
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	down	3	B1	identity	Candidate identity	Candidate identity	260.0	-0.10195138597915507
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	down	4	R	usage	log_share	R usage: log_share	-2.8104135990142822	-0.09654145314782889
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	down	5	R	usage	median_dose_share	R usage: median_dose_share	0.09493104368448257	-0.03297255832303487
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	down	6	H	H matching	matching: H3	H matching: H3	0.7145075798034668	-0.030820253582485184
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	down	7	H	H matching	matching: H2	H matching: H2	0.33962491154670715	-0.026170960945724825
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0002652	면열(面熱)	myeonyeol	819	-7.470216485683024	down	8	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.015999934305518652
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	up	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-6.309169292449951	0.3245874679250226
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	up	2	R	R matching	matching: R	R matching: R	0.927261471748352	0.14352546848489237
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	up	3	H	H matching	matching: H2	H matching: H2	0.3624802827835083	0.09599388707771943
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	up	4	R	usage	largest_dose_share	R usage: largest_dose_share	0.31710925698280334	0.019986131144441355
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	up	5	B1	identity	Candidate identity	Candidate identity	715.0	0.013394986839382552
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	up	6	H	H matching	matching: H1	H matching: H1	0.8108746409416199	0.011090696503185796
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	up	7	C	C coverage	coverage: C2	C coverage: C2	1.0	0.005137048310649346
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	up	8	C	C coverage	coverage: C1	C coverage: C1	1.0	0.004312472767651537
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	down	1	K	K matching	matching: K	K matching: K	0.01701764389872551	-0.20422332352726194
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	down	2	R	usage	log_share	R usage: log_share	-2.8104135990142822	-0.09213115550867562
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	down	3	R	usage	median_dose_share	R usage: median_dose_share	0.09493104368448257	-0.03517262513846718
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	down	4	H	H matching	matching: H3	H matching: H3	0.5977153778076172	-0.02431415943238275
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	down	5	C	C matching	matching: C1	C matching: C1	0.5805474519729614	-0.01790910081176735
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	down	6	C	C matching	matching: C2	C matching: C2	0.8659316301345825	-0.016941203473434554
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0007664	위열(胃熱)	wiyeol	381	-6.776329404597343	down	7	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.015114547905678018
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	up	1	Listed	listed	listed-indication share	Listed-indication share	0.3076923191547394	1.4323910290425188
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	up	2	K	K matching	matching: K	K matching: K	0.24318082630634308	0.5093062314612572
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	up	3	R	R matching	matching: R	R matching: R	0.9616047143936157	0.2365096622180883
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	up	4	H	H matching	matching: H1	H matching: H1	0.9058070778846741	0.16377367355000697
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	up	5	H	H matching	matching: H2	H matching: H2	0.6402509212493896	0.14293392012440367
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	up	6	C	C matching	matching: C1	C matching: C1	0.8452407717704773	0.039161204679286854
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	up	7	R	usage	largest_dose_share	R usage: largest_dose_share	0.31710925698280334	0.022924598927829137
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	up	8	H	H matching	matching: H4	H matching: H4	0.7748651504516602	0.020082216776904374
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	down	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-7.196472644805908	-0.23067828358977407
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	down	2	B1	identity	Candidate identity	Candidate identity	928.0	-0.11462802333393754
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	down	3	C	C matching	matching: C2	C matching: C2	0.9112090468406677	-0.08758067015755754
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	down	4	R	usage	median_dose_share	R usage: median_dose_share	0.09493104368448257	-0.02906571651980329
+1	Cheongwi-san B, test split	test	P0004324	청위산(淸胃散)B	D0009987	치통(齒痛)	chitong	16	-4.873744866158618	down	5	H	H matching	matching: H3	H matching: H3	0.7343294620513916	-0.0170327779730712
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	up	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-4.4881744384765625	1.2825233389982589
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	up	2	K	K matching	matching: K	K matching: K	0.4478251039981842	1.0346161884462988
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	up	3	B1	identity	Candidate identity	Candidate identity	540.0	0.5232764379876372
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	up	4	R	R matching	matching: R	R matching: R	0.9734361171722412	0.42175892670460646
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	up	5	H	H matching	matching: H1	H matching: H1	0.9234755039215088	0.3156530734878644
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	up	6	H	H matching	matching: H2	H matching: H2	0.6940504908561707	0.16791246763647572
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	up	7	C	C matching	matching: C1	C matching: C1	0.8212145566940308	0.12852810804786802
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	up	8	R	usage	median_dose_share	R usage: median_dose_share	0.1054544597864151	0.08955209373577958
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	down	1	R	usage	log_share	R usage: log_share	-2.740243434906006	-0.15099844472849924
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	down	2	C	C matching	matching: C2	C matching: C2	0.9555850625038147	-0.07323641405116298
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	down	3	H	H matching	matching: H3	H matching: H3	0.7908849716186523	-0.04628689624943687
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	down	4	H	H matching	matching: H4	H matching: H4	0.8783243894577026	-0.04556778630624946
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	down	5	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.015251708525574899
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	down	6	R	usage	largest_dose_share	R usage: largest_dose_share	0.34437230229377747	-0.014439871788926079
+1	drawn, rank <= 10	1	P0005062	구미계부탕(九味桂附湯)	D0008500	자한(自汗)	jahan	5	-3.0960743674066435	down	7	C	C coverage	coverage: C1	C coverage: C1	1.0	-0.006047162430304407
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	up	1	K	K matching	matching: K	K matching: K	0.46295762062072754	1.1055694712523563
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	up	2	B1	frequency	candidate frequency (log share)	Candidate frequency	-5.229806900024414	0.6394543074337752
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	up	3	B1	identity	Candidate identity	Candidate identity	287.0	0.5154192136894802
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	up	4	H	H matching	matching: H2	H matching: H2	0.779667317867279	0.4033788047280346
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	up	5	R	R matching	matching: R	R matching: R	0.9777271747589111	0.2932271062594058
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	up	6	H	H matching	matching: H1	H matching: H1	0.9417464733123779	0.2287200801770387
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	up	7	C	C matching	matching: C1	C matching: C1	0.888969361782074	0.1309472330844548
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	up	8	R	R coverage	coverage: R	R coverage: R	1.0	0.009409663227199813
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	down	1	R	usage	log_share	R usage: log_share	-2.5044426918029785	-0.21573407516698698
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	down	2	C	C matching	matching: C2	C matching: C2	0.960010290145874	-0.10171591667500991
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	down	3	H	H matching	matching: H3	H matching: H3	0.8491376042366028	-0.08972016216434461
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	down	4	R	usage	median_dose_share	R usage: median_dose_share	0.09561661630868912	-0.0507683219276509
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	down	5	R	usage	largest_dose_share	R usage: largest_dose_share	0.35369449853897095	-0.03522730034889239
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	down	6	C	C coverage	coverage: C2	C coverage: C2	0.8387097120285034	-0.028914104718702018
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	down	7	H	H matching	matching: H4	H matching: H4	0.8383542895317078	-0.027751437222013123
+1	drawn, rank <= 10	4	P0006966	타리억청탕(打裏抑靑湯)	D0003764	비위허약(脾胃虛弱)	biwiheoyak	8	-3.9718270606461443	down	8	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.023806250641748572
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	up	1	Listed	listed	listed-indication share	Listed-indication share	0.6666666865348816	2.03458927676528
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	up	2	R	usage	log_share	R usage: log_share	-6.5750732421875	0.6425501998305211
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	up	3	K	K matching	matching: K	K matching: K	0.27454492449760437	0.5649979233048819
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	up	4	B1	frequency	candidate frequency (log share)	Candidate frequency	-6.235250473022461	0.4579230357667073
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	up	5	H	H matching	matching: H2	H matching: H2	0.5186910033226013	0.25813879297859826
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	up	6	R	usage	largest_dose_share	R usage: largest_dose_share	0.834761917591095	0.07882332797583498
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	up	7	R	usage	median_dose_share	R usage: median_dose_share	0.13819903135299683	0.06159000633504574
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	up	8	C	C matching	matching: C2	C matching: C2	0.8296576738357544	0.047623428586132735
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	down	1	H	H matching	matching: H1	H matching: H1	0.5583994388580322	-0.18029684340856095
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	down	2	R	R matching	matching: R	R matching: R	0.4062809646129608	-0.06816197244434385
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	down	3	C	C matching	matching: C1	C matching: C1	0.4451408088207245	-0.037547095766156065
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	down	4	H	H matching	matching: H4	H matching: H4	0.7061216831207275	-0.016536649732748196
+1	drawn, rank <= 10	0	P0004950	고금출탕(古芩朮湯)	D0010118	태동불안(胎動不安)	taedongbulan	2	-2.822952331809073	down	5	C	C coverage	coverage: C2	C coverage: C2	1.0	-0.012719862518324115
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	up	1	K	K matching	matching: K	K matching: K	0.5910196900367737	1.3703384839115142
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	up	2	B1	frequency	candidate frequency (log share)	Candidate frequency	-4.4437785148620605	0.9764262730192568
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	up	3	Listed	listed	listed-indication share	Listed-indication share	0.10204081982374191	0.44562322998230947
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	up	4	B1	identity	Candidate identity	Candidate identity	305.0	0.3157128349638648
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	up	5	H	H matching	matching: H2	H matching: H2	0.7425470352172852	0.226948923267712
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	up	6	R	R matching	matching: R	R matching: R	0.9878895282745361	0.22347229566909776
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	up	7	H	H matching	matching: H1	H matching: H1	0.9397488832473755	0.15818776083363714
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	up	8	H	H matching	matching: H4	H matching: H4	0.9175812602043152	0.06697502619822879
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	down	1	R	usage	log_share	R usage: log_share	-2.410574436187744	-0.2720584203956516
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	down	2	C	C matching	matching: C2	C matching: C2	0.9595836400985718	-0.12285900530668227
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	down	3	H	H matching	matching: H3	H matching: H3	0.94363933801651	-0.10615835625535247
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	down	4	C	C coverage	coverage: C2	C coverage: C2	1.0	-0.029176602064251673
+1	drawn, rank <= 10	3	P0001244	부자온중탕(附子溫中湯)	D0004733	설사(泄瀉)	seolsa	7	-3.3372576941426897	down	5	R	usage	median_dose_share	R usage: median_dose_share	0.09104746580123901	-0.009602871827731662
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	up	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-4.5366597175598145	0.9891053171449845
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	up	2	K	K matching	matching: K	K matching: K	0.3808508515357971	0.8068365708935601
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	up	3	B1	identity	Candidate identity	Candidate identity	67.0	0.658105920774846
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	up	4	H	H matching	matching: H1	H matching: H1	0.974463701248169	0.44849131798148345
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	up	5	R	R matching	matching: R	R matching: R	0.9791996479034424	0.27252937304119473
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	up	6	H	H matching	matching: H2	H matching: H2	0.6579492688179016	0.2303213343551338
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	up	7	Listed	listed	listed-indication share	Listed-indication share	0.03546099364757538	0.19265163223066667
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	up	8	C	C matching	matching: C1	C matching: C1	0.8196125030517578	0.10333971084138564
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	down	1	C	C matching	matching: C2	C matching: C2	0.9411572217941284	-0.12865582514972013
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	down	2	R	usage	log_share	R usage: log_share	-2.466850757598877	-0.126668400860587
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	down	3	H	H matching	matching: H3	H matching: H3	0.8916568160057068	-0.05146355709338435
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	down	4	R	usage	median_dose_share	R usage: median_dose_share	0.08671625703573227	-0.048763516821693345
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	down	5	C	C coverage	coverage: C2	C coverage: C2	0.9361701607704163	-0.024450274960364223
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	down	6	C	C coverage	coverage: C1	C coverage: C1	0.9574467539787292	-0.014163263931917615
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	down	7	R	R coverage	coverage: R	R coverage: R	0.9999999403953552	-0.01152488572862826
+1	drawn, rank <= 10	4	P0010917	내구산(內灸散)B	D0001023	구토(嘔吐)	guto	3	-3.426679628270419	down	8	R	usage	largest_dose_share	R usage: largest_dose_share	0.33596017956733704	-0.00941774753215212
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	up	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-6.395956993103027	0.291686387111118
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	up	2	H	H matching	matching: H2	H matching: H2	0.5702650547027588	0.2656709562735519
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	up	3	B1	identity	Candidate identity	Candidate identity	64.0	0.2307143396627516
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	up	4	R	usage	log_share	R usage: log_share	-4.005418300628662	0.10333768837919205
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	up	5	C	C coverage	coverage: C1	C coverage: C1	0.48275864124298096	0.08053616264274437
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	up	6	H	H matching	matching: H1	H matching: H1	0.8518450856208801	0.06892066559836249
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	up	7	C	C matching	matching: C1	C matching: C1	0.7489785552024841	0.0443711797889968
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	up	8	R	usage	largest_dose_share	R usage: largest_dose_share	0.34627509117126465	0.023474082777571386
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	down	1	K	K matching	matching: K	K matching: K	0.06835965067148209	-0.09966036162866576
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	down	2	H	H matching	matching: H4	H matching: H4	0.844880998134613	-0.05081753119624958
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	down	3	H	H matching	matching: H3	H matching: H3	0.6466715335845947	-0.03989088166211602
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	down	4	R	usage	median_dose_share	R usage: median_dose_share	0.10114127397537231	-0.03354777552531235
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	down	5	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.01939402507466082
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	down	6	C	C matching	matching: C2	C matching: C2	0.891096293926239	-0.012637376507970742
+1	drawn, rank > 100	2	P0016190	사황산(瀉黃散)I	D0001021	구취(口臭)	guchwi	219	-5.845372397505391	down	7	H	H coverage	coverage: H2	H coverage: H2	1.0	-5.8825966739055385e-05
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	up	1	B1	identity	Candidate identity	Candidate identity	413.0	0.6935299385942154
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	up	2	B1	frequency	candidate frequency (log share)	Candidate frequency	-5.8962860107421875	0.5380028961845827
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	up	3	R	usage	median_dose_share	R usage: median_dose_share	0.12647129595279694	0.11323387448561095
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	up	4	C	C matching	matching: C2	C matching: C2	0.7585423588752747	0.08674707099070068
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	up	5	H	H matching	matching: H4	H matching: H4	0.5542899370193481	0.02333281164372206
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	up	6	R	R coverage	coverage: R	R coverage: R	1.0	0.008957842795011864
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	up	7	R	R coverage	coverage: U	R coverage: U	1.0	0.0034613172492944594
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	up	8	H	H coverage	coverage: H1	H coverage: H1	1.0	0.0015654347366959225
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	down	1	K	K matching	matching: K	K matching: K	0.008477658964693546	-0.25258470104026365
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	down	2	H	H matching	matching: H2	H matching: H2	0.13245756924152374	-0.15096124573241887
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	down	3	H	H matching	matching: H1	H matching: H1	0.5393468737602234	-0.14428249937526558
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	down	4	R	usage	log_share	R usage: log_share	-2.3780908584594727	-0.08854880677290661
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	down	5	R	R matching	matching: R	R matching: R	0.8209452033042908	-0.0574513664987861
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	down	6	C	C matching	matching: C1	C matching: C1	0.3035711944103241	-0.026328000579036854
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	down	7	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.015888400080865173
+1	drawn, rank > 100	4	P0012055	삼황사심탕(三黃瀉心湯)D	D0006088	심기부족(心氣不足)	simgibujok	167	-6.018253320667263	down	8	R	usage	largest_dose_share	R usage: largest_dose_share	0.43963006138801575	-0.006383546056966296
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	up	1	B1	identity	Candidate identity	Candidate identity	785.0	0.3239319104746778
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	up	2	H	H matching	matching: H2	H matching: H2	0.3900810480117798	0.1390963366869802
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	up	3	R	usage	largest_dose_share	R usage: largest_dose_share	0.31129637360572815	0.058394095905307794
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	up	4	C	C matching	matching: C1	C matching: C1	0.7237671613693237	0.018341007608936602
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	up	5	H	H matching	matching: H3	H matching: H3	0.37960949540138245	0.01182659056206901
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	up	6	B1	frequency	candidate frequency (log share)	Candidate frequency	-6.537013530731201	0.010771271533098665
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	up	7	H	H coverage	coverage: H3	H coverage: H3	1.0	0.008751993019687156
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	up	8	H	H coverage	coverage: H2	H coverage: H2	1.0	0.007637762256880828
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	down	1	K	K matching	matching: K	K matching: K	0.023539317771792412	-0.21395316194430491
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	down	2	R	usage	log_share	R usage: log_share	-3.302659749984741	-0.09970333910668426
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	down	3	R	R matching	matching: R	R matching: R	0.6502128839492798	-0.056616536365294776
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	down	4	C	C coverage	coverage: C1	C coverage: C1	0.8666666746139526	-0.0493679316443048
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	down	5	C	C matching	matching: C2	C matching: C2	0.9405855536460876	-0.04304220895393267
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	down	6	R	usage	median_dose_share	R usage: median_dose_share	0.08755723387002945	-0.03816819913879471
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	down	7	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.021893854749035
+1	drawn, rank > 100	3	P0009007	분심기음(分心氣飮)K	D0013777	음주(飮酒)	eumju	434	-6.673971835110309	down	8	C	C coverage	coverage: C2	C coverage: C2	0.8666666746139526	-0.02069245446185042
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	up	1	R	R matching	matching: R	R matching: R	0.9482079744338989	0.120943125736558
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	up	2	B1	identity	Candidate identity	Candidate identity	327.0	0.09187843031134789
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	up	3	H	H matching	matching: H2	H matching: H2	0.3619244694709778	0.03091594984833363
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	up	4	H	H coverage	coverage: H3	H coverage: H3	1.0000001192092896	0.0020976896663917745
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	up	5	H	H coverage	coverage: H1	H coverage: H1	1.0000001192092896	0.001276652345155248
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	down	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-6.934953689575195	-0.1288159185157334
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	down	2	R	usage	log_share	R usage: log_share	-2.7899796962738037	-0.10606872923378219
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	down	3	C	C matching	matching: C1	C matching: C1	0.504733145236969	-0.04374781985094034
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	down	4	R	usage	median_dose_share	R usage: median_dose_share	0.10109125822782516	-0.03540912209228045
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	down	5	R	usage	largest_dose_share	R usage: largest_dose_share	0.38344284892082214	-0.03238608698952982
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	down	6	K	K matching	matching: K	K matching: K	0.09431608766317368	-0.023185182241077722
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	down	7	H	H matching	matching: H1	H matching: H1	0.7620537877082825	-0.02070530455001981
+1	drawn, rank > 100	2	P0017059	치자청간산(梔子淸肝散)	D0004301	삼초열(三焦熱)	samchoyeol	585	-6.981089087010105	down	8	H	H matching	matching: H4	H matching: H4	0.5406055450439453	-0.018793816656193594
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	up	1	K	K matching	matching: K	K matching: K	0.5705980658531189	1.3213587864260012
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	up	2	H	H matching	matching: H1	H matching: H1	0.9194543957710266	0.19624803885999278
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	up	3	H	H matching	matching: H2	H matching: H2	0.651729166507721	0.18539175449906478
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	up	4	R	R matching	matching: R	R matching: R	0.9800786972045898	0.027889231260660972
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	up	5	H	H coverage	coverage: H3	H coverage: H3	1.0	0.008211342658013323
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	up	6	H	H coverage	coverage: H1	H coverage: H1	1.0	0.006054882050901204
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	up	7	H	H matching	matching: H3	H matching: H3	0.8814710378646851	0.005229420053502135
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	up	8	C	C coverage	coverage: C1	C coverage: C1	1.0	0.0030537594516456866
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	down	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-6.942478656768799	-0.2702949387538545
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	down	2	R	usage	log_share	R usage: log_share	-1.9022371768951416	-0.24317679173224913
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	down	3	B1	identity	Candidate identity	Candidate identity	81.0	-0.19232104113762363
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	down	4	R	usage	largest_dose_share	R usage: largest_dose_share	0.37467074394226074	-0.04596621798977428
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	down	5	R	usage	median_dose_share	R usage: median_dose_share	0.1002446711063385	-0.030450509484363134
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	down	6	C	C matching	matching: C2	C matching: C2	0.8959479331970215	-0.029149552474056446
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	down	7	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.021738965179380454
+1	drawn, rank > 100	3	P0012000	사군자탕(四君子湯)J	D0001327	기약(氣弱)	giyak	159	-5.805357267857295	down	8	C	C coverage	coverage: C2	C coverage: C2	1.0	-0.017413418065640795
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	up	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-2.444401741027832	3.1681098446696474
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	up	2	R	R matching	matching: R	R matching: R	0.9449857473373413	0.9561310869504984
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	up	3	B1	identity	Candidate identity	Candidate identity	86.0	0.6178841520084374
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	up	4	H	H matching	matching: H3	H matching: H3	0.8274975419044495	0.0823427635524589
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	up	5	K	composition	해수(咳嗽)	K: haesu	1.0	0.06900513403612561
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	up	6	H	H matching	matching: H1	H matching: H1	0.6107845306396484	0.05324495616782032
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	up	7	C	C matching	matching: C2	C matching: C2	0.6472026705741882	0.03908382090946262
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	up	8	R	co-occurrence	지골피(地骨皮)A	R co-occurrence: jigolpiA	0.005612594075500965	0.024131689329446676
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	down	1	R	usage	log_share	R usage: log_share	-2.444401741027832	-0.46423516290690847
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	down	2	H	H matching	matching: H2	H matching: H2	0.09750719368457794	-0.07227179017224074
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	down	3	K	composition	담연(痰涎)	K: damyeon	1.0	-0.06770968875634979
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	down	4	R	co-occurrence	인삼(人蔘)A	R co-occurrence: insamA	0.03422313556075096	-0.013551797294649757
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	down	5	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.011107438117944308
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	down	6	R	co-occurrence	감송(甘松)	R co-occurrence: gamsong	0.000547570176422596	-0.006791999332860009
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	down	7	R	co-occurrence	축사인(縮砂仁)	R co-occurrence: chuksain	0.001232032896950841	-0.006314220600732423
+2	drawn, rank <= 10	1	P0003952	청상보하환(淸上補下丸)A	M0000550	길경(桔梗)	gilgyeong	9	-1.4261986794943131	down	8	R	co-occurrence	차전자(車前子)A	R co-occurrence: chajeonjaA	0.000958247750531882	-0.005727851795752784
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	up	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-3.1931402683258057	2.53792396734278
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	up	2	B1	identity	Candidate identity	Candidate identity	231.0	1.1058256715983237
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	up	3	R	R matching	matching: R	R matching: R	0.6672143936157227	0.34497545385826656
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	up	4	H	H matching	matching: H2	H matching: H2	0.20691588521003723	0.24642415269542065
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	up	5	H	H matching	matching: H3	H matching: H3	0.031134501099586487	0.11468413978552076
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	up	6	H	H matching	matching: H4	H matching: H4	0.036775361746549606	0.05266566720347419
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	up	7	H	H matching	matching: H1	H matching: H1	0.6481518745422363	0.04502612703769601
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	up	8	R	co-occurrence	방기(防己)A	R co-occurrence: banggiA	0.0	0.022514751285575983
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	down	1	R	usage	log_share	R usage: log_share	-3.1931402683258057	-0.27198194558083694
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	down	2	R	co-occurrence	백밀(白蜜)A	R co-occurrence: baekmilA	0.0010691375937312841	-0.032000306824222745
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	down	3	R	co-occurrence	요사(硇砂)A	R co-occurrence: yosaA	0.0010691375937312841	-0.02933531821810624
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	down	4	C	C matching	matching: C1	C matching: C1	0.41637781262397766	-0.016890719019702436
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	down	5	R	co-occurrence	편뇌(片腦)	R co-occurrence: pyeonnoe	0.004989308770745993	-0.014157564029569102
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	down	6	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.012920795969863258
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	down	7	R	co-occurrence	대두황권(大豆黃卷)	R co-occurrence: daeduhwanggwon	0.0042765503749251366	-0.01249145327618317
+2	drawn, rank <= 10	4	P0006432	이경환(利驚丸)B	M0001706	사향(麝香)A	sahyangA	6	-1.723180198681909	down	8	R	co-occurrence	지유(地楡)A	R co-occurrence: jiyuA	0.00035637919791042805	-0.012194837274737505
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	up	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-1.931042194366455	3.049014717142857
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	up	2	B1	identity	Candidate identity	Candidate identity	214.0	0.6725134927610226
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	up	3	R	R matching	matching: R	R matching: R		0.1642090775538533
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	up	4	H	H matching	matching: H1	H matching: H1		0.0368208026145178
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	up	5	R	co-occurrence	소맥(小麥)	R co-occurrence: somaek	0.0004005206865258515	0.0069570817948171534
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	up	6	R	co-occurrence	비파엽(枇杷葉)A	R co-occurrence: bipayeopA	0.000801041373051703	0.006138362905898515
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	up	7	C	C matching	matching: C2	C matching: C2		0.005818949167899681
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	up	8	H	H matching	matching: H4	H matching: H4		0.004739984277772151
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	down	1	R	usage	log_share	R usage: log_share	-1.931042194366455	-0.21709311123760078
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	down	2	H	H matching	matching: H2	H matching: H2		-0.1738032642424467
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	down	3	R	co-occurrence	감구기자(甘枸杞子)	R co-occurrence: gamgugija	0.00020026034326292574	-0.053159918454627315
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	down	4	H	H matching	matching: H3	H matching: H3		-0.023063175823965148
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	down	5	R	co-occurrence	용안육(龍眼肉)A	R co-occurrence: yonganyukA	0.0015019525308161974	-0.017169018011512906
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	down	6	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.012538703958272565
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	down	7	C	C matching	matching: C1	C matching: C1		-0.011468565691935004
+2	drawn, rank <= 10	0	P0004125	온장환(溫臟丸)A	M0001483	백출(白朮)A	baekchulA	10	-2.3241914904236736	down	8	R	co-occurrence	대복피(大腹皮)	R co-occurrence: daebokpi	0.004105336964130402	-0.0076661013222240875
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	up	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-1.5392074584960938	4.425520623355438
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	up	2	B1	identity	Candidate identity	Candidate identity	107.0	0.3356974670034782
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	up	3	R	co-occurrence	계피(桂皮)	R co-occurrence: gyepi	0.0017554947407916188	0.17946129007636924
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	up	4	R	R matching	matching: R	R matching: R		0.07965837467850119
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	up	5	R	co-occurrence	향시(香豉)	R co-occurrence: hyangsi	7.021978672128171e-05	0.03586082546869172
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	up	6	H	H matching	matching: H1	H matching: H1		0.03447617500134859
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	up	7	R	co-occurrence	하고초(夏枯草)A	R co-occurrence: hagochoA	0.00014043957344256341	0.015118928981071419
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	up	8	R	co-occurrence	현삼(玄蔘)A	R co-occurrence: hyeonsamA	0.002176813315600157	0.013988265145360978
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	down	1	H	H matching	matching: H2	H matching: H2		-0.21297110036856978
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	down	2	R	usage	log_share	R usage: log_share	-1.5392074584960938	-0.19030997182437043
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	down	3	H	H matching	matching: H4	H matching: H4		-0.02559976907210139
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	down	4	R	co-occurrence	길경(桔梗)	R co-occurrence: gilgyeong	0.014114177785813808	-0.016341571063841823
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	down	5	H	H matching	matching: H3	H matching: H3		-0.015530527692111808
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	down	6	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.013578943881752934
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	down	7	R	co-occurrence	분초(粉草)	R co-occurrence: buncho	0.0009128572419285774	-0.012328000858038568
+2	drawn, rank <= 10	2	P0018957	가미사물탕(加味四物湯)AC	M0000820	당귀(當歸)A	danggwiA	2	-1.1240496690081077	down	8	R	co-occurrence	귤홍(橘紅)A	R co-occurrence: gyulhongA	0.0007021978963166475	-0.008858953199885056
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	up	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-1.5915507078170776	4.035258724744611
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	up	2	R	R matching	matching: R	R matching: R	0.9144611358642578	0.52748623722267
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	up	3	H	H matching	matching: H2	H matching: H2	0.2952088713645935	0.4119879022516169
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	up	4	B1	identity	Candidate identity	Candidate identity	107.0	0.3476854201889451
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	up	5	H	H matching	matching: H1	H matching: H1	0.7633793950080872	0.2626958976692761
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	up	6	H	H matching	matching: H3	H matching: H3	0.9304563403129578	0.13730105320468675
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	up	7	H	H matching	matching: H4	H matching: H4	0.7177765369415283	0.011519045447391654
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	up	8	R	co-occurrence	죽여(竹茹)A	R co-occurrence: jukyeoA	0.0007006369414739311	0.011504702234204153
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	down	1	R	usage	log_share	R usage: log_share	-1.5915507078170776	-0.5133986816105838
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	down	2	K	composition	하혈(下血)	K: hahyeol	1.0	-0.2352821786747689
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	down	3	K	composition	토혈(吐血)	K: tohyeol	1.0	-0.04879024788927449
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	down	4	C	C matching	matching: C1	C matching: C1	0.3817204236984253	-0.02423938900022008
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	down	5	R	co-occurrence	육계(肉桂)A	R co-occurrence: yukgyeA	0.011656050570309162	-0.017905657699814975
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	down	6	R	co-occurrence	감국화(甘菊花)	R co-occurrence: gamgukhwa	0.0007006369414739311	-0.01417141102317395
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	down	7	R	co-occurrence	담죽엽(淡竹葉)A	R co-occurrence: damjukyeopA	6.369426409946755e-05	-0.013502179291864421
+2	drawn, rank <= 10	4	P0010930	대효내보원(大效內補圓)	M0000820	당귀(當歸)A	danggwiA	2	-0.9069049552164041	down	8	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.010684607047053315
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	up	1	R	R matching	matching: R	R matching: R		0.14416287769271724
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	up	2	H	H matching	matching: H1	H matching: H1		0.03429363127150698
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	up	3	C	C matching	matching: C1	C matching: C1		0.0314457371159737
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	up	4	R	co-occurrence	사향(麝香)A	R co-occurrence: sahyangA	0.004000000189989805	0.007194966440983063
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	up	5	K	composition	두통(頭痛)	K: dutong	0.0	0.005665953930341755
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	up	6	R	co-occurrence	저령(猪苓)	R co-occurrence: jeoryeong	0.035999998450279236	0.0040278384247387986
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	up	7	R	co-occurrence	정향(丁香)A	R co-occurrence: jeonghyangA	0.004000000189989805	0.0037996178145399285
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	up	8	K	composition	자한(自汗)	K: jahan	0.0	0.0031363409713261866
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	down	1	B1	identity	Candidate identity	Candidate identity	20.0	-0.6630326542365925
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	down	2	B1	frequency	candidate frequency (log share)	Candidate frequency	-5.828945636749268	-0.33685673219616147
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	down	3	R	usage	log_share	R usage: log_share	-5.828945636749268	-0.12436661508402319
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	down	4	H	H matching	matching: H2	H matching: H2		-0.025710054627866148
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	down	5	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.011629653327417852
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	down	6	H	H matching	matching: H4	H matching: H4		-0.00957639582337408
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	down	7	R	co-occurrence	감초(甘草)A	R co-occurrence: gamchoA	0.052000001072883606	-0.005882315553912725
+2	drawn, rank > 100	2	P0012353	지실소비환(枳實消痞丸)D	M0000117	건생강(乾生薑)	geonsaenggang	476	-6.680705733068667	down	8	R	co-occurrence	강황(薑黃)A	R co-occurrence: ganghwangA	0.03200000151991844	-0.0050566797840843536
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	up	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-5.231108665466309	0.6182955925215092
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	up	2	B1	identity	Candidate identity	Candidate identity	434.0	0.17733066842906584
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	up	3	R	R matching	matching: R	R matching: R		0.14958598800152695
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	up	4	R	co-occurrence	천산갑(穿山甲)	R co-occurrence: cheonsangap	0.03141361102461815	0.020637876282498555
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	up	5	R	co-occurrence	당귀신(當歸身)	R co-occurrence: danggwisin	0.007853402756154537	0.01949147417943426
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	up	6	H	H matching	matching: H1	H matching: H1		0.015822948558218593
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	up	7	R	co-occurrence	지실(枳實)A	R co-occurrence: jisilA	0.002617801073938608	0.009616994404291286
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	up	8	C	C matching	matching: C1	C matching: C1		0.008868970212546167
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	down	1	R	usage	log_share	R usage: log_share	-5.231108665466309	-0.1619318784253687
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	down	2	H	H matching	matching: H3	H matching: H3		-0.01869472443633679
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	down	3	R	co-occurrence	고삼(苦蔘)A	R co-occurrence: gosamA	0.010471204295754433	-0.009458112744833862
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	down	4	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.0076671072886165415
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	down	5	R	co-occurrence	선퇴(蟬退)	R co-occurrence: seontoe	0.005235602147877216	-0.004750383199084147
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	down	6	R	co-occurrence	천궁(川芎)A	R co-occurrence: cheongungA	0.010471204295754433	-0.0031252847981927375
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	down	7	R	co-occurrence	선복화(旋覆花)A	R co-occurrence: seonbokhwaA	0.0	-0.0030822629177397155
+2	drawn, rank > 100	4	P0012756	가감통성산(加減通聖散)C	M0003388	조각자(皂角刺)A	jogakjaA	170	-4.929850559399085	down	8	R	co-occurrence	감초(甘草)A	R co-occurrence: gamchoA	0.018324607983231544	-0.0023082880388771397
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	up	1	R	R matching	matching: R	R matching: R	0.5404441952705383	0.0719281592081867
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	up	2	H	H matching	matching: H1	H matching: H1	0.55287104845047	0.057602966919024334
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	up	3	B1	frequency	candidate frequency (log share)	Candidate frequency	-5.7839789390563965	0.05649027159960418
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	up	4	H	H matching	matching: H3	H matching: H3		0.022187934462900377
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	up	5	R	co-occurrence	홍화(紅花)	R co-occurrence: honghwa	0.0071428571827709675	0.007675342599020252
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	up	6	K	composition	두통(頭痛)	K: dutong	0.0	0.0068413559086083105
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	up	7	K	composition	구토(嘔吐)	K: guto	0.0	0.004605695132949916
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	up	8	K	composition	자한(自汗)	K: jahan	0.0	0.004214030207452135
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	down	1	K	composition	구금(口噤)	K: gugeum	1.0	-0.2469297185236429
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	down	2	R	usage	log_share	R usage: log_share	-5.7839789390563965	-0.19132039053158378
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	down	3	B1	identity	Candidate identity	Candidate identity	518.0	-0.136725749379383
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	down	4	H	H matching	matching: H2	H matching: H2	0.12566767632961273	-0.025215624741900384
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	down	5	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.012444875459196697
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	down	6	H	H matching	matching: H4	H matching: H4	0.14288204908370972	-0.011630113401138616
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	down	7	R	co-occurrence	주(酒)	R co-occurrence: ju	0.0071428571827709675	-0.01027257759753795
+2	drawn, rank > 100	3	P0008303	총위법(葱熨法)B	M0003832	총(蔥)	chong	266	-6.216180658911219	down	8	R	co-occurrence	건지황(乾地黃)	R co-occurrence: geonjihwang	0.0071428571827709675	-0.009888552943469587
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	up	1	H	H matching	matching: H2	H matching: H2	0.2729390859603882	0.8878428054482002
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	up	2	R	usage	log_share	R usage: log_share	-6.981625080108643	0.5833941446137157
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	up	3	H	H matching	matching: H1	H matching: H1	0.7159290313720703	0.2440747993526551
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	up	4	K	composition	구안와사(口眼喎斜)	K: guanwasa	1.0	0.1302896775985142
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	up	5	H	H matching	matching: H4	H matching: H4	0.00908686500042677	0.02671045863050979
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	up	6	C	C matching	matching: C1	C matching: C1	0.4674890339374542	0.01927963749500506
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	up	7	R	co-occurrence	곽향(藿香)A	R co-occurrence: gwakhyangA	0.0	0.015106039689519199
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	up	8	R	co-occurrence	황금(黃芩)	R co-occurrence: hwanggeum	0.0	0.01128163315040944
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	down	1	B1	frequency	candidate frequency (log share)	Candidate frequency	-6.981625080108643	-1.9139843981755393
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	down	2	R	R matching	matching: R	R matching: R	0.2670480012893677	-0.3502649323581331
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	down	3	B1	identity	Candidate identity	Candidate identity	591.0	-0.14367886144951048
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	down	4	H	H matching	matching: H3	H matching: H3	0.018381435424089432	-0.031680391469478576
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	down	5	R	co-occurrence	숙애(熟艾)	R co-occurrence: sukae	0.023255813866853714	-0.018213164682776162
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	down	6	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.013544656236860415
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	down	7	R	co-occurrence	사향(麝香)A	R co-occurrence: sahyangA	0.023255813866853714	-0.007193640974401054
+2	drawn, rank > 100	2	P0014067	대신효활락단(大神效活絡丹)	M0004433	황향(黃香)	hwanghyang	357	-6.197141849658537	down	8	R	co-occurrence	지각(枳殼)A	R co-occurrence: jigakA	0.023255813866853714	-0.005309473164879582
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	up	1	R	R matching	matching: R	R matching: R	0.6389850378036499	0.2201599073332514
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	up	2	B1	frequency	candidate frequency (log share)	Candidate frequency	-5.560835361480713	0.21477518303847745
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	up	3	H	H matching	matching: H4	H matching: H4	0.6719182133674622	0.18635768766796443
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	up	4	C	C matching	matching: C2	C matching: C2	0.8395376205444336	0.03542097997662599
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	up	5	H	H matching	matching: H2	H matching: H2	0.10225005447864532	0.030521722433622122
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	up	6	R	co-occurrence	대황(大黃)A	R co-occurrence: daehwangA	0.017777778208255768	0.029206791412721114
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	up	7	C	C matching	matching: C1	C matching: C1	0.6322252154350281	0.021389179795907508
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	up	8	R	co-occurrence	독활(獨活)A	R co-occurrence: dokhwalA	0.0	0.007166735096491285
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	down	1	R	usage	log_share	R usage: log_share	-5.560835361480713	-0.29443458771005476
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	down	2	H	H matching	matching: H1	H matching: H1	0.48117879033088684	-0.237017388577108
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	down	3	B1	identity	Candidate identity	Candidate identity	64.0	-0.09875049148557448
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	down	4	H	H matching	matching: H3	H matching: H3	0.06402350217103958	-0.029729515792590897
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	down	5	R	co-occurrence	감초(甘草)A	R co-occurrence: gamchoA	0.0533333346247673	-0.016767479868971397
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	down	6	R	co-occurrence	석고(石膏)	R co-occurrence: seokgo	0.004444444552063942	-0.01457728217661746
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	down	7	Listed	listed	listed-indication share	Listed-indication share	0.0	-0.010494800077894816
+2	drawn, rank > 100	3	P0011785	괴화산(槐花散)C	M0000353	괴화(槐花)	goehwa	281	-5.728795632809131	down	8	R	co-occurrence	치자(梔子)A	R co-occurrence: chijaA	0.004444444552063942	-0.010028677609196256

@@ -1,0 +1,18 @@
+m_test	stat	value	lo	hi	bootstrap_draws	claimed	note
+1.0000	terms estimable in test lineages	2400.0000					of 6578 identifiable on train
+2.0000	terms estimable in test lineages	666.0000					of 6578 identifiable on train
+5.0000	terms estimable in test lineages	23.0000					of 6578 identifiable on train
+5.0000	sign agreement, all estimable terms	0.4783	0.3478	0.6522	2000.0000		n = 23
+5.0000	sign agreement, train beta > 0 (super-additive)	0.5455	0.2727	0.7273	2000.0000		n = 11
+5.0000	sign agreement, train beta < 0 (sub-additive)	0.4167	0.2500	0.6667	2000.0000		n = 12
+5.0000	Spearman rho, train vs test beta	-0.1561	-0.3350	0.1987	2000.0000		n = 23
+5.0000	slope of test beta on train beta	0.0746	-0.9292	0.8835	2000.0000		n = 23
+3.0000	terms estimable in test lineages	224.0000					of 6578 identifiable on train
+3.0000	sign agreement, all estimable terms	0.5670	0.4866	0.5982	1961.0000		n = 224
+3.0000	sign agreement, train beta > 0 (super-additive)	0.4286	0.3736	0.5824	1961.0000		n = 91
+3.0000	sign agreement, train beta < 0 (sub-additive)	0.6617	0.4887	0.6767	1961.0000		n = 133
+3.0000	Spearman rho, train vs test beta	0.0726	-0.0317	0.1746	1961.0000		n = 224
+3.0000	slope of test beta on train beta	0.1320	-0.0968	0.4572	1961.0000		n = 224
+	all identifiable terms: relative pair excess in test, (observed/model A in pair formulas) / (same in single-herb formulas)	0.9427	0.8875	1.0043		1.2903	n = 6578; claimed by the train fits 1.290; pair 9766 observed / 9692.3 model A / 13410.4 train fit; single 43855 / 41032.1 / 43999.5
+	quarter with the largest train beta (> 1.00): relative pair excess in test, (observed/model A in pair formulas) / (same in single-herb formulas)	0.9741	0.8865	1.0648		2.2679	n = 1645; claimed by the train fits 2.268; pair 1598 observed / 1566.8 model A / 3223.9 train fit; single 7762 / 7413.9 / 6726.3
+	Spearman rho, train beta vs mean additive logit of pair formulas (saturation check)	-0.2128					n = 6578

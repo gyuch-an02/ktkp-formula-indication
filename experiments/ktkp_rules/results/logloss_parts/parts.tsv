@@ -1,0 +1,865 @@
+folder	run	kind	name	subset	measure	value	lo	hi
+simple_t1	cv	level	B3	all	logloss	12.90274785	12.53715672	13.26466582
+simple_t1	cv	level	B3	all	logloss_base	13.43279531	13.05823784	13.79015653
+simple_t1	cv	level	B3	all	logloss_within	-0.5300474565	-0.5660473765	-0.4940753722
+simple_t1	cv	level	B3	rare	logloss	2.194455227	2.095825839	2.29549078
+simple_t1	cv	level	B3	rare	logloss_base	2.262678016	2.162511174	2.364764713
+simple_t1	cv	level	B3	rare	logloss_within	-0.06822278984	-0.07732082535	-0.05904120357
+simple_t1	cv	level	B3	middle	logloss	3.232967885	3.101419829	3.356999299
+simple_t1	cv	level	B3	middle	logloss_base	3.34661043	3.212207339	3.469637112
+simple_t1	cv	level	B3	middle	logloss_within	-0.1136425448	-0.1252846068	-0.101635695
+simple_t1	cv	level	B3	common	logloss	7.475324742	7.228622127	7.719285364
+simple_t1	cv	level	B3	common	logloss_base	7.823506864	7.567252738	8.075456322
+simple_t1	cv	level	B3	common	logloss_within	-0.3481821218	-0.3774286264	-0.3202316622
+simple_t1	cv	level	B3+H	all	logloss	12.78508081	12.42797134	13.14270118
+simple_t1	cv	level	B3+H	all	logloss_base	13.41403943	13.03912364	13.7731016
+simple_t1	cv	level	B3+H	all	logloss_within	-0.6289586142	-0.6703133333	-0.5872279927
+simple_t1	cv	level	B3+H	rare	logloss	2.170891535	2.074723212	2.269534247
+simple_t1	cv	level	B3+H	rare	logloss_base	2.257392924	2.158058995	2.359547421
+simple_t1	cv	level	B3+H	rare	logloss_within	-0.08650138861	-0.09730954338	-0.07580863926
+simple_t1	cv	level	B3+H	middle	logloss	3.201761031	3.071895959	3.324350361
+simple_t1	cv	level	B3+H	middle	logloss_base	3.341632489	3.208180841	3.465393018
+simple_t1	cv	level	B3+H	middle	logloss_within	-0.1398714589	-0.1536303911	-0.1257486013
+simple_t1	cv	level	B3+H	common	logloss	7.412428246	7.163156152	7.655282499
+simple_t1	cv	level	B3+H	common	logloss_base	7.815014013	7.558964186	8.06828924
+simple_t1	cv	level	B3+H	common	logloss_within	-0.4025857667	-0.4358614334	-0.3707675794
+simple_t1	cv	level	B3+R	all	logloss	12.76545632	12.4072583	13.11906294
+simple_t1	cv	level	B3+R	all	logloss_base	13.43402093	13.05831837	13.79310883
+simple_t1	cv	level	B3+R	all	logloss_within	-0.6685646088	-0.7108947328	-0.6260059225
+simple_t1	cv	level	B3+R	rare	logloss	2.179500613	2.081924595	2.277672515
+simple_t1	cv	level	B3+R	rare	logloss_base	2.26308777	2.1631	2.365126756
+simple_t1	cv	level	B3+R	rare	logloss_within	-0.0835871577	-0.09346549524	-0.07370892969
+simple_t1	cv	level	B3+R	middle	logloss	3.200203306	3.071571051	3.322471526
+simple_t1	cv	level	B3+R	middle	logloss_base	3.347683528	3.213738838	3.470028142
+simple_t1	cv	level	B3+R	middle	logloss_within	-0.1474802229	-0.1613325377	-0.1341118243
+simple_t1	cv	level	B3+R	common	logloss	7.385752404	7.139297939	7.622116604
+simple_t1	cv	level	B3+R	common	logloss_base	7.823249632	7.56718084	8.074390287
+simple_t1	cv	level	B3+R	common	logloss_within	-0.4374972282	-0.4722217212	-0.4046786003
+simple_t1	cv	level	B3+C	all	logloss	12.89238916	12.52873476	13.25224025
+simple_t1	cv	level	B3+C	all	logloss_base	13.42105408	13.04746214	13.77897935
+simple_t1	cv	level	B3+C	all	logloss_within	-0.5286649205	-0.5662490648	-0.4914206499
+simple_t1	cv	level	B3+C	rare	logloss	2.191111026	2.093230852	2.290945842
+simple_t1	cv	level	B3+C	rare	logloss_base	2.25991394	2.159434432	2.361951145
+simple_t1	cv	level	B3+C	rare	logloss_within	-0.06880291345	-0.07813247612	-0.05936486885
+simple_t1	cv	level	B3+C	middle	logloss	3.230960645	3.100395819	3.354843691
+simple_t1	cv	level	B3+C	middle	logloss_base	3.344335534	3.211030791	3.467004454
+simple_t1	cv	level	B3+C	middle	logloss_within	-0.1133748888	-0.1261068837	-0.1006088666
+simple_t1	cv	level	B3+C	common	logloss	7.470317491	7.223160605	7.715178334
+simple_t1	cv	level	B3+C	common	logloss_base	7.816804609	7.560248539	8.06898209
+simple_t1	cv	level	B3+C	common	logloss_within	-0.3464871183	-0.3759547255	-0.3166096949
+simple_t1	cv	level	B3+H+R+C	all	logloss	12.69109261	12.33755231	13.05126478
+simple_t1	cv	level	B3+H+R+C	all	logloss_base	13.42501916	13.05100222	13.78372888
+simple_t1	cv	level	B3+H+R+C	all	logloss_within	-0.7339265462	-0.7791533522	-0.6887055185
+simple_t1	cv	level	B3+H+R+C	rare	logloss	2.162981216	2.0670724	2.260942384
+simple_t1	cv	level	B3+H+R+C	rare	logloss_base	2.261422877	2.161286685	2.3636248
+simple_t1	cv	level	B3+H+R+C	rare	logloss_within	-0.09844166026	-0.110302881	-0.08711343757
+simple_t1	cv	level	B3+H+R+C	middle	logloss	3.177715327	3.050465423	3.297736028
+simple_t1	cv	level	B3+H+R+C	middle	logloss_base	3.345856068	3.21295158	3.469166584
+simple_t1	cv	level	B3+H+R+C	middle	logloss_within	-0.1681407411	-0.1832469272	-0.1528286017
+simple_t1	cv	level	B3+H+R+C	common	logloss	7.350396071	7.104761022	7.587845262
+simple_t1	cv	level	B3+H+R+C	common	logloss_base	7.817740216	7.560593077	8.069812339
+simple_t1	cv	level	B3+H+R+C	common	logloss_within	-0.4673441448	-0.5040869291	-0.4325191367
+simple_t1	cv	level	B3	all	label_auc	0.6715924021	0.6652905514	0.678996462
+simple_t1	cv	level	B3	rare	label_auc	0.6622264824	0.6524562818	0.6714478659
+simple_t1	cv	level	B3	middle	label_auc	0.6676546169	0.658864618	0.6768179819
+simple_t1	cv	level	B3	common	label_auc	0.6801497885	0.6721151339	0.6877574451
+simple_t1	cv	level	B3+H	all	label_auc	0.6864932252	0.6802940269	0.6937825141
+simple_t1	cv	level	B3+H	rare	label_auc	0.6746828016	0.6655956914	0.6842333836
+simple_t1	cv	level	B3+H	middle	label_auc	0.685631215	0.6766112659	0.6958355444
+simple_t1	cv	level	B3+H	common	label_auc	0.6940761212	0.6859089206	0.7005195742
+simple_t1	cv	level	B3+R	all	label_auc	0.6931494658	0.6873204725	0.6996402359
+simple_t1	cv	level	B3+R	rare	label_auc	0.6824633087	0.6725681422	0.6902750947
+simple_t1	cv	level	B3+R	middle	label_auc	0.6898023398	0.6815456006	0.6990759004
+simple_t1	cv	level	B3+R	common	label_auc	0.702117253	0.6948629701	0.708975233
+simple_t1	cv	level	B3+C	all	label_auc	0.6667555881	0.6608121611	0.6742998492
+simple_t1	cv	level	B3+C	rare	label_auc	0.6563581636	0.6464920431	0.6654837853
+simple_t1	cv	level	B3+C	middle	label_auc	0.6618383488	0.6530249883	0.6702569885
+simple_t1	cv	level	B3+C	common	label_auc	0.676640898	0.6691626386	0.6843821592
+simple_t1	cv	level	B3+H+R+C	all	label_auc	0.7031233815	0.6973696708	0.7098997785
+simple_t1	cv	level	B3+H+R+C	rare	label_auc	0.694613107	0.6856315715	0.7033481151
+simple_t1	cv	level	B3+H+R+C	middle	label_auc	0.7000375747	0.6927544802	0.7103628943
+simple_t1	cv	level	B3+H+R+C	common	label_auc	0.7105315249	0.702290829	0.7163120851
+simple_t1	cv	contrast	B3+H - B3	all	label_auc	0.01490082309	0.01122787691	0.01852156704
+simple_t1	cv	contrast	B3+H - B3	rare	label_auc	0.01245631918	0.00692402748	0.01870241197
+simple_t1	cv	contrast	B3+H - B3	middle	label_auc	0.01797659815	0.01241488045	0.02479623762
+simple_t1	cv	contrast	B3+H - B3	common	label_auc	0.01392633271	0.009029308322	0.01745615581
+simple_t1	cv	contrast	B3+H - B3	all	logloss	-0.1176670412	-0.1344222905	-0.09961791183
+simple_t1	cv	contrast	B3+H - B3	rare	logloss	-0.02356369121	-0.02877149912	-0.01828933534
+simple_t1	cv	contrast	B3+H - B3	middle	logloss	-0.03120685439	-0.03782380555	-0.02486514818
+simple_t1	cv	contrast	B3+H - B3	common	logloss	-0.06289649563	-0.0763830713	-0.04965441009
+simple_t1	cv	contrast	B3+H - B3	all	logloss_base	-0.01875588351	-0.02317689877	-0.01418133086
+simple_t1	cv	contrast	B3+H - B3	rare	logloss_base	-0.005285092442	-0.007496879843	-0.00305648386
+simple_t1	cv	contrast	B3+H - B3	middle	logloss_base	-0.004977940303	-0.007206361202	-0.002748407327
+simple_t1	cv	contrast	B3+H - B3	common	logloss_base	-0.008492850762	-0.01107274429	-0.005823489344
+simple_t1	cv	contrast	B3+H - B3	all	logloss_within	-0.09891115773	-0.1143895807	-0.0814899221
+simple_t1	cv	contrast	B3+H - B3	rare	logloss_within	-0.01827859877	-0.02294756655	-0.01381735084
+simple_t1	cv	contrast	B3+H - B3	middle	logloss_within	-0.02622891408	-0.03247565254	-0.0201554159
+simple_t1	cv	contrast	B3+H - B3	common	logloss_within	-0.05440364487	-0.06751452289	-0.04109798993
+simple_t1	cv	contrast	B3+R - B3	all	label_auc	0.02155706364	0.01804115995	0.02502995525
+simple_t1	cv	contrast	B3+R - B3	rare	label_auc	0.02023682626	0.01362031998	0.02592237992
+simple_t1	cv	contrast	B3+R - B3	middle	label_auc	0.02214772296	0.01681661406	0.02841728715
+simple_t1	cv	contrast	B3+R - B3	common	label_auc	0.02196746456	0.01777200706	0.02605666497
+simple_t1	cv	contrast	B3+R - B3	all	logloss	-0.1372915314	-0.1549228258	-0.1195800582
+simple_t1	cv	contrast	B3+R - B3	rare	logloss	-0.01495461391	-0.01945168015	-0.01079469291
+simple_t1	cv	contrast	B3+R - B3	middle	logloss	-0.03276457944	-0.03959364427	-0.02622456538
+simple_t1	cv	contrast	B3+R - B3	common	logloss	-0.08957233805	-0.1042735036	-0.07452378462
+simple_t1	cv	contrast	B3+R - B3	all	logloss_base	0.001225620957	-0.001835291151	0.004385243192
+simple_t1	cv	contrast	B3+R - B3	rare	logloss_base	0.000409753962	-0.0008473834259	0.001718663195
+simple_t1	cv	contrast	B3+R - B3	middle	logloss_base	0.001073098672	-0.0005593202821	0.002521286204
+simple_t1	cv	contrast	B3+R - B3	common	logloss_base	-0.0002572316766	-0.002547915143	0.001972276916
+simple_t1	cv	contrast	B3+R - B3	all	logloss_within	-0.1385171523	-0.1558302088	-0.1211996371
+simple_t1	cv	contrast	B3+R - B3	rare	logloss_within	-0.01536436787	-0.01950514442	-0.01150766855
+simple_t1	cv	contrast	B3+R - B3	middle	logloss_within	-0.03383767811	-0.04049504048	-0.02746732979
+simple_t1	cv	contrast	B3+R - B3	common	logloss_within	-0.08931510637	-0.1037122455	-0.0746720435
+simple_t1	cv	contrast	B3+C - B3	all	label_auc	-0.004836814075	-0.007764740079	-0.001786844342
+simple_t1	cv	contrast	B3+C - B3	rare	label_auc	-0.005868318837	-0.01163286864	-0.0001255109331
+simple_t1	cv	contrast	B3+C - B3	middle	label_auc	-0.005816268116	-0.01122588352	-0.001130272504
+simple_t1	cv	contrast	B3+C - B3	common	label_auc	-0.003508890511	-0.006668390866	0.0002113517098
+simple_t1	cv	contrast	B3+C - B3	all	logloss	-0.01035869101	-0.02510283642	0.003738078481
+simple_t1	cv	contrast	B3+C - B3	rare	logloss	-0.003344200456	-0.007207214574	0.0007044954587
+simple_t1	cv	contrast	B3+C - B3	middle	logloss	-0.002007239715	-0.007465513598	0.003510419943
+simple_t1	cv	contrast	B3+C - B3	common	logloss	-0.005007250843	-0.01624678561	0.006424474841
+simple_t1	cv	contrast	B3+C - B3	all	logloss_base	-0.011741227	-0.0150463034	-0.008521486832
+simple_t1	cv	contrast	B3+C - B3	rare	logloss_base	-0.002764076845	-0.004531648693	-0.001024487569
+simple_t1	cv	contrast	B3+C - B3	middle	logloss_base	-0.002274895738	-0.004003151653	-0.0005484767093
+simple_t1	cv	contrast	B3+C - B3	common	logloss_base	-0.00670225442	-0.008789566693	-0.004641553802
+simple_t1	cv	contrast	B3+C - B3	all	logloss_within	0.001382535989	-0.01278919572	0.01539687803
+simple_t1	cv	contrast	B3+C - B3	rare	logloss_within	-0.0005801236111	-0.004060406719	0.002970612671
+simple_t1	cv	contrast	B3+C - B3	middle	logloss_within	0.0002676560225	-0.004924294964	0.005095693393
+simple_t1	cv	contrast	B3+C - B3	common	logloss_within	0.001695003578	-0.009583449893	0.01256383767
+simple_t1	cv	contrast	B3+H+R+C - B3	all	label_auc	0.03153097934	0.02694854583	0.03578254512
+simple_t1	cv	contrast	B3+H+R+C - B3	rare	label_auc	0.03238662458	0.02571060774	0.03951610544
+simple_t1	cv	contrast	B3+H+R+C - B3	middle	label_auc	0.03238295779	0.02658710462	0.04066090503
+simple_t1	cv	contrast	B3+H+R+C - B3	common	label_auc	0.03038173642	0.02424285036	0.03426242503
+simple_t1	cv	contrast	B3+H+R+C - B3	all	logloss	-0.2116552394	-0.2386864624	-0.1852028478
+simple_t1	cv	contrast	B3+H+R+C - B3	rare	logloss	-0.03147401026	-0.03859835704	-0.02480045669
+simple_t1	cv	contrast	B3+H+R+C - B3	middle	logloss	-0.05525255803	-0.0649440114	-0.04625545001
+simple_t1	cv	contrast	B3+H+R+C - B3	common	logloss	-0.1249286712	-0.1447932285	-0.105191125
+simple_t1	cv	contrast	B3+H+R+C - B3	all	logloss_base	-0.007776149749	-0.01208824447	-0.003374804114
+simple_t1	cv	contrast	B3+H+R+C - B3	rare	logloss_base	-0.001255139835	-0.003314250154	0.0008732229963
+simple_t1	cv	contrast	B3+H+R+C - B3	middle	logloss_base	-0.0007543616792	-0.002945903228	0.001437282593
+simple_t1	cv	contrast	B3+H+R+C - B3	common	logloss_base	-0.005766648235	-0.008563999581	-0.0029651262
+simple_t1	cv	contrast	B3+H+R+C - B3	all	logloss_within	-0.2038790897	-0.2297909013	-0.177724461
+simple_t1	cv	contrast	B3+H+R+C - B3	rare	logloss_within	-0.03021887042	-0.03669772691	-0.02406570487
+simple_t1	cv	contrast	B3+H+R+C - B3	middle	logloss_within	-0.05449819635	-0.06396819582	-0.04580162573
+simple_t1	cv	contrast	B3+H+R+C - B3	common	logloss_within	-0.1191620229	-0.1391796819	-0.09962399431
+simple_t1	test	level	B3	all	logloss	14.40160843	13.69252944	15.2024065
+simple_t1	test	level	B3	all	logloss_base	15.05175359	14.30242833	15.87354809
+simple_t1	test	level	B3	all	logloss_within	-0.6501451552	-0.7375996039	-0.5545046995
+simple_t1	test	level	B3	rare	logloss	2.297793652	2.104038265	2.50790275
+simple_t1	test	level	B3	rare	logloss_base	2.364818006	2.167945498	2.577074695
+simple_t1	test	level	B3	rare	logloss_within	-0.0670243541	-0.08744517351	-0.04609572595
+simple_t1	test	level	B3	middle	logloss	3.505213944	3.231352474	3.794367338
+simple_t1	test	level	B3	middle	logloss_base	3.631181185	3.352313969	3.937155206
+simple_t1	test	level	B3	middle	logloss_within	-0.1259672408	-0.1537945374	-0.09791716265
+simple_t1	test	level	B3	common	logloss	8.598600836	8.091464266	9.153445781
+simple_t1	test	level	B3	common	logloss_base	9.055754396	8.51567301	9.642277805
+simple_t1	test	level	B3	common	logloss_within	-0.4571535603	-0.5314932954	-0.3803041283
+simple_t1	test	level	B3+H	all	logloss	14.27376061	13.56285475	15.0755894
+simple_t1	test	level	B3+H	all	logloss_base	15.02099076	14.27094062	15.84272042
+simple_t1	test	level	B3+H	all	logloss_within	-0.7472301474	-0.8476828642	-0.6385226341
+simple_t1	test	level	B3+H	rare	logloss	2.276273257	2.086030984	2.482220572
+simple_t1	test	level	B3+H	rare	logloss_base	2.352051537	2.156043372	2.561479691
+simple_t1	test	level	B3+H	rare	logloss_within	-0.07577828073	-0.09740013768	-0.05450764652
+simple_t1	test	level	B3+H	middle	logloss	3.469320632	3.199634685	3.760794942
+simple_t1	test	level	B3+H	middle	logloss_base	3.622001836	3.344525594	3.925136381
+simple_t1	test	level	B3+H	middle	logloss_within	-0.1526812041	-0.185095057	-0.1194166624
+simple_t1	test	level	B3+H	common	logloss	8.528166725	8.0226773	9.082886262
+simple_t1	test	level	B3+H	common	logloss_base	9.046937388	8.502278303	9.636766018
+simple_t1	test	level	B3+H	common	logloss_within	-0.5187706626	-0.6019220474	-0.4321367249
+simple_t1	test	level	B3+R	all	logloss	14.18889842	13.49757221	14.97868215
+simple_t1	test	level	B3+R	all	logloss_base	15.05322625	14.30493209	15.87578929
+simple_t1	test	level	B3+R	all	logloss_within	-0.8643278322	-0.9720971855	-0.7444586772
+simple_t1	test	level	B3+R	rare	logloss	2.275381397	2.08456001	2.48145879
+simple_t1	test	level	B3+R	rare	logloss_base	2.365657798	2.168124838	2.576604845
+simple_t1	test	level	B3+R	rare	logloss_within	-0.09027640074	-0.1140505141	-0.06716249911
+simple_t1	test	level	B3+R	middle	logloss	3.456971852	3.193574316	3.750405188
+simple_t1	test	level	B3+R	middle	logloss_base	3.632583339	3.352328363	3.936086161
+simple_t1	test	level	B3+R	middle	logloss_within	-0.1756114874	-0.2111202377	-0.1414423483
+simple_t1	test	level	B3+R	common	logloss	8.456545171	7.961820779	9.0013552
+simple_t1	test	level	B3+R	common	logloss_base	9.054985115	8.513708433	9.63922499
+simple_t1	test	level	B3+R	common	logloss_within	-0.598439944	-0.692319401	-0.501680528
+simple_t1	test	level	B3+C	all	logloss	14.36873452	13.65948472	15.1661729
+simple_t1	test	level	B3+C	all	logloss_base	15.02961863	14.27963383	15.85614664
+simple_t1	test	level	B3+C	all	logloss_within	-0.6608841058	-0.755230891	-0.5595520812
+simple_t1	test	level	B3+C	rare	logloss	2.296559011	2.103731439	2.503448947
+simple_t1	test	level	B3+C	rare	logloss_base	2.360585176	2.164038464	2.569755357
+simple_t1	test	level	B3+C	rare	logloss_within	-0.06402616501	-0.08392938238	-0.04457200356
+simple_t1	test	level	B3+C	middle	logloss	3.503830522	3.230904243	3.796080156
+simple_t1	test	level	B3+C	middle	logloss_base	3.628617566	3.350209949	3.932015679
+simple_t1	test	level	B3+C	middle	logloss_within	-0.1247870438	-0.1546507661	-0.09613753038
+simple_t1	test	level	B3+C	common	logloss	8.56834499	8.058465174	9.128638754
+simple_t1	test	level	B3+C	common	logloss_base	9.040415887	8.492557745	9.62944587
+simple_t1	test	level	B3+C	common	logloss_within	-0.472070897	-0.5500327462	-0.3911128871
+simple_t1	test	level	B3+H+R+C	all	logloss	14.1179711	13.43054973	14.90575361
+simple_t1	test	level	B3+H+R+C	all	logloss_base	15.0384343	14.29017515	15.8632599
+simple_t1	test	level	B3+H+R+C	all	logloss_within	-0.9204632037	-1.037158359	-0.7943714871
+simple_t1	test	level	B3+H+R+C	rare	logloss	2.25623626	2.068460921	2.457035122
+simple_t1	test	level	B3+H+R+C	rare	logloss_base	2.35986736	2.164553902	2.571875859
+simple_t1	test	level	B3+H+R+C	rare	logloss_within	-0.1036310996	-0.1289041654	-0.0781756478
+simple_t1	test	level	B3+H+R+C	middle	logloss	3.436795194	3.174970977	3.728431012
+simple_t1	test	level	B3+H+R+C	middle	logloss_base	3.631665738	3.3512144	3.93385596
+simple_t1	test	level	B3+H+R+C	middle	logloss_within	-0.1948705444	-0.2328161266	-0.156354015
+simple_t1	test	level	B3+H+R+C	common	logloss	8.424939644	7.923810371	8.968120572
+simple_t1	test	level	B3+H+R+C	common	logloss_base	9.046901204	8.500023489	9.637027051
+simple_t1	test	level	B3+H+R+C	common	logloss_within	-0.6219615598	-0.7202100983	-0.5243054708
+simple_t1	test	level	B3	all	label_auc	0.6813668588	0.6696759756	0.6965739472
+simple_t1	test	level	B3	rare	label_auc	0.6572214279	0.6393558902	0.6795290229
+simple_t1	test	level	B3	middle	label_auc	0.6796944622	0.6632431589	0.6997088274
+simple_t1	test	level	B3	common	label_auc	0.6962776	0.6793598308	0.7135678893
+simple_t1	test	level	B3+H	all	label_auc	0.6994024866	0.6873392141	0.7131071223
+simple_t1	test	level	B3+H	rare	label_auc	0.6729161928	0.6496853831	0.6917996521
+simple_t1	test	level	B3+H	middle	label_auc	0.696613153	0.6807329975	0.7153332153
+simple_t1	test	level	B3+H	common	label_auc	0.7165897265	0.6995470859	0.731882562
+simple_t1	test	level	B3+R	all	label_auc	0.7120145647	0.7027605124	0.7250751784
+simple_t1	test	level	B3+R	rare	label_auc	0.6851073025	0.6665247445	0.7046828177
+simple_t1	test	level	B3+R	middle	label_auc	0.7101416092	0.6951824922	0.7294392667
+simple_t1	test	level	B3+R	common	label_auc	0.7286608705	0.7140899225	0.7437576831
+simple_t1	test	level	B3+C	all	label_auc	0.6777924677	0.6669468667	0.6917309196
+simple_t1	test	level	B3+C	rare	label_auc	0.6507287962	0.6326977305	0.6717437308
+simple_t1	test	level	B3+C	middle	label_auc	0.6726068366	0.6557423768	0.6904951674
+simple_t1	test	level	B3+C	common	label_auc	0.6970234455	0.6805229252	0.7115537485
+simple_t1	test	level	B3+H+R+C	all	label_auc	0.7218163486	0.7113187126	0.7333782278
+simple_t1	test	level	B3+H+R+C	rare	label_auc	0.7063731526	0.6845925319	0.7226596347
+simple_t1	test	level	B3+H+R+C	middle	label_auc	0.7181002856	0.7040382525	0.7372942123
+simple_t1	test	level	B3+H+R+C	common	label_auc	0.7333768518	0.7191093001	0.7471035298
+simple_t1	test	contrast	B3+H - B3	all	label_auc	0.01803562787	0.00921204712	0.02434717729
+simple_t1	test	contrast	B3+H - B3	rare	label_auc	0.01569476486	-0.001148642834	0.02489115601
+simple_t1	test	contrast	B3+H - B3	middle	label_auc	0.01691869082	0.005647555888	0.02711787879
+simple_t1	test	contrast	B3+H - B3	common	label_auc	0.02031212646	0.01087321589	0.02796243062
+simple_t1	test	contrast	B3+H - B3	all	logloss	-0.1278478175	-0.1678498389	-0.08892380865
+simple_t1	test	contrast	B3+H - B3	rare	logloss	-0.02152039561	-0.03130590988	-0.01138222112
+simple_t1	test	contrast	B3+H - B3	middle	logloss	-0.03589331181	-0.05097144781	-0.02046822917
+simple_t1	test	contrast	B3+H - B3	common	logloss	-0.07043411005	-0.1022900935	-0.03831002168
+simple_t1	test	contrast	B3+H - B3	all	logloss_base	-0.03076282521	-0.04136846037	-0.0206890571
+simple_t1	test	contrast	B3+H - B3	rare	logloss_base	-0.01276646898	-0.01805856148	-0.007457006343
+simple_t1	test	contrast	B3+H - B3	middle	logloss_base	-0.009179348516	-0.01416434668	-0.004140210014
+simple_t1	test	contrast	B3+H - B3	common	logloss_base	-0.00881700771	-0.0144843742	-0.002870513892
+simple_t1	test	contrast	B3+H - B3	all	logloss_within	-0.09708499227	-0.1343613229	-0.05746026363
+simple_t1	test	contrast	B3+H - B3	rare	logloss_within	-0.00875392663	-0.01652102139	-0.0004976837428
+simple_t1	test	contrast	B3+H - B3	middle	logloss_within	-0.0267139633	-0.0403682246	-0.01251264308
+simple_t1	test	contrast	B3+H - B3	common	logloss_within	-0.06161710234	-0.0921467686	-0.02862584746
+simple_t1	test	contrast	B3+R - B3	all	label_auc	0.03064770592	0.0231380169	0.03723399964
+simple_t1	test	contrast	B3+R - B3	rare	label_auc	0.02788587455	0.0133376006	0.03986124277
+simple_t1	test	contrast	B3+R - B3	middle	label_auc	0.03044714703	0.01894325208	0.04202159981
+simple_t1	test	contrast	B3+R - B3	common	label_auc	0.03238327051	0.02398632272	0.04001802156
+simple_t1	test	contrast	B3+R - B3	all	logloss	-0.2127100109	-0.2598045919	-0.1662835287
+simple_t1	test	contrast	B3+R - B3	rare	logloss	-0.02241225472	-0.03252226095	-0.01272425395
+simple_t1	test	contrast	B3+R - B3	middle	logloss	-0.04824209194	-0.06454318112	-0.03332277479
+simple_t1	test	contrast	B3+R - B3	common	logloss	-0.1420556643	-0.1818374467	-0.1005273843
+simple_t1	test	contrast	B3+R - B3	all	logloss_base	0.001472666069	-0.005502766349	0.00883629444
+simple_t1	test	contrast	B3+R - B3	rare	logloss_base	0.0008397919182	-0.002144740001	0.003887732387
+simple_t1	test	contrast	B3+R - B3	middle	logloss_base	0.001402154633	-0.002309878352	0.005289949646
+simple_t1	test	contrast	B3+R - B3	common	logloss_base	-0.0007692804819	-0.005570636591	0.003919085082
+simple_t1	test	contrast	B3+R - B3	all	logloss_within	-0.214182677	-0.2602980204	-0.1683068931
+simple_t1	test	contrast	B3+R - B3	rare	logloss_within	-0.02325204664	-0.03320833981	-0.01364785223
+simple_t1	test	contrast	B3+R - B3	middle	logloss_within	-0.04964424657	-0.06522148511	-0.03564305766
+simple_t1	test	contrast	B3+R - B3	common	logloss_within	-0.1412863838	-0.1800367332	-0.1003957674
+simple_t1	test	contrast	B3+C - B3	all	label_auc	-0.003574391085	-0.01071835219	0.001819256862
+simple_t1	test	contrast	B3+C - B3	rare	label_auc	-0.006492631709	-0.01884942824	0.003763643026
+simple_t1	test	contrast	B3+C - B3	middle	label_auc	-0.007087625519	-0.01955150376	0.001512290253
+simple_t1	test	contrast	B3+C - B3	common	label_auc	0.0007458455194	-0.00720604474	0.006621236394
+simple_t1	test	contrast	B3+C - B3	all	logloss	-0.03287390912	-0.06675685365	-0.0002619265965
+simple_t1	test	contrast	B3+C - B3	rare	logloss	-0.001234641562	-0.009502685238	0.006432908505
+simple_t1	test	contrast	B3+C - B3	middle	logloss	-0.001383422054	-0.012623653	0.009734638566
+simple_t1	test	contrast	B3+C - B3	common	logloss	-0.0302558455	-0.0583495087	-0.00295911679
+simple_t1	test	contrast	B3+C - B3	all	logloss_base	-0.02213495851	-0.03005037439	-0.0145340697
+simple_t1	test	contrast	B3+C - B3	rare	logloss_base	-0.004232830651	-0.006977347436	-0.001408496888
+simple_t1	test	contrast	B3+C - B3	middle	logloss_base	-0.00256361905	-0.005786700035	0.0004302307399
+simple_t1	test	contrast	B3+C - B3	common	logloss_base	-0.01533850881	-0.02185225334	-0.008617363456
+simple_t1	test	contrast	B3+C - B3	all	logloss_within	-0.01073895061	-0.0452232674	0.02195588153
+simple_t1	test	contrast	B3+C - B3	rare	logloss_within	0.00299818909	-0.004593781536	0.01023571002
+simple_t1	test	contrast	B3+C - B3	middle	logloss_within	0.001180196996	-0.009427387219	0.01211136541
+simple_t1	test	contrast	B3+C - B3	common	logloss_within	-0.01491733669	-0.04229451821	0.01179550043
+simple_t1	test	contrast	B3+H+R+C - B3	all	label_auc	0.04044948982	0.02957102974	0.04832229014
+simple_t1	test	contrast	B3+H+R+C - B3	rare	label_auc	0.04915172463	0.03048842528	0.0594157737
+simple_t1	test	contrast	B3+H+R+C - B3	middle	label_auc	0.03840582346	0.0240555733	0.05260066323
+simple_t1	test	contrast	B3+H+R+C - B3	common	label_auc	0.03709925175	0.02603751203	0.04702691954
+simple_t1	test	contrast	B3+H+R+C - B3	all	logloss	-0.2836373332	-0.3453439901	-0.2226799439
+simple_t1	test	contrast	B3+H+R+C - B3	rare	logloss	-0.04155739188	-0.05455906948	-0.0279035471
+simple_t1	test	contrast	B3+H+R+C - B3	middle	logloss	-0.06841875019	-0.08877772533	-0.049089614
+simple_t1	test	contrast	B3+H+R+C - B3	common	logloss	-0.1736611911	-0.2246308907	-0.1226546103
+simple_t1	test	contrast	B3+H+R+C - B3	all	logloss_base	-0.01331928463	-0.02283623332	-0.00354430629
+simple_t1	test	contrast	B3+H+R+C - B3	rare	logloss_base	-0.004950646374	-0.008927390166	-0.0006295025349
+simple_t1	test	contrast	B3+H+R+C - B3	middle	logloss_base	0.000484553353	-0.004249462265	0.005096459138
+simple_t1	test	contrast	B3+H+R+C - B3	common	logloss_base	-0.008853191612	-0.01557118586	-0.001737578235
+simple_t1	test	contrast	B3+H+R+C - B3	all	logloss_within	-0.2703180486	-0.3304270019	-0.2104628745
+simple_t1	test	contrast	B3+H+R+C - B3	rare	logloss_within	-0.0366067455	-0.04908301531	-0.02399473735
+simple_t1	test	contrast	B3+H+R+C - B3	middle	logloss_within	-0.06890330355	-0.08780390358	-0.05044734852
+simple_t1	test	contrast	B3+H+R+C - B3	common	logloss_within	-0.1648079995	-0.2146766935	-0.1146501212
+simple_t1_ipc	cv	level	B3	all	logloss	16.96027938	16.60900927	17.29883571
+simple_t1_ipc	cv	level	B3	all	logloss_base	17.84660029	17.49752517	18.17839372
+simple_t1_ipc	cv	level	B3	all	logloss_within	-0.8863209127	-0.9469433141	-0.8269608174
+simple_t1_ipc	cv	level	B3	rare	logloss	1.186595471	1.102081531	1.268440257
+simple_t1_ipc	cv	level	B3	rare	logloss_base	1.246398222	1.158316664	1.32996893
+simple_t1_ipc	cv	level	B3	rare	logloss_within	-0.05980275181	-0.07269734165	-0.04744891912
+simple_t1_ipc	cv	level	B3	middle	logloss	4.285871671	4.136687679	4.43124213
+simple_t1_ipc	cv	level	B3	middle	logloss_base	4.60467033	4.446734652	4.755554212
+simple_t1_ipc	cv	level	B3	middle	logloss_within	-0.3187986587	-0.3504298638	-0.2880037491
+simple_t1_ipc	cv	level	B3	common	logloss	11.48781224	11.24513644	11.71853699
+simple_t1_ipc	cv	level	B3	common	logloss_base	11.99553174	11.7578661	12.22797519
+simple_t1_ipc	cv	level	B3	common	logloss_within	-0.5077195022	-0.5544636556	-0.4640483756
+simple_t1_ipc	cv	level	B3+H	all	logloss	16.8600989	16.5153797	17.20076772
+simple_t1_ipc	cv	level	B3+H	all	logloss_base	17.84726196	17.49906143	18.17839641
+simple_t1_ipc	cv	level	B3+H	all	logloss_within	-0.9871630608	-1.055984963	-0.9241492045
+simple_t1_ipc	cv	level	B3+H	rare	logloss	1.182272354	1.098195998	1.262021985
+simple_t1_ipc	cv	level	B3+H	rare	logloss_base	1.245995997	1.157568443	1.330241254
+simple_t1_ipc	cv	level	B3+H	rare	logloss_within	-0.06372364241	-0.07671282625	-0.05146206177
+simple_t1_ipc	cv	level	B3+H	middle	logloss	4.262922569	4.115149943	4.407227012
+simple_t1_ipc	cv	level	B3+H	middle	logloss_base	4.604008876	4.445688983	4.75492531
+simple_t1_ipc	cv	level	B3+H	middle	logloss_within	-0.3410863073	-0.3728519191	-0.3093908792
+simple_t1_ipc	cv	level	B3+H	common	logloss	11.41490398	11.17552136	11.64751022
+simple_t1_ipc	cv	level	B3+H	common	logloss_base	11.99725709	11.76062565	12.22966071
+simple_t1_ipc	cv	level	B3+H	common	logloss_within	-0.5823531111	-0.6358153233	-0.5346371909
+simple_t1_ipc	cv	level	B3+R	all	logloss	16.77218199	16.440816	17.10475972
+simple_t1_ipc	cv	level	B3+R	all	logloss_base	17.84328989	17.49456564	18.17544161
+simple_t1_ipc	cv	level	B3+R	all	logloss_within	-1.071107908	-1.140490238	-1.00271973
+simple_t1_ipc	cv	level	B3+R	rare	logloss	1.176383167	1.092120872	1.255864013
+simple_t1_ipc	cv	level	B3+R	rare	logloss_base	1.245823316	1.157403751	1.329352173
+simple_t1_ipc	cv	level	B3+R	rare	logloss_within	-0.06944014912	-0.08265912684	-0.05694779581
+simple_t1_ipc	cv	level	B3+R	middle	logloss	4.214498773	4.070444343	4.354131362
+simple_t1_ipc	cv	level	B3+R	middle	logloss_base	4.603222581	4.445280047	4.753567652
+simple_t1_ipc	cv	level	B3+R	middle	logloss_within	-0.3887238074	-0.4246178522	-0.3538443194
+simple_t1_ipc	cv	level	B3+R	common	logloss	11.38130005	11.14342465	11.60641127
+simple_t1_ipc	cv	level	B3+R	common	logloss_base	11.994244	11.75733802	12.22764368
+simple_t1_ipc	cv	level	B3+R	common	logloss_within	-0.6129439511	-0.6677681556	-0.5613981673
+simple_t1_ipc	cv	level	B3+C	all	logloss	16.92859552	16.57540146	17.26795128
+simple_t1_ipc	cv	level	B3+C	all	logloss_base	17.84674068	17.49799338	18.17796577
+simple_t1_ipc	cv	level	B3+C	all	logloss_within	-0.9181451621	-0.983590764	-0.8565240496
+simple_t1_ipc	cv	level	B3+C	rare	logloss	1.18888107	1.104363859	1.269862856
+simple_t1_ipc	cv	level	B3+C	rare	logloss_base	1.246271627	1.157953718	1.330455522
+simple_t1_ipc	cv	level	B3+C	rare	logloss_within	-0.057390557	-0.06958493219	-0.04617096138
+simple_t1_ipc	cv	level	B3+C	middle	logloss	4.278770606	4.130223024	4.424384215
+simple_t1_ipc	cv	level	B3+C	middle	logloss_base	4.60425844	4.446273359	4.755128381
+simple_t1_ipc	cv	level	B3+C	middle	logloss_within	-0.3254878336	-0.3569378406	-0.2940276501
+simple_t1_ipc	cv	level	B3+C	common	logloss	11.46094384	11.21768578	11.69166396
+simple_t1_ipc	cv	level	B3+C	common	logloss_base	11.99621062	11.75889256	12.2292924
+simple_t1_ipc	cv	level	B3+C	common	logloss_within	-0.5352667716	-0.5845836219	-0.4879082271
+simple_t1_ipc	cv	level	B3+H+R+C	all	logloss	16.72897427	16.39212131	17.06297324
+simple_t1_ipc	cv	level	B3+H+R+C	all	logloss_base	17.84319459	17.49451817	18.17515016
+simple_t1_ipc	cv	level	B3+H+R+C	all	logloss_within	-1.114220322	-1.187938942	-1.04503316
+simple_t1_ipc	cv	level	B3+H+R+C	rare	logloss	1.171256597	1.088842758	1.250080753
+simple_t1_ipc	cv	level	B3+H+R+C	rare	logloss_base	1.245527337	1.157017243	1.329317614
+simple_t1_ipc	cv	level	B3+H+R+C	rare	logloss_within	-0.07427074059	-0.0883827452	-0.06029957739
+simple_t1_ipc	cv	level	B3+H+R+C	middle	logloss	4.205337124	4.061527501	4.345119466
+simple_t1_ipc	cv	level	B3+H+R+C	middle	logloss_base	4.603835314	4.446476918	4.753930146
+simple_t1_ipc	cv	level	B3+H+R+C	middle	logloss_within	-0.3984981901	-0.4350665718	-0.362060037
+simple_t1_ipc	cv	level	B3+H+R+C	common	logloss	11.35238055	11.11281906	11.57927666
+simple_t1_ipc	cv	level	B3+H+R+C	common	logloss_base	11.99383194	11.7570763	12.22698676
+simple_t1_ipc	cv	level	B3+H+R+C	common	logloss_within	-0.6414513913	-0.6960954783	-0.58712755
+simple_t1_ipc	cv	level	B3	all	label_auc	0.6603065898	0.6525448089	0.666621374
+simple_t1_ipc	cv	level	B3	rare	label_auc	0.6497330933	0.6318532459	0.6655619863
+simple_t1_ipc	cv	level	B3	middle	label_auc	0.6852307444	0.6739927852	0.6934887159
+simple_t1_ipc	cv	level	B3	common	label_auc	0.645258679	0.6384802937	0.6506441932
+simple_t1_ipc	cv	level	B3+H	all	label_auc	0.6736798059	0.6657349163	0.679602825
+simple_t1_ipc	cv	level	B3+H	rare	label_auc	0.6723499694	0.6550339171	0.6875195345
+simple_t1_ipc	cv	level	B3+H	middle	label_auc	0.6927101975	0.6819567029	0.7006887559
+simple_t1_ipc	cv	level	B3+H	common	label_auc	0.6558970331	0.6489510952	0.6617928245
+simple_t1_ipc	cv	level	B3+R	all	label_auc	0.6791753427	0.672290149	0.6860805565
+simple_t1_ipc	cv	level	B3+R	rare	label_auc	0.6745435622	0.6600032725	0.6920291887
+simple_t1_ipc	cv	level	B3+R	middle	label_auc	0.7029673702	0.6925037653	0.711263339
+simple_t1_ipc	cv	level	B3+R	common	label_auc	0.6594945753	0.6529340901	0.6648915642
+simple_t1_ipc	cv	level	B3+C	all	label_auc	0.6641320359	0.6566143536	0.6705469149
+simple_t1_ipc	cv	level	B3+C	rare	label_auc	0.6546034337	0.6376567479	0.6704857466
+simple_t1_ipc	cv	level	B3+C	middle	label_auc	0.6874829587	0.6766331816	0.6954158507
+simple_t1_ipc	cv	level	B3+C	common	label_auc	0.6497167964	0.6432009965	0.6552295244
+simple_t1_ipc	cv	level	B3+H+R+C	all	label_auc	0.6852689519	0.6781217747	0.6917060649
+simple_t1_ipc	cv	level	B3+H+R+C	rare	label_auc	0.6856180734	0.6696952028	0.7031010791
+simple_t1_ipc	cv	level	B3+H+R+C	middle	label_auc	0.7063444779	0.6958765476	0.7138999947
+simple_t1_ipc	cv	level	B3+H+R+C	common	label_auc	0.6637742253	0.6573816735	0.6692260944
+simple_t1_ipc	cv	contrast	B3+H - B3	all	label_auc	0.01337321611	0.009250892094	0.01670606315
+simple_t1_ipc	cv	contrast	B3+H - B3	rare	label_auc	0.02261687609	0.01181533254	0.03216215057
+simple_t1_ipc	cv	contrast	B3+H - B3	middle	label_auc	0.007479453165	0.003833844026	0.01116277335
+simple_t1_ipc	cv	contrast	B3+H - B3	common	label_auc	0.01063835411	0.007611331798	0.01368782998
+simple_t1_ipc	cv	contrast	B3+H - B3	all	logloss	-0.100180482	-0.1232899856	-0.07634928307
+simple_t1_ipc	cv	contrast	B3+H - B3	rare	logloss	-0.00432311645	-0.008450337353	-0.0002915943474
+simple_t1_ipc	cv	contrast	B3+H - B3	middle	logloss	-0.02294910264	-0.03144222696	-0.0147743732
+simple_t1_ipc	cv	contrast	B3+H - B3	common	logloss	-0.07290826296	-0.09231656831	-0.05306054097
+simple_t1_ipc	cv	contrast	B3+H - B3	all	logloss_base	0.0006616661361	-0.00134822904	0.002778456873
+simple_t1_ipc	cv	contrast	B3+H - B3	rare	logloss_base	-0.0004022258492	-0.001315056744	0.000660102932
+simple_t1_ipc	cv	contrast	B3+H - B3	middle	logloss_base	-0.0006614539722	-0.00154633825	0.0002040806586
+simple_t1_ipc	cv	contrast	B3+H - B3	common	logloss_base	0.001725345957	0.0003602314919	0.003110408391
+simple_t1_ipc	cv	contrast	B3+H - B3	all	logloss_within	-0.1008421482	-0.1232916709	-0.07732404952
+simple_t1_ipc	cv	contrast	B3+H - B3	rare	logloss_within	-0.003920890601	-0.008159698394	9.127263472e-05
+simple_t1_ipc	cv	contrast	B3+H - B3	middle	logloss_within	-0.02228764866	-0.03096464888	-0.01405701244
+simple_t1_ipc	cv	contrast	B3+H - B3	common	logloss_within	-0.07463360891	-0.09357797247	-0.0548532333
+simple_t1_ipc	cv	contrast	B3+R - B3	all	label_auc	0.01886875296	0.01533739239	0.02409595696
+simple_t1_ipc	cv	contrast	B3+R - B3	rare	label_auc	0.02481046886	0.01610028289	0.03929537728
+simple_t1_ipc	cv	contrast	B3+R - B3	middle	label_auc	0.01773662588	0.01342717944	0.02257525901
+simple_t1_ipc	cv	contrast	B3+R - B3	common	label_auc	0.01423589626	0.01122592866	0.01732061019
+simple_t1_ipc	cv	contrast	B3+R - B3	all	logloss	-0.1880973957	-0.2224224047	-0.1552172861
+simple_t1_ipc	cv	contrast	B3+R - B3	rare	logloss	-0.01021230383	-0.01505615466	-0.005301969566
+simple_t1_ipc	cv	contrast	B3+R - B3	middle	logloss	-0.07137289781	-0.08681852552	-0.05716322228
+simple_t1_ipc	cv	contrast	B3+R - B3	common	logloss	-0.106512194	-0.1316327667	-0.0824388164
+simple_t1_ipc	cv	contrast	B3+R - B3	all	logloss_base	-0.003310400694	-0.005891458479	-0.0007232560243
+simple_t1_ipc	cv	contrast	B3+R - B3	rare	logloss_base	-0.0005749065183	-0.001368257113	0.0002542288302
+simple_t1_ipc	cv	contrast	B3+R - B3	middle	logloss_base	-0.001447749081	-0.002697410309	-0.0002196060414
+simple_t1_ipc	cv	contrast	B3+R - B3	common	logloss_base	-0.001287745095	-0.003184091484	0.000704866754
+simple_t1_ipc	cv	contrast	B3+R - B3	all	logloss_within	-0.184786995	-0.2187058333	-0.152169452
+simple_t1_ipc	cv	contrast	B3+R - B3	rare	logloss_within	-0.009637397314	-0.01457165159	-0.004697682274
+simple_t1_ipc	cv	contrast	B3+R - B3	middle	logloss_within	-0.06992514873	-0.08516006143	-0.05580399701
+simple_t1_ipc	cv	contrast	B3+R - B3	common	logloss_within	-0.1052244489	-0.1299158698	-0.08118139482
+simple_t1_ipc	cv	contrast	B3+C - B3	all	label_auc	0.003825446149	0.001053388121	0.00680123514
+simple_t1_ipc	cv	contrast	B3+C - B3	rare	label_auc	0.00487034036	-0.003084552413	0.01317199935
+simple_t1_ipc	cv	contrast	B3+C - B3	middle	label_auc	0.002252214343	-0.0002417522416	0.004942379597
+simple_t1_ipc	cv	contrast	B3+C - B3	common	label_auc	0.004458117366	0.002255243179	0.006883654822
+simple_t1_ipc	cv	contrast	B3+C - B3	all	logloss	-0.03168386164	-0.0494974578	-0.01318555646
+simple_t1_ipc	cv	contrast	B3+C - B3	rare	logloss	0.002285599696	-0.0005955204674	0.005028249612
+simple_t1_ipc	cv	contrast	B3+C - B3	middle	logloss	-0.007101065288	-0.01402417534	-0.0005000220884
+simple_t1_ipc	cv	contrast	B3+C - B3	common	logloss	-0.02686839605	-0.04135184424	-0.01159999197
+simple_t1_ipc	cv	contrast	B3+C - B3	all	logloss_base	0.0001403878064	-0.001316416465	0.0016026168
+simple_t1_ipc	cv	contrast	B3+C - B3	rare	logloss_base	-0.0001265951174	-0.0008999209168	0.0006817654232
+simple_t1_ipc	cv	contrast	B3+C - B3	middle	logloss_base	-0.0004118904163	-0.00117569975	0.0003818528368
+simple_t1_ipc	cv	contrast	B3+C - B3	common	logloss_base	0.0006788733402	-0.0001517448592	0.001493010056
+simple_t1_ipc	cv	contrast	B3+C - B3	all	logloss_within	-0.03182424944	-0.04923288718	-0.01346426689
+simple_t1_ipc	cv	contrast	B3+C - B3	rare	logloss_within	0.002412194814	-0.0004163170756	0.005124535752
+simple_t1_ipc	cv	contrast	B3+C - B3	middle	logloss_within	-0.006689174872	-0.01363919411	-0.0001192713961
+simple_t1_ipc	cv	contrast	B3+C - B3	common	logloss_within	-0.02754726939	-0.0417909249	-0.01217927361
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	all	label_auc	0.02496236212	0.02078304344	0.02992661222
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	rare	label_auc	0.03588498007	0.02557542613	0.05008340467
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	middle	label_auc	0.02111373349	0.01652022822	0.02598777257
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	common	label_auc	0.01851554627	0.01524313316	0.0218537507
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	all	logloss	-0.2313051119	-0.2681626641	-0.1945151347
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	rare	logloss	-0.0153388738	-0.02121092464	-0.009222946311
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	middle	logloss	-0.0805345477	-0.09682760016	-0.06541671218
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	common	logloss	-0.1354316904	-0.1632501942	-0.1077493783
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	all	logloss_base	-0.003405702523	-0.006096692825	-0.0005762313461
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	rare	logloss_base	-0.0008708850186	-0.001904439329	0.0002186409849
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	middle	logloss_base	-0.0008350162514	-0.002332186325	0.0006513102352
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	common	logloss_base	-0.001699801253	-0.003603782158	0.000163280329
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	all	logloss_within	-0.2278994094	-0.2643198665	-0.1918472396
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	rare	logloss_within	-0.01446798878	-0.02064017174	-0.008537209119
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	middle	logloss_within	-0.07969953144	-0.09580977692	-0.06486087664
+simple_t1_ipc	cv	contrast	B3+H+R+C - B3	common	logloss_within	-0.1337318891	-0.1613039252	-0.1056535584
+simple_t1_ipc	test	level	B3	all	logloss	16.93709546	16.25985281	17.65871783
+simple_t1_ipc	test	level	B3	all	logloss_base	17.87043311	17.19962252	18.58040816
+simple_t1_ipc	test	level	B3	all	logloss_within	-0.9333376452	-1.050295093	-0.8040786202
+simple_t1_ipc	test	level	B3	rare	logloss	1.220232666	1.056975606	1.400513231
+simple_t1_ipc	test	level	B3	rare	logloss_base	1.255282612	1.089421215	1.441166104
+simple_t1_ipc	test	level	B3	rare	logloss_within	-0.03504994649	-0.0587600619	-0.01321707531
+simple_t1_ipc	test	level	B3	middle	logloss	4.171037903	3.891382217	4.454760938
+simple_t1_ipc	test	level	B3	middle	logloss_base	4.502121747	4.217435843	4.800651165
+simple_t1_ipc	test	level	B3	middle	logloss_within	-0.3310838447	-0.3912595964	-0.2740006756
+simple_t1_ipc	test	level	B3	common	logloss	11.5458249	11.09809228	12.04072227
+simple_t1_ipc	test	level	B3	common	logloss_base	12.11302875	11.66949353	12.59342156
+simple_t1_ipc	test	level	B3	common	logloss_within	-0.567203854	-0.6540511763	-0.4722406235
+simple_t1_ipc	test	level	B3+H	all	logloss	16.79863273	16.1161977	17.51674703
+simple_t1_ipc	test	level	B3+H	all	logloss_base	17.86523814	17.19445442	18.57694872
+simple_t1_ipc	test	level	B3+H	all	logloss_within	-1.066605411	-1.194777509	-0.9275488206
+simple_t1_ipc	test	level	B3+H	rare	logloss	1.213363134	1.05109432	1.391857032
+simple_t1_ipc	test	level	B3+H	rare	logloss_base	1.254005999	1.088484618	1.43917827
+simple_t1_ipc	test	level	B3+H	rare	logloss_within	-0.04064286497	-0.06503109977	-0.01789985566
+simple_t1_ipc	test	level	B3+H	middle	logloss	4.133878067	3.856903823	4.411633545
+simple_t1_ipc	test	level	B3+H	middle	logloss_base	4.502546512	4.218766836	4.799964492
+simple_t1_ipc	test	level	B3+H	middle	logloss_within	-0.3686684446	-0.4284533566	-0.3082930007
+simple_t1_ipc	test	level	B3+H	common	logloss	11.45139152	11.00741026	11.94766889
+simple_t1_ipc	test	level	B3+H	common	logloss_base	12.10868563	11.66456017	12.59070193
+simple_t1_ipc	test	level	B3+H	common	logloss_within	-0.6572941018	-0.7567648973	-0.5530029455
+simple_t1_ipc	test	level	B3+R	all	logloss	16.65109852	15.99474546	17.35289449
+simple_t1_ipc	test	level	B3+R	all	logloss_base	17.86320686	17.19144882	18.57189103
+simple_t1_ipc	test	level	B3+R	all	logloss_within	-1.212108338	-1.359926502	-1.058301175
+simple_t1_ipc	test	level	B3+R	rare	logloss	1.203221277	1.044254402	1.381232513
+simple_t1_ipc	test	level	B3+R	rare	logloss_base	1.254182377	1.088948211	1.440527275
+simple_t1_ipc	test	level	B3+R	rare	logloss_within	-0.05096109977	-0.07675701672	-0.02778942764
+simple_t1_ipc	test	level	B3+R	middle	logloss	4.067865194	3.802965719	4.33739884
+simple_t1_ipc	test	level	B3+R	middle	logloss_base	4.499930761	4.216687851	4.795928299
+simple_t1_ipc	test	level	B3+R	middle	logloss_within	-0.4320655672	-0.499384064	-0.364984219
+simple_t1_ipc	test	level	B3+R	common	logloss	11.38001205	10.94271417	11.86035453
+simple_t1_ipc	test	level	B3+R	common	logloss_base	12.10909372	11.66608635	12.59082083
+simple_t1_ipc	test	level	B3+R	common	logloss_within	-0.7290816715	-0.8377317102	-0.6156297687
+simple_t1_ipc	test	level	B3+C	all	logloss	16.82941205	16.15197506	17.54613252
+simple_t1_ipc	test	level	B3+C	all	logloss_base	17.86574831	17.19329776	18.57748852
+simple_t1_ipc	test	level	B3+C	all	logloss_within	-1.036336261	-1.157865694	-0.9010459955
+simple_t1_ipc	test	level	B3+C	rare	logloss	1.214353739	1.052133563	1.393099615
+simple_t1_ipc	test	level	B3+C	rare	logloss_base	1.254606847	1.08876476	1.440237635
+simple_t1_ipc	test	level	B3+C	rare	logloss_within	-0.04025310837	-0.06191208077	-0.02022571341
+simple_t1_ipc	test	level	B3+C	middle	logloss	4.152909978	3.880867442	4.427295164
+simple_t1_ipc	test	level	B3+C	middle	logloss_base	4.502336914	4.218199111	4.801061784
+simple_t1_ipc	test	level	B3+C	middle	logloss_within	-0.3494269364	-0.4065767474	-0.2912158274
+simple_t1_ipc	test	level	B3+C	common	logloss	11.46214833	11.01729652	11.9567923
+simple_t1_ipc	test	level	B3+C	common	logloss_base	12.10880455	11.66355289	12.5921752
+simple_t1_ipc	test	level	B3+C	common	logloss_within	-0.6466562165	-0.7398879581	-0.5429830938
+simple_t1_ipc	test	level	B3+H+R+C	all	logloss	16.55588362	15.90416702	17.24256038
+simple_t1_ipc	test	level	B3+H+R+C	all	logloss_base	17.85864652	17.1837106	18.56951266
+simple_t1_ipc	test	level	B3+H+R+C	all	logloss_within	-1.302762901	-1.450850106	-1.149340471
+simple_t1_ipc	test	level	B3+H+R+C	rare	logloss	1.198941977	1.039969391	1.374633824
+simple_t1_ipc	test	level	B3+H+R+C	rare	logloss_base	1.25340141	1.088448553	1.439349741
+simple_t1_ipc	test	level	B3+H+R+C	rare	logloss_within	-0.05445943235	-0.08292861189	-0.03030299423
+simple_t1_ipc	test	level	B3+H+R+C	middle	logloss	4.045471492	3.781306439	4.310001904
+simple_t1_ipc	test	level	B3+H+R+C	middle	logloss_base	4.501459095	4.219199106	4.796666811
+simple_t1_ipc	test	level	B3+H+R+C	middle	logloss_within	-0.455987603	-0.5260792277	-0.3876612731
+simple_t1_ipc	test	level	B3+H+R+C	common	logloss	11.31147015	10.86988756	11.78769826
+simple_t1_ipc	test	level	B3+H+R+C	common	logloss_base	12.10378601	11.65849707	12.58817372
+simple_t1_ipc	test	level	B3+H+R+C	common	logloss_within	-0.7923158653	-0.9014393278	-0.675168072
+simple_t1_ipc	test	level	B3	all	label_auc	0.657333066	0.6414734194	0.6741468881
+simple_t1_ipc	test	level	B3	rare	label_auc	0.6181365094	0.5798612256	0.660721602
+simple_t1_ipc	test	level	B3	middle	label_auc	0.6909272726	0.6673744923	0.7106602168
+simple_t1_ipc	test	level	B3	common	label_auc	0.6585912528	0.6447854556	0.6709626513
+simple_t1_ipc	test	level	B3+H	all	label_auc	0.6744898179	0.6597361012	0.6926426501
+simple_t1_ipc	test	level	B3+H	rare	label_auc	0.6308879307	0.5952597912	0.681440311
+simple_t1_ipc	test	level	B3+H	middle	label_auc	0.7115150838	0.6889182203	0.7307036541
+simple_t1_ipc	test	level	B3+H	common	label_auc	0.6764202203	0.6635121366	0.6876997911
+simple_t1_ipc	test	level	B3+R	all	label_auc	0.6865305517	0.673167788	0.7045146756
+simple_t1_ipc	test	level	B3+R	rare	label_auc	0.6618612414	0.6307273368	0.710909719
+simple_t1_ipc	test	level	B3+R	middle	label_auc	0.7224264847	0.6990821688	0.7412873409
+simple_t1_ipc	test	level	B3+R	common	label_auc	0.6726246315	0.6582625835	0.6857559498
+simple_t1_ipc	test	level	B3+C	all	label_auc	0.6675059509	0.6535934661	0.687005997
+simple_t1_ipc	test	level	B3+C	rare	label_auc	0.6178652074	0.5850160886	0.6716754969
+simple_t1_ipc	test	level	B3+C	middle	label_auc	0.7075737382	0.6840855869	0.7256174507
+simple_t1_ipc	test	level	B3+C	common	label_auc	0.6717799545	0.6592136131	0.6829550995
+simple_t1_ipc	test	level	B3+H+R+C	all	label_auc	0.700205771	0.6868614345	0.7170922979
+simple_t1_ipc	test	level	B3+H+R+C	rare	label_auc	0.6749548822	0.642890394	0.722302394
+simple_t1_ipc	test	level	B3+H+R+C	middle	label_auc	0.7334775645	0.7124727579	0.75042884
+simple_t1_ipc	test	level	B3+H+R+C	common	label_auc	0.689563159	0.6767842742	0.7006003738
+simple_t1_ipc	test	contrast	B3+H - B3	all	label_auc	0.01715675188	0.01034461952	0.02732035959
+simple_t1_ipc	test	contrast	B3+H - B3	rare	label_auc	0.0127514213	-0.005267545793	0.0400735773
+simple_t1_ipc	test	contrast	B3+H - B3	middle	label_auc	0.02058781123	0.01085287357	0.02962763925
+simple_t1_ipc	test	contrast	B3+H - B3	common	label_auc	0.01782896746	0.01051777111	0.02474758014
+simple_t1_ipc	test	contrast	B3+H - B3	all	logloss	-0.1384627394	-0.1919890108	-0.08205961191
+simple_t1_ipc	test	contrast	B3+H - B3	rare	logloss	-0.006869532083	-0.01532200875	0.001495301554
+simple_t1_ipc	test	contrast	B3+H - B3	middle	logloss	-0.03715983506	-0.05770116605	-0.01866274577
+simple_t1_ipc	test	contrast	B3+H - B3	common	logloss	-0.09443337222	-0.1353873427	-0.048253081
+simple_t1_ipc	test	contrast	B3+H - B3	all	logloss_base	-0.005194973072	-0.008323831384	-0.002243619311
+simple_t1_ipc	test	contrast	B3+H - B3	rare	logloss_base	-0.001276613606	-0.002507435248	-9.708867573e-05
+simple_t1_ipc	test	contrast	B3+H - B3	middle	logloss_base	0.0004247649083	-0.0008235683042	0.00176880795
+simple_t1_ipc	test	contrast	B3+H - B3	common	logloss_base	-0.004343124374	-0.006794211597	-0.001814134058
+simple_t1_ipc	test	contrast	B3+H - B3	all	logloss_within	-0.1332677663	-0.1866338796	-0.07723282774
+simple_t1_ipc	test	contrast	B3+H - B3	rare	logloss_within	-0.005592918476	-0.01398080773	0.003034857754
+simple_t1_ipc	test	contrast	B3+H - B3	middle	logloss_within	-0.03758459997	-0.05799954917	-0.01906247903
+simple_t1_ipc	test	contrast	B3+H - B3	common	logloss_within	-0.09009024785	-0.131638652	-0.04375576716
+simple_t1_ipc	test	contrast	B3+R - B3	all	label_auc	0.02919748569	0.02050405143	0.04059392366
+simple_t1_ipc	test	contrast	B3+R - B3	rare	label_auc	0.04372473196	0.02177675015	0.07707104295
+simple_t1_ipc	test	contrast	B3+R - B3	middle	label_auc	0.03149921217	0.02003187631	0.0438612655
+simple_t1_ipc	test	contrast	B3+R - B3	common	label_auc	0.01403337867	0.007337830508	0.02066528763
+simple_t1_ipc	test	contrast	B3+R - B3	all	logloss	-0.2859969403	-0.3622069523	-0.2161262879
+simple_t1_ipc	test	contrast	B3+R - B3	rare	logloss	-0.01701138841	-0.02936420615	-0.006087689761
+simple_t1_ipc	test	contrast	B3+R - B3	middle	logloss	-0.1031727089	-0.133482745	-0.07458426879
+simple_t1_ipc	test	contrast	B3+R - B3	common	logloss	-0.165812843	-0.222171369	-0.1125906369
+simple_t1_ipc	test	contrast	B3+R - B3	all	logloss_base	-0.007226247018	-0.01184118599	-0.002748095063
+simple_t1_ipc	test	contrast	B3+R - B3	rare	logloss_base	-0.001100235132	-0.002351441293	0.0002375360518
+simple_t1_ipc	test	contrast	B3+R - B3	middle	logloss_base	-0.00219098636	-0.004298613416	0.0001102039112
+simple_t1_ipc	test	contrast	B3+R - B3	common	logloss_base	-0.003935025526	-0.00744456498	-0.0006343140691
+simple_t1_ipc	test	contrast	B3+R - B3	all	logloss_within	-0.2787706933	-0.3544390811	-0.2083869819
+simple_t1_ipc	test	contrast	B3+R - B3	rare	logloss_within	-0.01591115328	-0.02789388383	-0.005136855156
+simple_t1_ipc	test	contrast	B3+R - B3	middle	logloss_within	-0.1009817225	-0.1306894019	-0.07296830317
+simple_t1_ipc	test	contrast	B3+R - B3	common	logloss_within	-0.1618778175	-0.2177209519	-0.108498526
+simple_t1_ipc	test	contrast	B3+C - B3	all	label_auc	0.01017288496	0.004939774889	0.02052395545
+simple_t1_ipc	test	contrast	B3+C - B3	rare	label_auc	-0.0002713020407	-0.01251420629	0.03079855891
+simple_t1_ipc	test	contrast	B3+C - B3	middle	label_auc	0.01664646566	0.009799134395	0.02271370624
+simple_t1_ipc	test	contrast	B3+C - B3	common	label_auc	0.01318870168	0.007562680082	0.01845708005
+simple_t1_ipc	test	contrast	B3+C - B3	all	logloss	-0.1076834159	-0.1511276453	-0.0634652344
+simple_t1_ipc	test	contrast	B3+C - B3	rare	logloss	-0.005878926868	-0.0117129183	0.0001447201384
+simple_t1_ipc	test	contrast	B3+C - B3	middle	logloss	-0.01812792463	-0.03447761308	-0.001851393544
+simple_t1_ipc	test	contrast	B3+C - B3	common	logloss	-0.0836765644	-0.1174421012	-0.04878546685
+simple_t1_ipc	test	contrast	B3+C - B3	all	logloss_base	-0.004684799849	-0.007468102998	-0.001566112685
+simple_t1_ipc	test	contrast	B3+C - B3	rare	logloss_base	-0.0006757649931	-0.001534744452	0.0001508561058
+simple_t1_ipc	test	contrast	B3+C - B3	middle	logloss_base	0.0002151670779	-0.001037784516	0.001475906847
+simple_t1_ipc	test	contrast	B3+C - B3	common	logloss_base	-0.004224201934	-0.006577002528	-0.001668932747
+simple_t1_ipc	test	contrast	B3+C - B3	all	logloss_within	-0.102998616	-0.1468148046	-0.05872515313
+simple_t1_ipc	test	contrast	B3+C - B3	rare	logloss_within	-0.005203161875	-0.0110393661	0.0007846652566
+simple_t1_ipc	test	contrast	B3+C - B3	middle	logloss_within	-0.0183430917	-0.03456055153	-0.001918098016
+simple_t1_ipc	test	contrast	B3+C - B3	common	logloss_within	-0.07945236246	-0.1134016067	-0.04423887181
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	all	label_auc	0.04287270499	0.03317464811	0.05468372742
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	rare	label_auc	0.05681837272	0.03459991198	0.08990542584
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	middle	label_auc	0.04255029193	0.03007368095	0.0552557221
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	common	label_auc	0.03097190615	0.02302681907	0.0387041364
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	all	logloss	-0.3812118461	-0.4638350497	-0.3031093529
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	rare	logloss	-0.02129068838	-0.03518234616	-0.008271437457
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	middle	logloss	-0.1255664107	-0.1576457509	-0.09463288751
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	common	logloss	-0.2343547471	-0.299560421	-0.1720354468
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	all	logloss_base	-0.01178659069	-0.01825593855	-0.005601199272
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	rare	logloss_base	-0.001881202526	-0.003592287092	-0.0002194961789
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	middle	logloss_base	-0.0006626523792	-0.003709775892	0.002409591138
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	common	logloss_base	-0.009242735786	-0.01405702873	-0.004274311796
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	all	logloss_within	-0.3694252554	-0.4540137667	-0.2916110968
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	rare	logloss_within	-0.01940948585	-0.03338326657	-0.006647038745
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	middle	logloss_within	-0.1249037583	-0.1558683575	-0.09499084994
+simple_t1_ipc	test	contrast	B3+H+R+C - B3	common	logloss_within	-0.2251120113	-0.2905275854	-0.1627370712
+simple_t2	cv	level	B3	all	logloss	46.43476485	45.7899897	47.11921339
+simple_t2	cv	level	B3	all	logloss_base	47.10005226	46.45245233	47.80257653
+simple_t2	cv	level	B3	all	logloss_within	-0.6652874102	-0.7469141514	-0.594197646
+simple_t2	cv	level	B3	rare	logloss	3.06571265	2.950560821	3.184243029
+simple_t2	cv	level	B3	rare	logloss_base	3.099608021	2.980999414	3.221270071
+simple_t2	cv	level	B3	rare	logloss_within	-0.0338953708	-0.04349048628	-0.02488426637
+simple_t2	cv	level	B3	middle	logloss	6.994132725	6.796876597	7.191384147
+simple_t2	cv	level	B3	middle	logloss_base	7.082472929	6.8835799	7.282626723
+simple_t2	cv	level	B3	middle	logloss_within	-0.08834020408	-0.1052379752	-0.07132667529
+simple_t2	cv	level	B3	common	logloss	36.37491947	35.85862527	36.91565579
+simple_t2	cv	level	B3	common	logloss_base	36.91797131	36.40377997	37.47487959
+simple_t2	cv	level	B3	common	logloss_within	-0.5430518353	-0.6165012652	-0.4769170807
+simple_t2	cv	level	B3+H	all	logloss	45.44122106	44.82699331	46.10867983
+simple_t2	cv	level	B3+H	all	logloss_base	47.13222248	46.48480887	47.83749352
+simple_t2	cv	level	B3+H	all	logloss_within	-1.69100142	-1.791843557	-1.595860381
+simple_t2	cv	level	B3+H	rare	logloss	3.040507015	2.921974526	3.162793025
+simple_t2	cv	level	B3+H	rare	logloss_base	3.108260248	2.986404612	3.23254966
+simple_t2	cv	level	B3+H	rare	logloss_within	-0.06775323253	-0.07957858992	-0.05677745492
+simple_t2	cv	level	B3+H	middle	logloss	6.891634324	6.690898787	7.091073913
+simple_t2	cv	level	B3+H	middle	logloss_base	7.09472037	6.893151855	7.29725345
+simple_t2	cv	level	B3+H	middle	logloss_within	-0.2030860459	-0.2266633132	-0.1795755768
+simple_t2	cv	level	B3+H	common	logloss	35.50907972	35.01215566	36.0335967
+simple_t2	cv	level	B3+H	common	logloss_base	36.92924186	36.41794774	37.48852447
+simple_t2	cv	level	B3+H	common	logloss_within	-1.420162142	-1.509112897	-1.33771755
+simple_t2	cv	level	B3+R	all	logloss	45.58949598	44.97702861	46.26905264
+simple_t2	cv	level	B3+R	all	logloss_base	47.16755759	46.51781484	47.87382349
+simple_t2	cv	level	B3+R	all	logloss_within	-1.578061615	-1.690470665	-1.472512439
+simple_t2	cv	level	B3+R	rare	logloss	3.059823413	2.941589094	3.183421715
+simple_t2	cv	level	B3+R	rare	logloss_base	3.114119737	2.99245328	3.239676676
+simple_t2	cv	level	B3+R	rare	logloss_within	-0.05429632416	-0.06544650488	-0.04347322609
+simple_t2	cv	level	B3+R	middle	logloss	6.910103406	6.710347501	7.11067534
+simple_t2	cv	level	B3+R	middle	logloss_base	7.109434457	6.905894302	7.314612352
+simple_t2	cv	level	B3+R	middle	logloss_within	-0.1993310508	-0.2218077592	-0.1749076407
+simple_t2	cv	level	B3+R	common	logloss	35.61956916	35.11288313	36.14409593
+simple_t2	cv	level	B3+R	common	logloss_base	36.9440034	36.42854315	37.49821871
+simple_t2	cv	level	B3+R	common	logloss_within	-1.32443424	-1.422364498	-1.235141912
+simple_t2	cv	level	B3+C	all	logloss	46.2545388	45.61858209	46.93918912
+simple_t2	cv	level	B3+C	all	logloss_base	47.1259993	46.47981443	47.82963826
+simple_t2	cv	level	B3+C	all	logloss_within	-0.8714605081	-0.9553164098	-0.7984485383
+simple_t2	cv	level	B3+C	rare	logloss	3.072075924	2.955189936	3.193702396
+simple_t2	cv	level	B3+C	rare	logloss_base	3.104134131	2.984019767	3.227156709
+simple_t2	cv	level	B3+C	rare	logloss_within	-0.03205820646	-0.04039064742	-0.02479974336
+simple_t2	cv	level	B3+C	middle	logloss	7.015695403	6.813888773	7.217178856
+simple_t2	cv	level	B3+C	middle	logloss_base	7.090977787	6.889568363	7.292381405
+simple_t2	cv	level	B3+C	middle	logloss_within	-0.07528238391	-0.08841571704	-0.06283576404
+simple_t2	cv	level	B3+C	common	logloss	36.16676747	35.65580714	36.69800154
+simple_t2	cv	level	B3+C	common	logloss_base	36.93088739	36.41762214	37.48998735
+simple_t2	cv	level	B3+C	common	logloss_within	-0.7641199178	-0.8411759883	-0.696259981
+simple_t2	cv	level	B3+H+R+C	all	logloss	45.22092659	44.61219546	45.87858251
+simple_t2	cv	level	B3+H+R+C	all	logloss_base	47.14355658	46.49147515	47.84843805
+simple_t2	cv	level	B3+H+R+C	all	logloss_within	-1.92262999	-2.036127819	-1.811549633
+simple_t2	cv	level	B3+H+R+C	rare	logloss	3.033665091	2.916196669	3.155083458
+simple_t2	cv	level	B3+H+R+C	rare	logloss_base	3.111223548	2.989061027	3.236303293
+simple_t2	cv	level	B3+H+R+C	rare	logloss_within	-0.07755845669	-0.09052172528	-0.06509552839
+simple_t2	cv	level	B3+H+R+C	middle	logloss	6.852335564	6.65223664	7.050176421
+simple_t2	cv	level	B3+H+R+C	middle	logloss_base	7.098279555	6.896643538	7.302745474
+simple_t2	cv	level	B3+H+R+C	middle	logloss_within	-0.245943991	-0.2711256647	-0.2185793024
+simple_t2	cv	level	B3+H+R+C	common	logloss	35.33492594	34.832978	35.85067548
+simple_t2	cv	level	B3+H+R+C	common	logloss_base	36.93405348	36.42242242	37.49071602
+simple_t2	cv	level	B3+H+R+C	common	logloss_within	-1.599127542	-1.699680872	-1.503300692
+simple_t2	cv	level	B3	all	label_auc	0.5860128492	0.5813939847	0.5916211611
+simple_t2	cv	level	B3	rare	label_auc	0.583693972	0.5751217603	0.5927596945
+simple_t2	cv	level	B3	middle	label_auc	0.5832943141	0.5764497078	0.591088024
+simple_t2	cv	level	B3	common	label_auc	0.5903344125	0.5856318997	0.5948788988
+simple_t2	cv	level	B3+H	all	label_auc	0.6373163917	0.6343510954	0.6427889082
+simple_t2	cv	level	B3+H	rare	label_auc	0.6225451946	0.617694752	0.6327654681
+simple_t2	cv	level	B3+H	middle	label_auc	0.6393002988	0.6333549813	0.6454199043
+simple_t2	cv	level	B3+H	common	label_auc	0.6470044614	0.6426134303	0.6507888089
+simple_t2	cv	level	B3+R	all	label_auc	0.6301930774	0.6271846362	0.6359089488
+simple_t2	cv	level	B3+R	rare	label_auc	0.6069953114	0.5996580449	0.6161666573
+simple_t2	cv	level	B3+R	middle	label_auc	0.6339783238	0.6281550664	0.6411064137
+simple_t2	cv	level	B3+R	common	label_auc	0.6445573346	0.6399117151	0.6484651806
+simple_t2	cv	level	B3+C	all	label_auc	0.585092689	0.5815531496	0.5906753084
+simple_t2	cv	level	B3+C	rare	label_auc	0.5728454195	0.5654516796	0.5821061114
+simple_t2	cv	level	B3+C	middle	label_auc	0.5825686471	0.576274998	0.5892987508
+simple_t2	cv	level	B3+C	common	label_auc	0.5967619451	0.592485326	0.6009815292
+simple_t2	cv	level	B3+H+R+C	all	label_auc	0.6483931398	0.6453225873	0.6539773143
+simple_t2	cv	level	B3+H+R+C	rare	label_auc	0.6299918192	0.6246438307	0.6404579705
+simple_t2	cv	level	B3+H+R+C	middle	label_auc	0.6520604	0.6456383415	0.6580779679
+simple_t2	cv	level	B3+H+R+C	common	label_auc	0.6592787952	0.6548261561	0.663144286
+simple_t2	cv	contrast	B3+H - B3	all	label_auc	0.0513035425	0.04768715091	0.0563895127
+simple_t2	cv	contrast	B3+H - B3	rare	label_auc	0.03885122265	0.03238895987	0.04971379625
+simple_t2	cv	contrast	B3+H - B3	middle	label_auc	0.05600598465	0.04834451059	0.06232143766
+simple_t2	cv	contrast	B3+H - B3	common	label_auc	0.05667004891	0.05268903736	0.06001548309
+simple_t2	cv	contrast	B3+H - B3	all	logloss	-0.9935437864	-1.067897502	-0.9187428715
+simple_t2	cv	contrast	B3+H - B3	rare	logloss	-0.02520563459	-0.03399942028	-0.0161173048
+simple_t2	cv	contrast	B3+H - B3	middle	logloss	-0.1024984004	-0.1192634819	-0.08672255973
+simple_t2	cv	contrast	B3+H - B3	common	logloss	-0.8658397515	-0.9345252893	-0.8012915896
+simple_t2	cv	contrast	B3+H - B3	all	logloss_base	0.03217022376	0.02433530675	0.04019796951
+simple_t2	cv	contrast	B3+H - B3	rare	logloss_base	0.008652227141	0.005661716022	0.01173649139
+simple_t2	cv	contrast	B3+H - B3	middle	logloss_base	0.01224744148	0.009342959793	0.01543955253
+simple_t2	cv	contrast	B3+H - B3	common	logloss_base	0.01127055514	0.005742066702	0.01664807631
+simple_t2	cv	contrast	B3+H - B3	all	logloss_within	-1.02571401	-1.098222343	-0.9524549469
+simple_t2	cv	contrast	B3+H - B3	rare	logloss_within	-0.03385786173	-0.04267591138	-0.0253244137
+simple_t2	cv	contrast	B3+H - B3	middle	logloss_within	-0.1147458419	-0.1316803805	-0.09890668325
+simple_t2	cv	contrast	B3+H - B3	common	logloss_within	-0.8771103066	-0.9458082786	-0.8146499822
+simple_t2	cv	contrast	B3+R - B3	all	label_auc	0.04418022818	0.04050821751	0.04954260277
+simple_t2	cv	contrast	B3+R - B3	rare	label_auc	0.0233013394	0.01472205155	0.03291998502
+simple_t2	cv	contrast	B3+R - B3	middle	label_auc	0.05068400967	0.0438215602	0.05753954052
+simple_t2	cv	contrast	B3+R - B3	common	label_auc	0.05422292207	0.04956170811	0.0581591074
+simple_t2	cv	contrast	B3+R - B3	all	logloss	-0.8452688689	-0.9219910356	-0.7654487221
+simple_t2	cv	contrast	B3+R - B3	rare	logloss	-0.005889236982	-0.01541538335	0.004423875052
+simple_t2	cv	contrast	B3+R - B3	middle	logloss	-0.08402931811	-0.101127393	-0.06729781747
+simple_t2	cv	contrast	B3+R - B3	common	logloss	-0.7553503138	-0.8248170957	-0.6874404614
+simple_t2	cv	contrast	B3+R - B3	all	logloss_base	0.06750533597	0.05401484897	0.0808483025
+simple_t2	cv	contrast	B3+R - B3	rare	logloss_base	0.01451171637	0.009767085852	0.01973734739
+simple_t2	cv	contrast	B3+R - B3	middle	logloss_base	0.02696152864	0.02033279954	0.03382888466
+simple_t2	cv	contrast	B3+R - B3	common	logloss_base	0.02603209096	0.01683650091	0.03462145718
+simple_t2	cv	contrast	B3+R - B3	all	logloss_within	-0.9127742048	-0.9881540789	-0.8347571264
+simple_t2	cv	contrast	B3+R - B3	rare	logloss_within	-0.02040095335	-0.02852178881	-0.01180345298
+simple_t2	cv	contrast	B3+R - B3	middle	logloss_within	-0.1109908468	-0.1277142524	-0.0946281515
+simple_t2	cv	contrast	B3+R - B3	common	logloss_within	-0.7813824047	-0.8492235463	-0.715078564
+simple_t2	cv	contrast	B3+C - B3	all	label_auc	-0.0009201601551	-0.003673138539	0.002775277921
+simple_t2	cv	contrast	B3+C - B3	rare	label_auc	-0.01084855249	-0.0178677837	-0.00216876355
+simple_t2	cv	contrast	B3+C - B3	middle	label_auc	-0.0007256670364	-0.006602036866	0.004270981135
+simple_t2	cv	contrast	B3+C - B3	common	label_auc	0.006427532658	0.003881061716	0.009097624808
+simple_t2	cv	contrast	B3+C - B3	all	logloss	-0.1802260513	-0.220601511	-0.1401986906
+simple_t2	cv	contrast	B3+C - B3	rare	logloss	0.00636327429	-0.0004879268413	0.0128996337
+simple_t2	cv	contrast	B3+C - B3	middle	logloss	0.0215626783	0.01047424329	0.03202207186
+simple_t2	cv	contrast	B3+C - B3	common	logloss	-0.2081520039	-0.2436249191	-0.1722922021
+simple_t2	cv	contrast	B3+C - B3	all	logloss_base	0.02594704662	0.01914998685	0.03245024025
+simple_t2	cv	contrast	B3+C - B3	rare	logloss_base	0.004526109944	0.002871040872	0.006185146038
+simple_t2	cv	contrast	B3+C - B3	middle	logloss_base	0.008504858129	0.006237661404	0.01080032982
+simple_t2	cv	contrast	B3+C - B3	common	logloss_base	0.01291607855	0.007371616982	0.01814728876
+simple_t2	cv	contrast	B3+C - B3	all	logloss_within	-0.2061730979	-0.2440772874	-0.1668848138
+simple_t2	cv	contrast	B3+C - B3	rare	logloss_within	0.001837164346	-0.00469698138	0.008244464657
+simple_t2	cv	contrast	B3+C - B3	middle	logloss_within	0.01305782017	0.002511597788	0.02306277855
+simple_t2	cv	contrast	B3+C - B3	common	logloss_within	-0.2210680825	-0.2553393801	-0.1865865352
+simple_t2	cv	contrast	B3+H+R+C - B3	all	label_auc	0.06238029055	0.05876999466	0.06773389555
+simple_t2	cv	contrast	B3+H+R+C - B3	rare	label_auc	0.04629784725	0.03931754189	0.05702685262
+simple_t2	cv	contrast	B3+H+R+C - B3	middle	label_auc	0.06876608588	0.06102959738	0.07491926277
+simple_t2	cv	contrast	B3+H+R+C - B3	common	label_auc	0.06894438268	0.06465670677	0.07255557384
+simple_t2	cv	contrast	B3+H+R+C - B3	all	logloss	-1.213838252	-1.300024712	-1.129677356
+simple_t2	cv	contrast	B3+H+R+C - B3	rare	logloss	-0.0320475588	-0.04260027589	-0.0214139947
+simple_t2	cv	contrast	B3+H+R+C - B3	middle	logloss	-0.1417971607	-0.1589933406	-0.1240548692
+simple_t2	cv	contrast	B3+H+R+C - B3	common	logloss	-1.039993533	-1.115263005	-0.9652450803
+simple_t2	cv	contrast	B3+H+R+C - B3	all	logloss_base	0.04350432714	0.03220084663	0.05456228164
+simple_t2	cv	contrast	B3+H+R+C - B3	rare	logloss_base	0.01161552708	0.00709630717	0.01630651541
+simple_t2	cv	contrast	B3+H+R+C - B3	middle	logloss_base	0.01580662616	0.009918173578	0.02190298041
+simple_t2	cv	contrast	B3+H+R+C - B3	common	logloss_base	0.0160821739	0.008736550102	0.02345883711
+simple_t2	cv	contrast	B3+H+R+C - B3	all	logloss_within	-1.257342579	-1.341770969	-1.175738092
+simple_t2	cv	contrast	B3+H+R+C - B3	rare	logloss_within	-0.04366308588	-0.05370106598	-0.03419480684
+simple_t2	cv	contrast	B3+H+R+C - B3	middle	logloss_within	-0.1576037869	-0.1755148907	-0.1393920853
+simple_t2	cv	contrast	B3+H+R+C - B3	common	logloss_within	-1.056075707	-1.130338898	-0.9822552934
+simple_t2	test	level	B3	all	logloss	46.59782194	45.2891179	47.92571954
+simple_t2	test	level	B3	all	logloss_base	47.60843218	46.26150424	48.97554318
+simple_t2	test	level	B3	all	logloss_within	-1.010610237	-1.187829988	-0.8357788534
+simple_t2	test	level	B3	rare	logloss	2.748466178	2.51613952	2.986741133
+simple_t2	test	level	B3	rare	logloss_base	2.77270057	2.53486472	3.010472642
+simple_t2	test	level	B3	rare	logloss_within	-0.02423439147	-0.04283571481	-0.007326939623
+simple_t2	test	level	B3	middle	logloss	6.376582019	6.013642517	6.746288203
+simple_t2	test	level	B3	middle	logloss_base	6.466760473	6.090076414	6.850871178
+simple_t2	test	level	B3	middle	logloss_within	-0.09017845407	-0.1234102438	-0.05941753869
+simple_t2	test	level	B3	common	logloss	37.47277375	36.35488721	38.61456449
+simple_t2	test	level	B3	common	logloss_base	38.36897114	37.23941269	39.52296118
+simple_t2	test	level	B3	common	logloss_within	-0.8961973912	-1.062118261	-0.7355190859
+simple_t2	test	level	B3+H	all	logloss	45.77790787	44.47190772	47.11057998
+simple_t2	test	level	B3+H	all	logloss_base	47.63034274	46.28598085	49.00177112
+simple_t2	test	level	B3+H	all	logloss_within	-1.85243487	-2.073951493	-1.614599045
+simple_t2	test	level	B3+H	rare	logloss	2.717405281	2.478867173	2.962914734
+simple_t2	test	level	B3+H	rare	logloss_base	2.780989888	2.536448407	3.02593563
+simple_t2	test	level	B3+H	rare	logloss_within	-0.06358460755	-0.08920046935	-0.04202132476
+simple_t2	test	level	B3+H	middle	logloss	6.292797212	5.912908718	6.675451987
+simple_t2	test	level	B3+H	middle	logloss_base	6.476688951	6.093127289	6.867723896
+simple_t2	test	level	B3+H	middle	logloss_within	-0.1838917394	-0.2315268311	-0.1410073474
+simple_t2	test	level	B3+H	common	logloss	36.76770538	35.65748335	37.87888038
+simple_t2	test	level	B3+H	common	logloss_base	38.3726639	37.24817203	39.51130526
+simple_t2	test	level	B3+H	common	logloss_within	-1.604958523	-1.800189903	-1.389717913
+simple_t2	test	level	B3+R	all	logloss	45.85368915	44.53045781	47.18972434
+simple_t2	test	level	B3+R	all	logloss_base	47.68202827	46.34472543	49.07610639
+simple_t2	test	level	B3+R	all	logloss_within	-1.828339119	-2.07824449	-1.577412632
+simple_t2	test	level	B3+R	rare	logloss	2.729043068	2.488796194	2.974405213
+simple_t2	test	level	B3+R	rare	logloss_base	2.779363887	2.534922083	3.024967641
+simple_t2	test	level	B3+R	rare	logloss_within	-0.05032081937	-0.07491011793	-0.02761167564
+simple_t2	test	level	B3+R	middle	logloss	6.307060092	5.9274018	6.692048924
+simple_t2	test	level	B3+R	middle	logloss_base	6.491985333	6.107519065	6.881275982
+simple_t2	test	level	B3+R	middle	logloss_within	-0.1849252414	-0.2307990207	-0.1425775304
+simple_t2	test	level	B3+R	common	logloss	36.81758599	35.71196954	37.94255275
+simple_t2	test	level	B3+R	common	logloss_base	38.41067905	37.28150513	39.54704487
+simple_t2	test	level	B3+R	common	logloss_within	-1.593093058	-1.810532483	-1.36930163
+simple_t2	test	level	B3+C	all	logloss	46.57290047	45.27832601	47.89889102
+simple_t2	test	level	B3+C	all	logloss_base	47.63397636	46.29026464	49.00936801
+simple_t2	test	level	B3+C	all	logloss_within	-1.061075891	-1.22424578	-0.9071709083
+simple_t2	test	level	B3+C	rare	logloss	2.754369561	2.515908447	2.998404586
+simple_t2	test	level	B3+C	rare	logloss_base	2.775193362	2.53408662	3.017118095
+simple_t2	test	level	B3+C	rare	logloss_within	-0.02082380103	-0.03680903154	-0.007954363421
+simple_t2	test	level	B3+C	middle	logloss	6.405674916	6.02790656	6.786989929
+simple_t2	test	level	B3+C	middle	logloss_base	6.474493451	6.092499766	6.864044321
+simple_t2	test	level	B3+C	middle	logloss_within	-0.06881853516	-0.09078122084	-0.04823407808
+simple_t2	test	level	B3+C	common	logloss	37.412856	36.31882336	38.53591713
+simple_t2	test	level	B3+C	common	logloss_base	38.38428955	37.25676788	39.53205398
+simple_t2	test	level	B3+C	common	logloss_within	-0.9714335552	-1.124866178	-0.8208801796
+simple_t2	test	level	B3+H+R+C	all	logloss	45.54569098	44.24076047	46.88144597
+simple_t2	test	level	B3+H+R+C	all	logloss_base	47.66605677	46.31635844	49.06256625
+simple_t2	test	level	B3+H+R+C	all	logloss_within	-2.120365787	-2.374883451	-1.85173298
+simple_t2	test	level	B3+H+R+C	rare	logloss	2.70248029	2.463717938	2.945445039
+simple_t2	test	level	B3+H+R+C	rare	logloss_base	2.780619594	2.535767351	3.027857152
+simple_t2	test	level	B3+H+R+C	rare	logloss_within	-0.07813930361	-0.1068063388	-0.05321250101
+simple_t2	test	level	B3+H+R+C	middle	logloss	6.263296521	5.885353264	6.646173883
+simple_t2	test	level	B3+H+R+C	middle	logloss_base	6.483251481	6.096398326	6.874731326
+simple_t2	test	level	B3+H+R+C	middle	logloss_within	-0.2199549595	-0.2684652023	-0.1738156316
+simple_t2	test	level	B3+H+R+C	common	logloss	36.57991417	35.47319229	37.69605537
+simple_t2	test	level	B3+H+R+C	common	logloss_base	38.40218569	37.27081686	39.5408749
+simple_t2	test	level	B3+H+R+C	common	logloss_within	-1.822271524	-2.049220182	-1.582517116
+simple_t2	test	level	B3	all	label_auc	0.5936281153	0.5842342001	0.6063738497
+simple_t2	test	level	B3	rare	label_auc	0.5758782962	0.5575253735	0.6013384338
+simple_t2	test	level	B3	middle	label_auc	0.5896494402	0.5727065421	0.6057535516
+simple_t2	test	level	B3	common	label_auc	0.6103038478	0.6016582604	0.6193759602
+simple_t2	test	level	B3+H	all	label_auc	0.6468885023	0.6390489519	0.6581457909
+simple_t2	test	level	B3+H	rare	label_auc	0.6222300501	0.6076877342	0.6459286935
+simple_t2	test	level	B3+H	middle	label_auc	0.6517044636	0.6361522378	0.6660517719
+simple_t2	test	level	B3+H	common	label_auc	0.6599297253	0.6499157977	0.6679328825
+simple_t2	test	level	B3+R	all	label_auc	0.6373127229	0.6296062798	0.6500783823
+simple_t2	test	level	B3+R	rare	label_auc	0.6023427815	0.5864825273	0.6278772833
+simple_t2	test	level	B3+R	middle	label_auc	0.6431553382	0.6280733665	0.6594529335
+simple_t2	test	level	B3+R	common	label_auc	0.6568639321	0.647035897	0.6654229395
+simple_t2	test	level	B3+C	all	label_auc	0.5883319523	0.5796370626	0.5981116545
+simple_t2	test	level	B3+C	rare	label_auc	0.5678792211	0.5480389094	0.588711733
+simple_t2	test	level	B3+C	middle	label_auc	0.5865728532	0.5706111034	0.5996251399
+simple_t2	test	level	B3+C	common	label_auc	0.6047644319	0.5974567313	0.6123164465
+simple_t2	test	level	B3+H+R+C	all	label_auc	0.660882561	0.6530172325	0.67265743
+simple_t2	test	level	B3+H+R+C	rare	label_auc	0.6352425938	0.6201299331	0.6581918143
+simple_t2	test	level	B3+H+R+C	middle	label_auc	0.6666512685	0.6522452859	0.6815989952
+simple_t2	test	level	B3+H+R+C	common	label_auc	0.6737764483	0.6636119318	0.6821513001
+simple_t2	test	contrast	B3+H - B3	all	label_auc	0.05326038692	0.04326550159	0.06318665879
+simple_t2	test	contrast	B3+H - B3	rare	label_auc	0.04635175382	0.02685657569	0.06888579477
+simple_t2	test	contrast	B3+H - B3	middle	label_auc	0.06205502341	0.04612175282	0.07732313154
+simple_t2	test	contrast	B3+H - B3	common	label_auc	0.04962587751	0.04038722615	0.05700185926
+simple_t2	test	contrast	B3+H - B3	all	logloss	-0.8199140743	-0.979393321	-0.6556573622
+simple_t2	test	contrast	B3+H - B3	rare	logloss	-0.03106089768	-0.04964842601	-0.01267914471
+simple_t2	test	contrast	B3+H - B3	middle	logloss	-0.08378480688	-0.1190400565	-0.04903110934
+simple_t2	test	contrast	B3+H - B3	common	logloss	-0.7050683697	-0.8454442828	-0.5666827269
+simple_t2	test	contrast	B3+H - B3	all	logloss_base	0.02191055868	0.00120868676	0.0414862521
+simple_t2	test	contrast	B3+H - B3	rare	logloss_base	0.008289318398	0.0008583173139	0.01562578765
+simple_t2	test	contrast	B3+H - B3	middle	logloss_base	0.009928478437	0.002191504554	0.01764422684
+simple_t2	test	contrast	B3+H - B3	common	logloss_base	0.003692761849	-0.01084259409	0.01752276667
+simple_t2	test	contrast	B3+H - B3	all	logloss_within	-0.841824633	-1.001445606	-0.6848094176
+simple_t2	test	contrast	B3+H - B3	rare	logloss_within	-0.03935021608	-0.05783971872	-0.02159794067
+simple_t2	test	contrast	B3+H - B3	middle	logloss_within	-0.09371328532	-0.1292035606	-0.05996022893
+simple_t2	test	contrast	B3+H - B3	common	logloss_within	-0.7087611316	-0.8506659782	-0.569074966
+simple_t2	test	contrast	B3+R - B3	all	label_auc	0.04368460758	0.03470781015	0.05398046386
+simple_t2	test	contrast	B3+R - B3	rare	label_auc	0.02646448521	0.007419108521	0.04642671016
+simple_t2	test	contrast	B3+R - B3	middle	label_auc	0.05350589804	0.03924510618	0.06965663338
+simple_t2	test	contrast	B3+R - B3	common	label_auc	0.04656008431	0.0369325769	0.05455569447
+simple_t2	test	contrast	B3+R - B3	all	logloss	-0.7441327972	-0.9228145657	-0.5681027374
+simple_t2	test	contrast	B3+R - B3	rare	logloss	-0.01942311071	-0.03721395813	-0.0006134162773
+simple_t2	test	contrast	B3+R - B3	middle	logloss	-0.06952192694	-0.1063492222	-0.03331588671
+simple_t2	test	contrast	B3+R - B3	common	logloss	-0.6551877596	-0.8119175419	-0.4977145222
+simple_t2	test	contrast	B3+R - B3	all	logloss_base	0.07359608483	0.04382820708	0.1048825467
+simple_t2	test	contrast	B3+R - B3	rare	logloss_base	0.006663317188	-0.002542496239	0.01652951949
+simple_t2	test	contrast	B3+R - B3	middle	logloss_base	0.02522486034	0.008021392522	0.04413216465
+simple_t2	test	contrast	B3+R - B3	common	logloss_base	0.0417079073	0.0224435896	0.0611172895
+simple_t2	test	contrast	B3+R - B3	all	logloss_within	-0.8177288821	-0.9951214652	-0.6450887676
+simple_t2	test	contrast	B3+R - B3	rare	logloss_within	-0.0260864279	-0.04296446235	-0.009302962645
+simple_t2	test	contrast	B3+R - B3	middle	logloss_within	-0.09474678729	-0.1279336093	-0.06300838412
+simple_t2	test	contrast	B3+R - B3	common	logloss_within	-0.6968956669	-0.8526301725	-0.5460941463
+simple_t2	test	contrast	B3+C - B3	all	label_auc	-0.005296163037	-0.01387093238	0.0010454839
+simple_t2	test	contrast	B3+C - B3	rare	label_auc	-0.007999075144	-0.02820399612	0.007360903379
+simple_t2	test	contrast	B3+C - B3	middle	label_auc	-0.003076586948	-0.01665076688	0.008329812371
+simple_t2	test	contrast	B3+C - B3	common	label_auc	-0.00553941598	-0.01151106786	0.0001438136243
+simple_t2	test	contrast	B3+C - B3	all	logloss	-0.02492147143	-0.1089527402	0.06000207139
+simple_t2	test	contrast	B3+C - B3	rare	logloss	0.005903382909	-0.006533146366	0.02006036022
+simple_t2	test	contrast	B3+C - B3	middle	logloss	0.02909289669	0.006659976323	0.05306519935
+simple_t2	test	contrast	B3+C - B3	common	logloss	-0.05991775102	-0.1392697425	0.01751856501
+simple_t2	test	contrast	B3+C - B3	all	logloss_base	0.02554418316	0.008702858504	0.04118106564
+simple_t2	test	contrast	B3+C - B3	rare	logloss_base	0.002492792462	-0.001536084244	0.006713748501
+simple_t2	test	contrast	B3+C - B3	middle	logloss_base	0.007732977778	0.001927054009	0.01351622496
+simple_t2	test	contrast	B3+C - B3	common	logloss_base	0.01531841292	0.002426871854	0.02696664737
+simple_t2	test	contrast	B3+C - B3	all	logloss_within	-0.05046565459	-0.1329667476	0.03227387882
+simple_t2	test	contrast	B3+C - B3	rare	logloss_within	0.003410590447	-0.008576092472	0.0163977157
+simple_t2	test	contrast	B3+C - B3	middle	logloss_within	0.02135991891	-0.0004326971987	0.04408343055
+simple_t2	test	contrast	B3+C - B3	common	logloss_within	-0.07523616394	-0.1510392445	0.000428634971
+simple_t2	test	contrast	B3+H+R+C - B3	all	label_auc	0.06725444565	0.05715892581	0.07708677036
+simple_t2	test	contrast	B3+H+R+C - B3	rare	label_auc	0.05936429753	0.04002231283	0.07828312078
+simple_t2	test	contrast	B3+H+R+C - B3	middle	label_auc	0.07700182833	0.06206939995	0.09240475215
+simple_t2	test	contrast	B3+H+R+C - B3	common	label_auc	0.06347260044	0.05380725184	0.07084645504
+simple_t2	test	contrast	B3+H+R+C - B3	all	logloss	-1.052130963	-1.239040361	-0.8645422292
+simple_t2	test	contrast	B3+H+R+C - B3	rare	logloss	-0.04598588788	-0.06789079886	-0.0250566016
+simple_t2	test	contrast	B3+H+R+C - B3	middle	logloss	-0.1132854974	-0.1497782008	-0.075050163
+simple_t2	test	contrast	B3+H+R+C - B3	common	logloss	-0.8928595776	-1.058129926	-0.7319688038
+simple_t2	test	contrast	B3+H+R+C - B3	all	logloss_base	0.05762458776	0.03001491823	0.08656598025
+simple_t2	test	contrast	B3+H+R+C - B3	rare	logloss_base	0.007919024258	-0.001667890829	0.01802374096
+simple_t2	test	contrast	B3+H+R+C - B3	middle	logloss_base	0.01649100806	0.0008123815842	0.03499292001
+simple_t2	test	contrast	B3+H+R+C - B3	common	logloss_base	0.03321455544	0.01720589825	0.04842475669
+simple_t2	test	contrast	B3+H+R+C - B3	all	logloss_within	-1.109755551	-1.292596779	-0.9331774118
+simple_t2	test	contrast	B3+H+R+C - B3	rare	logloss_within	-0.05390491214	-0.07485193147	-0.0344612481
+simple_t2	test	contrast	B3+H+R+C - B3	middle	logloss_within	-0.1297765054	-0.1649672166	-0.09441488716
+simple_t2	test	contrast	B3+H+R+C - B3	common	logloss_within	-0.9260741331	-1.087416629	-0.7657240413
