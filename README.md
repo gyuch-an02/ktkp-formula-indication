@@ -59,13 +59,15 @@ Key structural findings from the 32-subset Shapley decomposition and diagnostics
 │   └── coverage_summary.json      # Summary metadata for corpus counts
 └── manuscript/
     ├── report_1204.tex            # Final report LaTeX source (zero hand-typed numbers)
-    ├── report_1204.pdf            # Compiled 16-page final report
+    ├── report_1204.pdf            # Compiled 17-page final report
     ├── make_numbers_1204.py       # Auto-generates all 8,579 LaTeX macros from result TSVs
     ├── numbers_1204.tex           # Generated numerical macros
     ├── references.bib             # Bibliography
     └── figures/
-        ├── fig_main_1204.py       # Generates Figure 2 (main results ladder & Q2 contrasts)
-        └── fig_main_1204.{pdf,png}
+        ├── fig1_overview_1204.py  # Generates Figure 1 (pipeline & feature representation schematic)
+        ├── fig2_reframing_1204.py # Generates Figure 2 (4-panel scale, rank, convergence & calibration)
+        ├── fig_main_1204.py       # Generates Figure 3 (main results ladder & Q2 contrasts)
+        └── *.{pdf,png}
 ```
 
 ---
@@ -78,7 +80,9 @@ All tables, numbers, and figures in the report can be regenerated directly from 
 # 1. Regenerate all 8,579 numerical macros from experiments/ktkp_rules/results/
 python3 manuscript/make_numbers_1204.py
 
-# 2. Regenerate the main results figure (requires matplotlib)
+# 2. Regenerate main figures (requires matplotlib + numpy)
+python3 manuscript/figures/fig1_overview_1204.py
+python3 manuscript/figures/fig2_reframing_1204.py
 python3 manuscript/figures/fig_main_1204.py
 
 # 3. Compile the final report PDF (requires XeLaTeX + BibTeX)
