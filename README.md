@@ -61,7 +61,7 @@ Key structural findings from the 32-subset Shapley decomposition and diagnostics
 │   └── coverage_summary.json      # Summary metadata for corpus counts
 └── manuscript/
     ├── report_1204.tex            # Final report LaTeX source (zero hand-typed numbers)
-    ├── report_1204.pdf            # Compiled 17-page final report
+    ├── report_1204.pdf            # Compiled 18-page final report
     ├── make_numbers_1204.py       # Auto-generates all 8,579 LaTeX macros from result TSVs
     ├── numbers_1204.tex           # Generated numerical macros
     ├── references.bib             # Bibliography
@@ -71,6 +71,7 @@ Key structural findings from the 32-subset Shapley decomposition and diagnostics
         ├── fig2_claim1_1204.py    # Generates Figure 2 (Claim 1: bars + 99x permutation rainclouds)
         ├── fig3_claim2_1204.py    # Generates Figure 3 (Claim 2: 32-subset CI ribbons & Shapley slopegraph)
         ├── fig4_claim3_1204.py    # Generates Figure 4 (Claim 3: TreeSHAP, Base/Within log-loss, hard lineages)
+        ├── fig5_dose_cases_1204.py # Generates Figure 5 (Task 2 dose shares, design sensitivities, outside-union cases)
         ├── data/perm99_replicates.tsv  # Archived 99-replicate permutation null draws
         └── *.{pdf,png}
 ```
@@ -90,6 +91,7 @@ python3 manuscript/figures/fig1_overview_1204.py
 python3 manuscript/figures/fig2_claim1_1204.py
 python3 manuscript/figures/fig3_claim2_1204.py
 python3 manuscript/figures/fig4_claim3_1204.py
+python3 manuscript/figures/fig5_dose_cases_1204.py
 
 # 3. Compile the final report PDF (requires XeLaTeX + BibTeX)
 cd manuscript
