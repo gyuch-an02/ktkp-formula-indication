@@ -19,6 +19,8 @@ To prevent variant leakage, eliminate popularity inflation, and align optimizati
 - **Label-AUC** (macro candidate-level ROC AUC; popularity baseline $\text{B1} = 0.5000$ identically) as the primary metric and B1-referenced **Deviance $R^2$** as secondary;
 - **Dual disease granularity** (atomic KTKP disease codes vs. WIPO IPC A61P therapeutic subclasses), **exhaustive $2^5 = 32$-subset Shapley order decomposition**, **99-replicate herb-vector permutation controls**, **base-versus-within log-loss decomposition**, **TreeSHAP attributions**, and **descriptive error/case studies**.
 
+![Study background and leakage-blocked multi-label decomposition pipeline](manuscript/figures/fig1_overview_1204.png)
+
 ![Primary Label-AUC ladder and paired Q2 contrasts across all three prediction settings](manuscript/figures/fig_main_1204.png)
 
 ---
@@ -59,12 +61,12 @@ Key structural findings from the 32-subset Shapley decomposition and diagnostics
 │   └── coverage_summary.json      # Summary metadata for corpus counts
 └── manuscript/
     ├── report_1204.tex            # Final report LaTeX source (zero hand-typed numbers)
-    ├── report_1204.pdf            # Compiled 17-page final report
+    ├── report_1204.pdf            # Compiled 16-page final report
     ├── make_numbers_1204.py       # Auto-generates all 8,579 LaTeX macros from result TSVs
     ├── numbers_1204.tex           # Generated numerical macros
     ├── references.bib             # Bibliography
     └── figures/
-        ├── fig1_overview_1204.py  # Generates Figure 1 (pipeline & feature representation schematic)
+        ├── fig1_overview_1204.png # Figure 1 (BioRender-style background & pipeline overview)
         ├── fig2_reframing_1204.py # Generates Figure 2 (4-panel scale, rank, convergence & calibration)
         ├── fig_main_1204.py       # Generates Figure 3 (main results ladder & Q2 contrasts)
         └── *.{pdf,png}
@@ -81,7 +83,6 @@ All tables, numbers, and figures in the report can be regenerated directly from 
 python3 manuscript/make_numbers_1204.py
 
 # 2. Regenerate main figures (requires matplotlib + numpy)
-python3 manuscript/figures/fig1_overview_1204.py
 python3 manuscript/figures/fig2_reframing_1204.py
 python3 manuscript/figures/fig_main_1204.py
 
