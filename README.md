@@ -2,10 +2,10 @@
 
 **A Multi-Label Decomposition of Listed Indications, Composition, Herbal Properties, Co-Occurrence, and Compounds in the Korean Traditional Knowledge Portal (KTKP)**
 
-Minseo Kang & Gyuchan An (December 4, 2026)
+Minseo Kang & Gyuchan An (December 7, 2026)
 
-📄 **Final Report (PDF):** [`manuscript/report_1204.pdf`](manuscript/report_1204.pdf)  
-📝 **LaTeX Source:** [`manuscript/report_1204.tex`](manuscript/report_1204.tex)
+📄 **Final Report (PDF):** [`manuscript/report_1207.pdf`](manuscript/report_1207.pdf)  
+📝 **LaTeX Source:** [`manuscript/report_1207.tex`](manuscript/report_1207.tex)
 
 ---
 
@@ -60,10 +60,10 @@ Key structural findings from the 32-subset Shapley decomposition and diagnostics
 ├── data/ktkp_api/tables/
 │   └── coverage_summary.json      # Summary metadata for corpus counts
 └── manuscript/
-    ├── report_1204.tex            # Final report LaTeX source (zero hand-typed numbers)
-    ├── report_1204.pdf            # Compiled 18-page final report
+    ├── report_1207.tex            # Final report LaTeX source (zero hand-typed numbers)
+    ├── report_1207.pdf            # Compiled 18-page final report
     ├── make_numbers_1204.py       # Auto-generates all 8,579 LaTeX macros from result TSVs
-    ├── numbers_1204.tex           # Generated numerical macros
+    ├── numbers_1207.tex           # Generated numerical macros
     ├── references.bib             # Bibliography
     └── figures/
         ├── fig1_overview_1204.py  # Generates Figure 1 (true-vector pipeline + spot illustrations)
@@ -95,7 +95,7 @@ python3 manuscript/figures/fig5_dose_cases_1204.py
 
 # 3. Compile the final report PDF (requires XeLaTeX + BibTeX)
 cd manuscript
-xelatex report_1204.tex && bibtex report_1204 && xelatex report_1204.tex && xelatex report_1204.tex
+xelatex report_1207.tex && bibtex report_1204 && xelatex report_1207.tex && xelatex report_1207.tex
 ```
 
 To re-run the full training, permutation, and diagnostic pipeline from raw KTKP OpenAPI snapshots, place the downloaded KTKP tables under `data/ktkp_api/tables/` and run `bash experiments/ktkp_rules/run_all.sh`. Large intermediate prediction arrays and trained LightGBM boosters are excluded from this repository to keep the checkout lightweight.
