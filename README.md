@@ -21,7 +21,7 @@ To prevent variant leakage, eliminate popularity inflation, and align optimizati
 
 ![Study background and leakage-blocked multi-label decomposition pipeline](manuscript/figures/fig1_overview_1204.png)
 
-![Primary Label-AUC ladder and paired Q2 contrasts across all three prediction settings](manuscript/figures/fig_main_1204.png)
+![Claim 1: Label-AUC grouped bars and 99-replicate herb-vector permutation null distributions](manuscript/figures/fig2_claim1_1204.png)
 
 ---
 
@@ -61,15 +61,17 @@ Key structural findings from the 32-subset Shapley decomposition and diagnostics
 │   └── coverage_summary.json      # Summary metadata for corpus counts
 └── manuscript/
     ├── report_1204.tex            # Final report LaTeX source (zero hand-typed numbers)
-    ├── report_1204.pdf            # Compiled 16-page final report
+    ├── report_1204.pdf            # Compiled 17-page final report
     ├── make_numbers_1204.py       # Auto-generates all 8,579 LaTeX macros from result TSVs
     ├── numbers_1204.tex           # Generated numerical macros
     ├── references.bib             # Bibliography
     └── figures/
         ├── fig1_overview_1204.py  # Generates Figure 1 (true-vector pipeline + spot illustrations)
         ├── assets/                # Isolated botanical & anatomical spot illustrations
-        ├── fig2_reframing_1204.py # Generates Figure 2 (4-panel scale, rank, convergence & calibration)
-        ├── fig_main_1204.py       # Generates Figure 3 (main results ladder & Q2 contrasts)
+        ├── fig2_claim1_1204.py    # Generates Figure 2 (Claim 1: bars + 99x permutation rainclouds)
+        ├── fig3_claim2_1204.py    # Generates Figure 3 (Claim 2: 32-subset CI ribbons & Shapley slopegraph)
+        ├── fig4_claim3_1204.py    # Generates Figure 4 (Claim 3: TreeSHAP, Base/Within log-loss, hard lineages)
+        ├── data/perm99_replicates.tsv  # Archived 99-replicate permutation null draws
         └── *.{pdf,png}
 ```
 
@@ -85,8 +87,9 @@ python3 manuscript/make_numbers_1204.py
 
 # 2. Regenerate main figures (requires matplotlib + numpy)
 python3 manuscript/figures/fig1_overview_1204.py
-python3 manuscript/figures/fig2_reframing_1204.py
-python3 manuscript/figures/fig_main_1204.py
+python3 manuscript/figures/fig2_claim1_1204.py
+python3 manuscript/figures/fig3_claim2_1204.py
+python3 manuscript/figures/fig4_claim3_1204.py
 
 # 3. Compile the final report PDF (requires XeLaTeX + BibTeX)
 cd manuscript
