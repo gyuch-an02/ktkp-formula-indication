@@ -25,13 +25,13 @@ OUT = Path(__file__).resolve().parent
 
 MM = 1 / 25.4
 OI = dict(
-    I='#009E73',
-    K='#E69F00',
-    H='#2B90D9',
-    R='#C25993',
-    C='#1E4E8C',
-    DARK='#111827',
-    MUTED='#4B5563',
+    I='#2F8F83',
+    K='#C88D3B',
+    H='#3E6D9C',
+    R='#8C6583',
+    C='#C45448',
+    DARK='#1F2429',
+    MUTED='#5A6470',
 )
 
 STYLE = {

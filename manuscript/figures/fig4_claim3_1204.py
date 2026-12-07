@@ -24,17 +24,17 @@ OUT = Path(__file__).resolve().parent
 
 MM = 1 / 25.4
 OI = dict(
-    BASE='#7F8C8D',
-    I='#009E73',
-    K='#E69F00',
-    H='#2B90D9',
-    R='#C25993',
-    C='#1E4E8C',
-    ALL='#1B4965',
-    NEG='#D55E00',
-    RED='#C53030',
-    DARK='#111827',
-    MUTED='#4B5563',
+    BASE='#8A96A3',
+    I='#2F8F83',
+    K='#C88D3B',
+    H='#3E6D9C',
+    R='#8C6583',
+    C='#C45448',
+    ALL='#2B3542',
+    NEG='#C88D3B',
+    RED='#A8382E',
+    DARK='#1F2429',
+    MUTED='#5A6470',
 )
 
 STYLE = {
@@ -197,23 +197,23 @@ def main():
             ('every CV formula', 'All CV\n(n=8,777)'),
             ('five hardest lineages', 'Hardest 5\n(n=68)'),
         ]
-        # 5 clean mutually exclusive buckets summing to 100%
+        # 5 ordered buckets using a dignified diverging teal-slate-terracotta editorial ramp (no traffic-light rainbow!)
         buckets = [
-            ('In-vocab: Top-10 hit', OI['I'], lambda g: cs[(g, 'True', 'hit')]),
-            ('In-vocab: Name/IPC rel.', OI['H'], lambda g: cs[(g, 'True', 'name-related')] + cs[(g, 'True', 'same IPC class')] + cs.get((g, 'True', 'catch-all class only'), 0.0)),
-            ('In-vocab: Unrelated', '#F59E0B', lambda g: cs[(g, 'True', 'none')]),
-            ('Out-vocab: Name/IPC rel.', '#CBD5E1', lambda g: cs.get((g, 'False', 'name-related'), 0.0) + cs[(g, 'False', 'same IPC class')] + cs.get((g, 'False', 'catch-all class only'), 0.0)),
-            ('Out-vocab: Unrelated', OI['RED'], lambda g: cs[(g, 'False', 'none')]),
+            ('In-vocab: Top-10 hit', '#2F8F83', lambda g: cs[(g, 'True', 'hit')]),
+            ('In-vocab: Name/IPC rel.', '#7BA4C7', lambda g: cs[(g, 'True', 'name-related')] + cs[(g, 'True', 'same IPC class')] + cs.get((g, 'True', 'catch-all class only'), 0.0)),
+            ('In-vocab: Unrelated', '#D6DFE8', lambda g: cs[(g, 'True', 'none')]),
+            ('Out-vocab: Name/IPC rel.', '#E6C3B8', lambda g: cs.get((g, 'False', 'name-related'), 0.0) + cs[(g, 'False', 'same IPC class')] + cs.get((g, 'False', 'catch-all class only'), 0.0)),
+            ('Out-vocab: Unrelated', '#C45448', lambda g: cs[(g, 'False', 'none')]),
         ]
 
         xs_c = np.arange(len(groups_c))
         bottoms = np.zeros(len(groups_c))
         for blbl, bcol, fn in buckets:
             vals = np.array([fn(g[0]) for g in groups_c])
-            ax_c.bar(xs_c, vals, width=0.52, bottom=bottoms, color=bcol, edgecolor='white', lw=0.6, label=blbl, zorder=3)
+            ax_c.bar(xs_c, vals, width=0.52, bottom=bottoms, color=bcol, edgecolor='white', lw=0.65, label=blbl, zorder=3)
             for i_x, (v, bot) in enumerate(zip(vals, bottoms)):
                 if v >= 8.0:
-                    tcol = 'white' if bcol in (OI['I'], OI['RED'], OI['H']) else OI['DARK']
+                    tcol = 'white' if bcol in ('#2F8F83', '#C45448', '#7BA4C7') else OI['DARK']
                     ax_c.text(i_x, bot + v / 2, f'{v:.0f}%', ha='center', va='center',
                               fontsize=6.5, fontweight='bold', color=tcol, zorder=4)
             bottoms += vals
