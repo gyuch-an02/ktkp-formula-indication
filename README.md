@@ -66,7 +66,8 @@ Key structural findings from the 32-subset Shapley decomposition and diagnostics
     ├── numbers_1204.tex           # Generated numerical macros
     ├── references.bib             # Bibliography
     └── figures/
-        ├── fig1_overview_1204.png # Figure 1 (BioRender-style background & pipeline overview)
+        ├── fig1_overview_1204.py  # Generates Figure 1 (true-vector pipeline + spot illustrations)
+        ├── assets/                # Isolated botanical & anatomical spot illustrations
         ├── fig2_reframing_1204.py # Generates Figure 2 (4-panel scale, rank, convergence & calibration)
         ├── fig_main_1204.py       # Generates Figure 3 (main results ladder & Q2 contrasts)
         └── *.{pdf,png}
@@ -83,6 +84,7 @@ All tables, numbers, and figures in the report can be regenerated directly from 
 python3 manuscript/make_numbers_1204.py
 
 # 2. Regenerate main figures (requires matplotlib + numpy)
+python3 manuscript/figures/fig1_overview_1204.py
 python3 manuscript/figures/fig2_reframing_1204.py
 python3 manuscript/figures/fig_main_1204.py
 
